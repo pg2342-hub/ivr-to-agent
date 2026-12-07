@@ -270,7 +270,7 @@ document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{{
 </script></body></html>'''
     (ROOT / "docs").mkdir(exist_ok=True)
     # house rule: no em or en dashes in visible text, including quoted transcripts
-    page = page.replace(" \u2014 ", ", ").replace("\u2014", ", ").replace("\u2013", " to ")
+    page = page.replace(" I D", " ID").replace(" \u2014 ", ", ").replace("\u2014", ", ").replace("\u2013", " to ")
     (ROOT / "docs" / "index.html").write_text(page)
     print("wrote docs/index.html", passed, "/", total, "agree", agree, "/", len(runs_all), "credits", credits)
 
