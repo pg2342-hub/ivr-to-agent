@@ -1,0 +1,29 @@
+# Five real Amazon Connect flow exports from AWS's public sample repos.
+# The kit reads each export as-is. Only the business name and the two tool names below are written by hand.
+flows:
+  - id: medical
+    business: AnyCompany Medical Group (provider and insurance line)
+    file: flows/aws-solutions-library-samples_guidance-for-voice-agents-on-aws_examples_outbound-ivr-automation_infrastructure_connect_flows_outbound-ivr-mock-provider-ivr.json
+    source: https://github.com/aws-solutions-library-samples/guidance-for-voice-agents-on-aws/blob/main/examples/outbound-ivr-automation/infrastructure/connect/flows/outbound-ivr-mock-provider-ivr.json
+  - id: airline
+    business: Any Airline contact center
+    file: flows/aws-samples_amazon-connect-step-by-step-guides-module-library_examples_Cards_SBSGuides_Example_Cards_Handler.json
+    source: https://github.com/aws-samples/amazon-connect-step-by-step-guides-module-library/blob/main/examples/Cards/SBSGuides_Example_Cards_Handler.json
+  - id: lending
+    business: a lender's customer line (auto loans, credit, payments)
+    file: flows/aws-samples_sample-sf-qic-multi-lob-intgr_connect_q_cdk_contact-flow_qic-sf-contact-flow.json
+    source: https://github.com/aws-samples/sample-sf-qic-multi-lob-intgr/blob/main/connect_q_cdk/contact-flow/qic-sf-contact-flow.json
+  - id: service_desk
+    business: Any Company field service desk
+    file: flows/aws-solutions-library-samples_guidance-for-integrating-amazon-connect-with-sap-sales-and-service-cloud-on-aws_contact-flow_1-MainFlow.json
+    source: https://github.com/aws-solutions-library-samples/guidance-for-integrating-amazon-connect-with-sap-sales-and-service-cloud-on-aws/blob/main/contact-flow/1-MainFlow.json
+  - id: bank_id
+    business: a Swedish bank's customer line
+    file: flows/aws-samples_amazon-connect-with-bankid-integration_code_deploy-contact-flow_contact-flow.json
+    source: https://github.com/aws-samples/amazon-connect-with-bankid-integration/blob/main/code/deploy-contact-flow/contact-flow.json
+    rename_destinations: {complete: identity_verified, pending: identity_not_verified}
+    tools:
+      - name: verify_identity
+        replaces: the BankID Lambda the old flow calls after the caller keys in a personal number
+        params: {personal_number: "The caller's 12 digit personal number"}
+        returns: 'JSON with "status" (complete or pending) and, when complete, "givenName"'

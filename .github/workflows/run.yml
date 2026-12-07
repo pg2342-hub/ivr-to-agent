@@ -1,0 +1,52 @@
+name: run
+on:
+  push:
+    branches: [main]
+    paths: [runs/request.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: run
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build args
+        id: args
+        run: |
+          python - <<'PY' >> "$GITHUB_OUTPUT"
+          import yaml
+          r = yaml.safe_load(open("runs/request.yml"))
+          a = ["--label", str(r["label"]), "--repeat", str(r.get("repeat") or 1)]
+          for k in ("only", "tests"):
+              if r.get(k): a += [f"--{k}", str(r[k])]
+          if r.get("rewrite"): a.append("--rewrite")
+          if r.get("fix_from"): a += ["--fix-from", str(r["fix_from"])]
+          print("args=" + " ".join(a))
+          print("label=" + str(r["label"]))
+          PY
+      - name: Run
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          mkdir -p out/logs
+          set -o pipefail
+          python -u scripts/run.py ${{ steps.args.outputs.args }} 2>&1 | tee "out/logs/${{ steps.args.outputs.label }}.log"
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "pg2342-hub"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add out
+          git commit -m "Run ${{ steps.args.outputs.label }} results" || exit 0
+          git pull --rebase
+          git push

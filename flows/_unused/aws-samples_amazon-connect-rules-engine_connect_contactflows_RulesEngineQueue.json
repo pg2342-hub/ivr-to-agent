@@ -1,0 +1,4302 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "cb1fa26f-70d3-41ed-8d5b-145979aa3af3",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -568,
+      "y": 328
+    },
+    "ActionMetadata": {
+      "76c95b63-e1f5-4901-b488-d350f47d35c4": {
+        "position": {
+          "x": 5672,
+          "y": 2349.6
+        }
+      },
+      "9ed5c68b-e763-45a4-812e-dc670fd31fff": {
+        "position": {
+          "x": 3798.4,
+          "y": 880.8000000000001
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "ec10806b-33d9-481c-80d1-7b181847e3b6": {
+        "position": {
+          "x": 3801.6000000000004,
+          "y": 1074.4
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "803477b3-d65b-41ea-aef8-2a923fe43d71": {
+        "position": {
+          "x": 3798.4,
+          "y": 1273.6000000000001
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "1a92648f-09af-47be-9e39-84c783e56913": {
+        "position": {
+          "x": 4204,
+          "y": 1068
+        }
+      },
+      "775ab3af-16c5-45fb-b206-e2eb739cef93": {
+        "position": {
+          "x": 8012,
+          "y": 1408
+        },
+        "conditionMetadata": [
+          {
+            "id": "1a8f86f1-76b8-46c7-b109-347e978aa800",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "48ef37d6-50f9-4c01-989a-dc02cf25f717",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "a57e8b54-c197-4e3c-aa1d-1e54cf930de4": {
+        "position": {
+          "x": 8238.4,
+          "y": 1084.8
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "62820bf6-575e-4884-be89-526fa98f36c0": {
+        "position": {
+          "x": 8337.6,
+          "y": 1456
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "90c4f486-1a0a-40af-9116-05ba57166132": {
+        "position": {
+          "x": 8265.6,
+          "y": 1776
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "f06e9089-bd54-43dc-aeb5-241c622c22cc": {
+        "position": {
+          "x": 8620,
+          "y": 1512
+        }
+      },
+      "742d0a52-37ad-43e8-b97f-8fcbb15e6dc9": {
+        "position": {
+          "x": 10206.400000000001,
+          "y": 1345.6000000000001
+        }
+      },
+      "b6dafec0-747c-4d0e-9fde-3c1a222a9008": {
+        "position": {
+          "x": 9920.800000000001,
+          "y": 1282.4
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "RulesEngineError"
+          }
+        },
+        "ContactFlow": {
+          "text": "RulesEngineError"
+        }
+      },
+      "c0c6b20c-f94f-4f2b-bbc9-404519ee8f8d": {
+        "position": {
+          "x": 9642.4,
+          "y": 1200.8
+        }
+      },
+      "34cff588-955a-4150-b27a-f4684b0f1282": {
+        "position": {
+          "x": 9252,
+          "y": 1040.8
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "8a91fa42-b289-4e5d-a009-ea3505f81890": {
+        "position": {
+          "x": 9252.800000000001,
+          "y": 1260
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "114d723c-949a-4629-8f38-bcc47bdf8594": {
+        "position": {
+          "x": 9253.6,
+          "y": 1460
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "d0952646-b087-4de9-bf99-7e6db9ee22e6": {
+        "position": {
+          "x": 6024,
+          "y": 2302.4
+        },
+        "conditionMetadata": [
+          {
+            "id": "cbbdb331-c7d0-4178-86b6-098bf9881df4",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "0e11f895-07aa-49cc-a100-021f28fd1c48",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "9fea8b25-fbb2-4a9a-a472-a4023ab191b6": {
+        "position": {
+          "x": 8916.800000000001,
+          "y": 1202.4
+        },
+        "conditionMetadata": [
+          {
+            "id": "76759648-54f8-464c-b71d-a08351f5d1e6",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "2ab36eb4-9d26-4a9f-b8d4-83742d52673e",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          },
+          {
+            "id": "0d39a8fa-1976-4c3f-a621-afe4fc60b811",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "none"
+          }
+        ]
+      },
+      "a97b387c-6e3d-4fc0-84fa-9d31dd34a8c4": {
+        "position": {
+          "x": 3528.8,
+          "y": 980
+        },
+        "conditionMetadata": [
+          {
+            "id": "094bc39d-d67f-42ee-ab4d-fb2366a9fd20",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "text"
+          },
+          {
+            "id": "153acea7-d544-40b1-bf6c-cc35a234acca",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "dcc36da8-5411-4a40-9d6e-5113e2711106",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "b2b80bd3-a193-426f-af16-4d2cb56e47bf": {
+        "position": {
+          "x": 3216,
+          "y": 1016.8000000000001
+        },
+        "conditionMetadata": [
+          {
+            "id": "0fb9be2f-458a-47d2-98d9-cca43c7eac43",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "true"
+          }
+        ]
+      },
+      "990d1323-84ae-41bb-8cbe-0343fa9d78ec": {
+        "position": {
+          "x": 4297.6,
+          "y": 514.4
+        },
+        "parameters": {
+          "QueueId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true,
+        "queue": "$.External.CurrentRule_queueArn"
+      },
+      "d212aecf-6dc0-4517-97da-514e2e30e3d9": {
+        "position": {
+          "x": 4645.6,
+          "y": 624
+        },
+        "parameters": {
+          "LambdaInvocationAttributes": {
+            "QueueMetrics_contactsInQueue": {
+              "useDynamic": true
+            },
+            "QueueMetrics_oldestContactInQueue": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "QueueMetrics_contactsInQueue": true,
+          "QueueMetrics_oldestContactInQueue": true
+        }
+      },
+      "57a3188d-daa1-4e78-a78d-8a8a02d144aa": {
+        "position": {
+          "x": 3610.4,
+          "y": 1984
+        },
+        "parameters": {
+          "QueueId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "7050d03a-e1a2-4229-b3a1-06ebaee6b608": {
+        "position": {
+          "x": 3968.8,
+          "y": 462.40000000000003
+        }
+      },
+      "edb8e7e5-5d64-4a20-9c3b-0538837f1c82": {
+        "position": {
+          "x": 3240,
+          "y": 1936
+        },
+        "conditionMetadata": [
+          {
+            "id": "b04ca44f-9df2-459e-bc84-47424c2cc874",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "true"
+          }
+        ]
+      },
+      "346a8e49-91b6-429c-ae3f-64d9719b3ee5": {
+        "position": {
+          "x": 3932.8,
+          "y": 2012
+        }
+      },
+      "c11c92a8-0f0f-439a-ae20-0f7805be1840": {
+        "position": {
+          "x": 4238.400000000001,
+          "y": 2050.4
+        }
+      },
+      "251e17fd-2ab5-4cfa-9d8e-e8105ae6ab2b": {
+        "position": {
+          "x": 3973.6000000000004,
+          "y": 2592.8
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "bd6cb346-9f17-41bc-95ad-c3e1dfc6c174": {
+        "position": {
+          "x": 3968.8,
+          "y": 2758.4
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "558e16e5-22a4-48da-882d-05e2f876bc14": {
+        "position": {
+          "x": 4373.6,
+          "y": 2762.4
+        }
+      },
+      "1c8c5909-408d-4524-81dc-9696d82ccdba": {
+        "position": {
+          "x": 3712,
+          "y": 2656
+        },
+        "conditionMetadata": [
+          {
+            "id": "3afed37e-85dc-4d78-9e08-f97f57defa66",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "text"
+          },
+          {
+            "id": "01536091-b016-4ffd-ab56-2ee137deae85",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "70b4765b-dbf5-423f-81a6-86ecd26632c7",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "8c886dad-cb3d-4e90-89c0-33c44b2bd668": {
+        "position": {
+          "x": 3968,
+          "y": 2928.8
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "3d4bf595-b886-4474-9bb6-bc9954245e19": {
+        "position": {
+          "x": 4506.400000000001,
+          "y": 2057.6
+        },
+        "conditionMetadata": [
+          {
+            "id": "2f2d8cac-5516-47fd-a5c9-6e711fea5e38",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "text"
+          },
+          {
+            "id": "ab1664e6-dc18-45cd-ad99-756148c25200",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "d275df0d-9e90-401d-946b-460bf161b763",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "397488cf-bea2-4078-9d2b-4bf9c32ffa7e": {
+        "position": {
+          "x": 4746.400000000001,
+          "y": 1920.8000000000002
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "5abe69f5-4772-4f9f-a307-12194135807f": {
+        "position": {
+          "x": 4748.8,
+          "y": 2105.6
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "eacb8de4-da3a-4302-b466-8854f1d2ad24": {
+        "position": {
+          "x": 4752.8,
+          "y": 2294.4
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "db52a2b2-365a-4a60-9f5d-8c703cd031b2": {
+        "position": {
+          "x": 5092,
+          "y": 2086.4
+        }
+      },
+      "797d8c68-defe-4f66-9ce5-feeb828f7659": {
+        "position": {
+          "x": 3548.8,
+          "y": 1462.4
+        },
+        "parameters": {
+          "LambdaInvocationAttributes": {
+            "value1": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "key1": false,
+          "value1": true
+        }
+      },
+      "ae565d60-75c4-4c18-9c20-000d78b6fcd5": {
+        "position": {
+          "x": 3616.8,
+          "y": 2273.6
+        },
+        "parameters": {
+          "LambdaInvocationAttributes": {
+            "value1": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "key1": false,
+          "value1": true
+        }
+      },
+      "60f52220-04a8-4d66-aaf3-362d342c0cac": {
+        "position": {
+          "x": 5092.8,
+          "y": 1765.6000000000001
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "RulesEngineMain"
+          }
+        },
+        "ContactFlow": {
+          "text": "RulesEngineMain"
+        }
+      },
+      "a4aa601e-5ade-4497-935d-f3517e406bcb": {
+        "position": {
+          "x": 5629.6,
+          "y": 576
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "2a1373be-3eb2-43a2-a8d8-dff7e9ca7813": {
+        "position": {
+          "x": 5630.400000000001,
+          "y": 740.8000000000001
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "fd4abecb-0068-4879-b147-cce319232022": {
+        "position": {
+          "x": 5960,
+          "y": 666.4000000000001
+        }
+      },
+      "39becb5d-51a5-4791-9ab4-5395875fee5c": {
+        "position": {
+          "x": 5325.6,
+          "y": 482.40000000000003
+        },
+        "conditionMetadata": [
+          {
+            "id": "0f309f0a-1662-4d08-bb82-e2bf2310260b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "dad6c086-4f1c-4ddc-938d-f614a007ddfe",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "758daeb4-79f8-4177-9edb-86fcefcf0606": {
+        "position": {
+          "x": 5628,
+          "y": 412.8
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "4585b8ec-937e-4985-80ea-845697f27b7a": {
+        "position": {
+          "x": 4994.400000000001,
+          "y": 737.6
+        },
+        "conditionMetadata": [
+          {
+            "id": "baa47d6f-f478-4bee-901a-107021d172d0",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "OFFER"
+          },
+          {
+            "id": "2a94cb3d-7a57-48a9-bbb6-2d6e60b4c037",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "EXISTING"
+          },
+          {
+            "id": "f7e43390-1417-49a2-8e46-e00f5f57ec96",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "UNAVAILABLE"
+          }
+        ]
+      },
+      "fd85fafc-8348-43b0-bd36-c4ea669a406f": {
+        "position": {
+          "x": 5316.8,
+          "y": 1084
+        },
+        "conditionMetadata": [
+          {
+            "id": "ccb3afd4-8242-4e4f-ae21-5042297ce70f",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "3622ecc6-5fbf-4e00-90d1-b278fd3f51d1",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "5b889079-9c7b-40f2-b368-a277ba92ee6d": {
+        "position": {
+          "x": 7509.6,
+          "y": 2400
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "e12cbbe4-44b2-4dc2-82b3-4e0ae756c34e": {
+        "position": {
+          "x": 7514.400000000001,
+          "y": 2594.4
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "02c01ac3-326c-4fc1-b1ea-0c01821696fd": {
+        "position": {
+          "x": 7528,
+          "y": 2793.6000000000004
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "602c88ee-8e2e-477e-9e99-5aafbf81068d": {
+        "position": {
+          "x": 6752,
+          "y": 2952.8
+        }
+      },
+      "fa973bb0-c60a-4675-af30-b4805c3071bb": {
+        "position": {
+          "x": 6384,
+          "y": 2429.6
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+61"
+      },
+      "b6999486-5a53-4689-b885-4888316d5da2": {
+        "position": {
+          "x": 6376,
+          "y": 2700
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+61"
+      },
+      "7e4d0cdb-9f2b-4337-b292-dcb99f28dcc4": {
+        "position": {
+          "x": 6376.8,
+          "y": 2172
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+61"
+      },
+      "0a241baa-fd33-462e-b139-770784784819": {
+        "position": {
+          "x": 5668,
+          "y": 1472
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true,
+        "conditionMetadata": [
+          {
+            "id": "ac510f1c-206a-4937-baac-014ece299b8a",
+            "value": "1"
+          },
+          {
+            "id": "033dc23d-4308-47a5-b9e9-02c180f25dba",
+            "value": "2"
+          },
+          {
+            "id": "de3bd1af-e350-442f-ab3a-fa052493785a",
+            "value": "3"
+          }
+        ]
+      },
+      "182a30aa-5787-4dbf-91f8-20163f856e53": {
+        "position": {
+          "x": 5681.6,
+          "y": 1082.4
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true,
+        "conditionMetadata": [
+          {
+            "id": "164a7838-ee45-49f5-8dd7-0f6a2bf740ef",
+            "value": "1"
+          },
+          {
+            "id": "ed8bc38f-9e39-4cd2-bf8e-60c0a0634ba0",
+            "value": "2"
+          },
+          {
+            "id": "e9ccb7ab-8ad7-484f-92f7-97dba3f56f08",
+            "value": "3"
+          }
+        ]
+      },
+      "6a243d87-5d6b-4f72-a909-f2d720038406": {
+        "position": {
+          "x": 5676,
+          "y": 1868
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true,
+        "conditionMetadata": [
+          {
+            "id": "4b44d172-7b81-4556-9a1b-1a44c5839c85",
+            "value": "1"
+          },
+          {
+            "id": "5c2096c0-050c-449a-9ae3-cfbfc5be3fe5",
+            "value": "2"
+          },
+          {
+            "id": "4e229476-c69e-4e47-a427-fe60e1ebaba4",
+            "value": "3"
+          }
+        ]
+      },
+      "ad69c837-4256-41aa-b57b-e2638e2b0f12": {
+        "position": {
+          "x": 7632,
+          "y": 1405.6000000000001
+        },
+        "conditionMetadata": [
+          {
+            "id": "a9b206ad-ac13-4dbd-ae69-0feea153faa7",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "CREATED"
+          },
+          {
+            "id": "5dc9dd82-bd24-449d-bc39-9438553767b8",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "EXISTING"
+          }
+        ]
+      },
+      "988c6386-5df2-48c0-abc8-e3601bae44f8": {
+        "position": {
+          "x": 7357.6,
+          "y": 1409.6000000000001
+        },
+        "parameters": {
+          "LambdaInvocationAttributes": {
+            "phoneNumber": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicMetadata": {
+          "phoneNumber": true
+        }
+      },
+      "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75": {
+        "position": {
+          "x": 7218.400000000001,
+          "y": 2508.8
+        },
+        "conditionMetadata": [
+          {
+            "id": "719186bf-955b-46ba-bd00-f412599f3da8",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "5322c518-66e1-4af3-8eb5-404349aa615c",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "7512a4c4-fe87-48b1-bc54-cf7e5f7036d9": {
+        "position": {
+          "x": 7057.6,
+          "y": 1413.6000000000001
+        }
+      },
+      "cc5347b4-c8b7-4247-b34f-eea56fb4c566": {
+        "position": {
+          "x": 6338.400000000001,
+          "y": 1173.6000000000001
+        }
+      },
+      "2db661a0-6ec2-45fb-a8a1-7044f3c51cb3": {
+        "position": {
+          "x": 6336.8,
+          "y": 1704.8000000000002
+        }
+      },
+      "d138685b-58ab-4179-8615-905a1c1ab129": {
+        "position": {
+          "x": 6789.6,
+          "y": 1258.4
+        },
+        "parameters": {
+          "Text": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "7dec7c4e-3376-4ebd-bcc7-2c0bde90ff5e": {
+        "position": {
+          "x": 6796,
+          "y": 1465.6000000000001
+        },
+        "parameters": {
+          "SSML": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "8d7c7a06-dd1f-4761-be19-7dcd91ae3d77": {
+        "position": {
+          "x": 6552,
+          "y": 1484
+        },
+        "conditionMetadata": [
+          {
+            "id": "508525d2-320b-4c17-8dfb-1928922c3f02",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "text"
+          },
+          {
+            "id": "de9180eb-5c9c-4581-a138-75e0f4ad31a5",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "ssml"
+          },
+          {
+            "id": "921fd649-2e0f-4046-bd14-d0c33661843b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "prompt"
+          }
+        ]
+      },
+      "ea31b8f9-f0d6-443f-89b6-5ef0cdf035d0": {
+        "position": {
+          "x": 6798.400000000001,
+          "y": 1673.6000000000001
+        },
+        "parameters": {
+          "PromptId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "94d94f00-ffc9-4f55-9a9e-090677ab05e6": {
+        "position": {
+          "x": 2458.4,
+          "y": 581.6
+        },
+        "parameters": {
+          "EventHooks": {
+            "CustomerWhisper": {
+              "displayName": "RulesEngineCustomerWhisper"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "RulesEngineCustomerWhisper",
+          "id": "{{contactFlows.RulesEngineCustomerWhisper.arn}}"
+        },
+        "customerOrAgent": true
+      },
+      "fb5ff28e-4e63-4f0f-a217-a62c346c622c": {
+        "position": {
+          "x": 2037.6000000000001,
+          "y": 644.8000000000001
+        },
+        "parameters": {
+          "EventHooks": {
+            "AgentWhisper": {
+              "displayName": "RulesEngineAgentWhisper"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "RulesEngineAgentWhisper",
+          "id": "{{contactFlows.RulesEngineAgentWhisper.arn}}"
+        },
+        "customerOrAgent": false
+      },
+      "6f7049bc-bca1-425c-aad2-b0b65e7c4cdf": {
+        "position": {
+          "x": 1597.6000000000001,
+          "y": 14.4
+        }
+      },
+      "9a4d6c86-670c-41f7-8778-2de6bc44b420": {
+        "position": {
+          "x": 1596.8000000000002,
+          "y": 164.8
+        }
+      },
+      "e09fcfd8-07c1-494f-a0a9-9cb3d18ccb76": {
+        "position": {
+          "x": 1598.4,
+          "y": 316
+        }
+      },
+      "c5fa6128-8c47-43b0-8b8a-356d7f6ab02d": {
+        "position": {
+          "x": 1601.6000000000001,
+          "y": 464.8
+        }
+      },
+      "e7db948e-0413-4610-bab8-f76888501ad2": {
+        "position": {
+          "x": 1597.6000000000001,
+          "y": 614.4000000000001
+        }
+      },
+      "002a887b-c591-4be9-93c2-f85b5c40a8cc": {
+        "position": {
+          "x": 1600.8000000000002,
+          "y": 768
+        }
+      },
+      "50ccb31b-76aa-4e87-85fd-9981de6297c2": {
+        "position": {
+          "x": 1598.4,
+          "y": 917.6
+        }
+      },
+      "f6a2e201-ecdb-4efe-9e6e-c3b150b09361": {
+        "position": {
+          "x": 1600.8000000000002,
+          "y": 1076.8
+        }
+      },
+      "bd26253e-d9db-460e-ba97-479f85484dea": {
+        "position": {
+          "x": 1598.4,
+          "y": 1238.4
+        }
+      },
+      "329cbba7-db66-48c7-b3ae-390e521c7d86": {
+        "position": {
+          "x": 1597.6000000000001,
+          "y": 1404
+        }
+      },
+      "b1be565b-86f5-4568-8fff-3407de70cb5b": {
+        "position": {
+          "x": 3645.6000000000004,
+          "y": 438.40000000000003
+        }
+      },
+      "5fa1010c-3c74-4313-bce0-14891a3ca95b": {
+        "position": {
+          "x": 176.8,
+          "y": 830.4000000000001
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "RulesEngineError"
+          }
+        },
+        "ContactFlow": {
+          "text": "RulesEngineError"
+        }
+      },
+      "1af4eb15-4397-4aab-9b50-5933318a642e": {
+        "position": {
+          "x": 441.6,
+          "y": 912.8000000000001
+        }
+      },
+      "50465923-0b3a-4fe6-924f-b9ea3f20f21b": {
+        "position": {
+          "x": -88,
+          "y": 756
+        }
+      },
+      "b0c5c42e-d138-4dc3-a6ad-7e71e84b872d": {
+        "position": {
+          "x": 164.8,
+          "y": 466.40000000000003
+        },
+        "parameters": {
+          "Attributes": {
+            "$.External.CurrentRule_attributeKey0": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey1": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey2": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey3": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey4": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey5": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey6": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey7": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey8": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey9": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey10": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey11": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey12": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey13": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey14": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey15": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey16": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey17": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey18": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey19": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey20": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey21": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey22": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey23": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey24": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey25": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey26": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey27": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey28": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey29": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey30": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey31": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey32": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey33": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey34": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey35": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey36": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey37": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey38": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey39": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey40": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey41": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey42": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey43": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey44": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey45": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey46": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey47": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey48": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey49": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey50": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey51": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey52": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey53": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey54": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey55": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey56": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey57": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey58": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey59": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey60": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey61": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey62": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey63": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey64": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey65": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey66": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey67": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey68": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey69": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey70": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey71": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey72": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey73": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey74": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey75": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey76": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey77": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey78": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey79": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey80": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey81": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey82": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey83": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey84": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey85": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey86": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey87": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey88": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey89": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey90": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey91": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey92": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey93": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey94": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey95": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey96": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey97": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey98": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey99": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey100": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey101": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey102": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey103": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey104": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey105": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey106": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey107": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey108": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey109": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey110": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey111": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey112": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey113": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey114": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey115": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey116": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey117": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey118": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey119": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey120": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey121": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey122": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey123": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey124": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey125": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey126": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey127": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey128": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey129": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey130": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey131": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey132": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey133": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey134": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey135": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey136": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey137": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey138": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey139": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey140": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey141": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey142": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey143": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey144": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey145": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey146": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey147": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey148": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey149": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey150": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey151": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey152": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey153": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey154": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey155": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey156": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey157": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey158": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey159": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey160": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey161": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey162": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey163": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey164": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey165": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey166": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey167": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey168": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey169": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey170": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey171": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey172": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey173": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey174": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey175": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey176": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey177": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey178": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey179": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey180": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey181": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey182": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey183": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey184": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey185": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey186": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey187": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey188": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey189": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey190": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey191": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey192": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey193": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey194": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey195": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey196": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey197": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey198": {
+              "useDynamic": true
+            },
+            "$.External.CurrentRule_attributeKey199": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "$.External.CurrentRule_attributeKey0",
+          "$.External.CurrentRule_attributeKey1",
+          "$.External.CurrentRule_attributeKey2",
+          "$.External.CurrentRule_attributeKey3",
+          "$.External.CurrentRule_attributeKey4",
+          "$.External.CurrentRule_attributeKey5",
+          "$.External.CurrentRule_attributeKey6",
+          "$.External.CurrentRule_attributeKey7",
+          "$.External.CurrentRule_attributeKey8",
+          "$.External.CurrentRule_attributeKey9",
+          "$.External.CurrentRule_attributeKey10",
+          "$.External.CurrentRule_attributeKey11",
+          "$.External.CurrentRule_attributeKey12",
+          "$.External.CurrentRule_attributeKey13",
+          "$.External.CurrentRule_attributeKey14",
+          "$.External.CurrentRule_attributeKey15",
+          "$.External.CurrentRule_attributeKey16",
+          "$.External.CurrentRule_attributeKey17",
+          "$.External.CurrentRule_attributeKey18",
+          "$.External.CurrentRule_attributeKey19",
+          "$.External.CurrentRule_attributeKey20",
+          "$.External.CurrentRule_attributeKey21",
+          "$.External.CurrentRule_attributeKey22",
+          "$.External.CurrentRule_attributeKey23",
+          "$.External.CurrentRule_attributeKey24",
+          "$.External.CurrentRule_attributeKey25",
+          "$.External.CurrentRule_attributeKey26",
+          "$.External.CurrentRule_attributeKey27",
+          "$.External.CurrentRule_attributeKey28",
+          "$.External.CurrentRule_attributeKey29",
+          "$.External.CurrentRule_attributeKey30",
+          "$.External.CurrentRule_attributeKey31",
+          "$.External.CurrentRule_attributeKey32",
+          "$.External.CurrentRule_attributeKey33",
+          "$.External.CurrentRule_attributeKey34",
+          "$.External.CurrentRule_attributeKey35",
+          "$.External.CurrentRule_attributeKey36",
+          "$.External.CurrentRule_attributeKey37",
+          "$.External.CurrentRule_attributeKey38",
+          "$.External.CurrentRule_attributeKey39",
+          "$.External.CurrentRule_attributeKey40",
+          "$.External.CurrentRule_attributeKey41",
+          "$.External.CurrentRule_attributeKey42",
+          "$.External.CurrentRule_attributeKey43",
+          "$.External.CurrentRule_attributeKey44",
+          "$.External.CurrentRule_attributeKey45",
+          "$.External.CurrentRule_attributeKey46",
+          "$.External.CurrentRule_attributeKey47",
+          "$.External.CurrentRule_attributeKey48",
+          "$.External.CurrentRule_attributeKey49",
+          "$.External.CurrentRule_attributeKey50",
+          "$.External.CurrentRule_attributeKey51",
+          "$.External.CurrentRule_attributeKey52",
+          "$.External.CurrentRule_attributeKey53",
+          "$.External.CurrentRule_attributeKey54",
+          "$.External.CurrentRule_attributeKey55",
+          "$.External.CurrentRule_attributeKey56",
+          "$.External.CurrentRule_attributeKey57",
+          "$.External.CurrentRule_attributeKey58",
+          "$.External.CurrentRule_attributeKey59",
+          "$.External.CurrentRule_attributeKey60",
+          "$.External.CurrentRule_attributeKey61",
+          "$.External.CurrentRule_attributeKey62",
+          "$.External.CurrentRule_attributeKey63",
+          "$.External.CurrentRule_attributeKey64",
+          "$.External.CurrentRule_attributeKey65",
+          "$.External.CurrentRule_attributeKey66",
+          "$.External.CurrentRule_attributeKey67",
+          "$.External.CurrentRule_attributeKey68",
+          "$.External.CurrentRule_attributeKey69",
+          "$.External.CurrentRule_attributeKey70",
+          "$.External.CurrentRule_attributeKey71",
+          "$.External.CurrentRule_attributeKey72",
+          "$.External.CurrentRule_attributeKey73",
+          "$.External.CurrentRule_attributeKey74",
+          "$.External.CurrentRule_attributeKey75",
+          "$.External.CurrentRule_attributeKey76",
+          "$.External.CurrentRule_attributeKey77",
+          "$.External.CurrentRule_attributeKey78",
+          "$.External.CurrentRule_attributeKey79",
+          "$.External.CurrentRule_attributeKey80",
+          "$.External.CurrentRule_attributeKey81",
+          "$.External.CurrentRule_attributeKey82",
+          "$.External.CurrentRule_attributeKey83",
+          "$.External.CurrentRule_attributeKey84",
+          "$.External.CurrentRule_attributeKey85",
+          "$.External.CurrentRule_attributeKey86",
+          "$.External.CurrentRule_attributeKey87",
+          "$.External.CurrentRule_attributeKey88",
+          "$.External.CurrentRule_attributeKey89",
+          "$.External.CurrentRule_attributeKey90",
+          "$.External.CurrentRule_attributeKey91",
+          "$.External.CurrentRule_attributeKey92",
+          "$.External.CurrentRule_attributeKey93",
+          "$.External.CurrentRule_attributeKey94",
+          "$.External.CurrentRule_attributeKey95",
+          "$.External.CurrentRule_attributeKey96",
+          "$.External.CurrentRule_attributeKey97",
+          "$.External.CurrentRule_attributeKey98",
+          "$.External.CurrentRule_attributeKey99",
+          "$.External.CurrentRule_attributeKey100",
+          "$.External.CurrentRule_attributeKey101",
+          "$.External.CurrentRule_attributeKey102",
+          "$.External.CurrentRule_attributeKey103",
+          "$.External.CurrentRule_attributeKey104",
+          "$.External.CurrentRule_attributeKey105",
+          "$.External.CurrentRule_attributeKey106",
+          "$.External.CurrentRule_attributeKey107",
+          "$.External.CurrentRule_attributeKey108",
+          "$.External.CurrentRule_attributeKey109",
+          "$.External.CurrentRule_attributeKey110",
+          "$.External.CurrentRule_attributeKey111",
+          "$.External.CurrentRule_attributeKey112",
+          "$.External.CurrentRule_attributeKey113",
+          "$.External.CurrentRule_attributeKey114",
+          "$.External.CurrentRule_attributeKey115",
+          "$.External.CurrentRule_attributeKey116",
+          "$.External.CurrentRule_attributeKey117",
+          "$.External.CurrentRule_attributeKey118",
+          "$.External.CurrentRule_attributeKey119",
+          "$.External.CurrentRule_attributeKey120",
+          "$.External.CurrentRule_attributeKey121",
+          "$.External.CurrentRule_attributeKey122",
+          "$.External.CurrentRule_attributeKey123",
+          "$.External.CurrentRule_attributeKey124",
+          "$.External.CurrentRule_attributeKey125",
+          "$.External.CurrentRule_attributeKey126",
+          "$.External.CurrentRule_attributeKey127",
+          "$.External.CurrentRule_attributeKey128",
+          "$.External.CurrentRule_attributeKey129",
+          "$.External.CurrentRule_attributeKey130",
+          "$.External.CurrentRule_attributeKey131",
+          "$.External.CurrentRule_attributeKey132",
+          "$.External.CurrentRule_attributeKey133",
+          "$.External.CurrentRule_attributeKey134",
+          "$.External.CurrentRule_attributeKey135",
+          "$.External.CurrentRule_attributeKey136",
+          "$.External.CurrentRule_attributeKey137",
+          "$.External.CurrentRule_attributeKey138",
+          "$.External.CurrentRule_attributeKey139",
+          "$.External.CurrentRule_attributeKey140",
+          "$.External.CurrentRule_attributeKey141",
+          "$.External.CurrentRule_attributeKey142",
+          "$.External.CurrentRule_attributeKey143",
+          "$.External.CurrentRule_attributeKey144",
+          "$.External.CurrentRule_attributeKey145",
+          "$.External.CurrentRule_attributeKey146",
+          "$.External.CurrentRule_attributeKey147",
+          "$.External.CurrentRule_attributeKey148",
+          "$.External.CurrentRule_attributeKey149",
+          "$.External.CurrentRule_attributeKey150",
+          "$.External.CurrentRule_attributeKey151",
+          "$.External.CurrentRule_attributeKey152",
+          "$.External.CurrentRule_attributeKey153",
+          "$.External.CurrentRule_attributeKey154",
+          "$.External.CurrentRule_attributeKey155",
+          "$.External.CurrentRule_attributeKey156",
+          "$.External.CurrentRule_attributeKey157",
+          "$.External.CurrentRule_attributeKey158",
+          "$.External.CurrentRule_attributeKey159",
+          "$.External.CurrentRule_attributeKey160",
+          "$.External.CurrentRule_attributeKey161",
+          "$.External.CurrentRule_attributeKey162",
+          "$.External.CurrentRule_attributeKey163",
+          "$.External.CurrentRule_attributeKey164",
+          "$.External.CurrentRule_attributeKey165",
+          "$.External.CurrentRule_attributeKey166",
+          "$.External.CurrentRule_attributeKey167",
+          "$.External.CurrentRule_attributeKey168",
+          "$.External.CurrentRule_attributeKey169",
+          "$.External.CurrentRule_attributeKey170",
+          "$.External.CurrentRule_attributeKey171",
+          "$.External.CurrentRule_attributeKey172",
+          "$.External.CurrentRule_attributeKey173",
+          "$.External.CurrentRule_attributeKey174",
+          "$.External.CurrentRule_attributeKey175",
+          "$.External.CurrentRule_attributeKey176",
+          "$.External.CurrentRule_attributeKey177",
+          "$.External.CurrentRule_attributeKey178",
+          "$.External.CurrentRule_attributeKey179",
+          "$.External.CurrentRule_attributeKey180",
+          "$.External.CurrentRule_attributeKey181",
+          "$.External.CurrentRule_attributeKey182",
+          "$.External.CurrentRule_attributeKey183",
+          "$.External.CurrentRule_attributeKey184",
+          "$.External.CurrentRule_attributeKey185",
+          "$.External.CurrentRule_attributeKey186",
+          "$.External.CurrentRule_attributeKey187",
+          "$.External.CurrentRule_attributeKey188",
+          "$.External.CurrentRule_attributeKey189",
+          "$.External.CurrentRule_attributeKey190",
+          "$.External.CurrentRule_attributeKey191",
+          "$.External.CurrentRule_attributeKey192",
+          "$.External.CurrentRule_attributeKey193",
+          "$.External.CurrentRule_attributeKey194",
+          "$.External.CurrentRule_attributeKey195",
+          "$.External.CurrentRule_attributeKey196",
+          "$.External.CurrentRule_attributeKey197",
+          "$.External.CurrentRule_attributeKey198",
+          "$.External.CurrentRule_attributeKey199"
+        ]
+      },
+      "3af713b5-8513-4553-a193-824d2480d522": {
+        "position": {
+          "x": -94.4,
+          "y": 416.8
+        }
+      },
+      "3d7349de-52c4-43d1-8265-8f5452463cff": {
+        "position": {
+          "x": 432,
+          "y": 537.6
+        }
+      },
+      "cb1fa26f-70d3-41ed-8d5b-145979aa3af3": {
+        "position": {
+          "x": -376,
+          "y": 349.6
+        },
+        "conditionMetadata": [
+          {
+            "id": "34afc695-be90-45cd-bb3c-6e52b96f96de",
+            "operator": {
+              "name": "Is greater than",
+              "value": "GreaterThan",
+              "shortDisplay": ">"
+            },
+            "value": "0"
+          }
+        ]
+      },
+      "077fc71e-fa45-4b19-ae89-e6032c1cbaf0": {
+        "position": {
+          "x": 1277.6000000000001,
+          "y": 496
+        },
+        "conditionMetadata": [
+          {
+            "id": "a371cd46-fa1f-42f5-adbf-49a9683e567f",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "1"
+          },
+          {
+            "id": "dc21fe1e-ab3f-47b3-98c2-16d11099a0da",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "2"
+          },
+          {
+            "id": "33c0e03c-4919-431d-b108-7460bc7dd5ee",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "3"
+          },
+          {
+            "id": "46f6afef-777b-4514-bbc1-7fd0f8bb9374",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "4"
+          },
+          {
+            "id": "45995664-e0c1-4a84-8a02-a482fb90ae0d",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "5"
+          },
+          {
+            "id": "d05352ac-7aec-4640-be91-0115686c4826",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "6"
+          },
+          {
+            "id": "bd8b9c88-bc97-499d-9a1a-e50f86a67b76",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "7"
+          },
+          {
+            "id": "b01502be-2bf6-4214-9049-5814f9578e6b",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "8"
+          },
+          {
+            "id": "2309bbe2-6795-4a2f-9070-f7ab92bd2052",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "9"
+          }
+        ]
+      },
+      "55516752-90df-4cd9-b3fe-8d90f5ec8ae7": {
+        "position": {
+          "x": 704.8000000000001,
+          "y": 543.2
+        },
+        "conditionMetadata": [
+          {
+            "id": "94ec92de-e81a-43c4-b996-bb6613bedb68",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "true"
+          }
+        ]
+      },
+      "f2e426d5-6abc-428e-b630-ecc6ac2e7486": {
+        "position": {
+          "x": 984.8000000000001,
+          "y": 520.8000000000001
+        },
+        "parameters": {
+          "Attributes": {
+            "profileSearchKey": {
+              "useDynamic": true
+            },
+            "profileSearchValue": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "profileSearchKey",
+          "profileSearchValue"
+        ]
+      },
+      "5d007684-a3e7-4bd2-a601-a7a81c22dba1": {
+        "position": {
+          "x": 2866.4,
+          "y": 517.6
+        },
+        "parameters": {
+          "EventHooks": {
+            "CustomerQueue": {
+              "displayName": "RulesEngineCustomerQueue"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "RulesEngineCustomerQueue",
+          "id": "{{contactFlows.RulesEngineCustomerQueue.arn}}"
+        },
+        "customerOrAgent": true
+      },
+      "4a1253b1-feb9-4681-93d5-29bf9b44b399": {
+        "position": {
+          "x": 5417.6,
+          "y": 2264.8
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "displayName": "RulesEngineError"
+          }
+        },
+        "ContactFlow": {
+          "text": "RulesEngineError"
+        }
+      },
+      "e3afa7d0-ad72-4398-8e3d-e4b69bb33ae7": {
+        "position": {
+          "x": 3404,
+          "y": 484
+        },
+        "parameters": {
+          "QueueId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "4cbf7c31-1996-47a4-a872-f862a19723f4": {
+        "position": {
+          "x": 3120,
+          "y": 494.40000000000003
+        },
+        "parameters": {
+          "EventHooks": {
+            "CustomerRemaining": {
+              "displayName": "RulesEngineDisconnect"
+            }
+          }
+        },
+        "contactFlow": {
+          "text": "RulesEngineDisconnect",
+          "id": "{{contactFlows.RulesEngineDisconnect.arn}}"
+        }
+      }
+    }
+  },
+  "Actions": [
+    {
+      "Parameters": {},
+      "Identifier": "76c95b63-e1f5-4901-b488-d350f47d35c4",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_outOfHoursMessage"
+      },
+      "Identifier": "9ed5c68b-e763-45a4-812e-dc670fd31fff",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "1a92648f-09af-47be-9e39-84c783e56913"
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_outOfHoursMessage"
+      },
+      "Identifier": "ec10806b-33d9-481c-80d1-7b181847e3b6",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "1a92648f-09af-47be-9e39-84c783e56913"
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_outOfHoursMessagePromptArn"
+      },
+      "Identifier": "803477b3-d65b-41ea-aef8-2a923fe43d71",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "1a92648f-09af-47be-9e39-84c783e56913"
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "1a92648f-09af-47be-9e39-84c783e56913",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_addedToCallbackQueueMessageType"
+      },
+      "Identifier": "775ab3af-16c5-45fb-b206-e2eb739cef93",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "90c4f486-1a0a-40af-9116-05ba57166132",
+        "Conditions": [
+          {
+            "NextAction": "a57e8b54-c197-4e3c-aa1d-1e54cf930de4",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "62820bf6-575e-4884-be89-526fa98f36c0",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "90c4f486-1a0a-40af-9116-05ba57166132",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_addedToCallbackQueueMessage"
+      },
+      "Identifier": "a57e8b54-c197-4e3c-aa1d-1e54cf930de4",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "f06e9089-bd54-43dc-aeb5-241c622c22cc"
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_addedToCallbackQueueMessagePromptArn"
+      },
+      "Identifier": "62820bf6-575e-4884-be89-526fa98f36c0",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "f06e9089-bd54-43dc-aeb5-241c622c22cc"
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_addedToCallbackQueueMessage"
+      },
+      "Identifier": "90c4f486-1a0a-40af-9116-05ba57166132",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "f06e9089-bd54-43dc-aeb5-241c622c22cc"
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "f06e9089-bd54-43dc-aeb5-241c622c22cc",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {},
+      "Identifier": "742d0a52-37ad-43e8-b97f-8fcbb15e6dc9",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "{{contactFlows.RulesEngineError.arn}}"
+      },
+      "Identifier": "b6dafec0-747c-4d0e-9fde-3c1a222a9008",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "742d0a52-37ad-43e8-b97f-8fcbb15e6dc9",
+        "Errors": [
+          {
+            "NextAction": "742d0a52-37ad-43e8-b97f-8fcbb15e6dc9",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "c0c6b20c-f94f-4f2b-bbc9-404519ee8f8d",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "b6dafec0-747c-4d0e-9fde-3c1a222a9008",
+        "Errors": [
+          {
+            "NextAction": "b6dafec0-747c-4d0e-9fde-3c1a222a9008",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "b6dafec0-747c-4d0e-9fde-3c1a222a9008",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_message"
+      },
+      "Identifier": "34cff588-955a-4150-b27a-f4684b0f1282",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "c0c6b20c-f94f-4f2b-bbc9-404519ee8f8d"
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_messagePromptArn"
+      },
+      "Identifier": "8a91fa42-b289-4e5d-a009-ea3505f81890",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "c0c6b20c-f94f-4f2b-bbc9-404519ee8f8d"
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_message"
+      },
+      "Identifier": "114d723c-949a-4629-8f38-bcc47bdf8594",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "c0c6b20c-f94f-4f2b-bbc9-404519ee8f8d"
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_askForCallbackNumberMessageType"
+      },
+      "Identifier": "d0952646-b087-4de9-bf99-7e6db9ee22e6",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "b6999486-5a53-4689-b885-4888316d5da2",
+        "Conditions": [
+          {
+            "NextAction": "7e4d0cdb-9f2b-4337-b292-dcb99f28dcc4",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "fa973bb0-c60a-4675-af30-b4805c3071bb",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "b6999486-5a53-4689-b885-4888316d5da2",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_messageType"
+      },
+      "Identifier": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "114d723c-949a-4629-8f38-bcc47bdf8594",
+        "Conditions": [
+          {
+            "NextAction": "34cff588-955a-4150-b27a-f4684b0f1282",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "8a91fa42-b289-4e5d-a009-ea3505f81890",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          },
+          {
+            "NextAction": "c0c6b20c-f94f-4f2b-bbc9-404519ee8f8d",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "none"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "114d723c-949a-4629-8f38-bcc47bdf8594",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_outOfHoursMessageType"
+      },
+      "Identifier": "a97b387c-6e3d-4fc0-84fa-9d31dd34a8c4",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "1a92648f-09af-47be-9e39-84c783e56913",
+        "Conditions": [
+          {
+            "NextAction": "9ed5c68b-e763-45a4-812e-dc670fd31fff",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "text"
+              ]
+            }
+          },
+          {
+            "NextAction": "ec10806b-33d9-481c-80d1-7b181847e3b6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "803477b3-d65b-41ea-aef8-2a923fe43d71",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "1a92648f-09af-47be-9e39-84c783e56913",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_outOfHoursTerminate"
+      },
+      "Identifier": "b2b80bd3-a193-426f-af16-4d2cb56e47bf",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "797d8c68-defe-4f66-9ce5-feeb828f7659",
+        "Conditions": [
+          {
+            "NextAction": "a97b387c-6e3d-4fc0-84fa-9d31dd34a8c4",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "true"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "797d8c68-defe-4f66-9ce5-feeb828f7659",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "$.External.CurrentRule_queueArn"
+      },
+      "Identifier": "990d1323-84ae-41bb-8cbe-0343fa9d78ec",
+      "Type": "GetMetricData",
+      "Transitions": {
+        "NextAction": "d212aecf-6dc0-4517-97da-514e2e30e3d9",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "{{lambdaFunctions.connectgetcallbackstatus.arn}}",
+        "InvocationTimeLimitSeconds": "7",
+        "LambdaInvocationAttributes": {
+          "QueueMetrics_contactsInQueue": "$.Metrics.Queue.Size",
+          "QueueMetrics_oldestContactInQueue": "$.Metrics.Queue.OldestContactAge"
+        }
+      },
+      "Identifier": "d212aecf-6dc0-4517-97da-514e2e30e3d9",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "4585b8ec-937e-4985-80ea-845697f27b7a",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "$.External.CurrentRule_unstaffedQueueArn"
+      },
+      "Identifier": "57a3188d-daa1-4e78-a78d-8a8a02d144aa",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "346a8e49-91b6-429c-ae3f-64d9719b3ee5",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "MetricType": "NumberOfAgentsOnline"
+      },
+      "Identifier": "7050d03a-e1a2-4229-b3a1-06ebaee6b608",
+      "Type": "CheckMetricData",
+      "Transitions": {
+        "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+        "Conditions": [
+          {
+            "NextAction": "990d1323-84ae-41bb-8cbe-0343fa9d78ec",
+            "Condition": {
+              "Operator": "NumberGreaterThan",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "edb8e7e5-5d64-4a20-9c3b-0538837f1c82",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_unstaffedQueueTransfer"
+      },
+      "Identifier": "edb8e7e5-5d64-4a20-9c3b-0538837f1c82",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "ae565d60-75c4-4c18-9c20-000d78b6fcd5",
+        "Conditions": [
+          {
+            "NextAction": "57a3188d-daa1-4e78-a78d-8a8a02d144aa",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "true"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "ae565d60-75c4-4c18-9c20-000d78b6fcd5",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "346a8e49-91b6-429c-ae3f-64d9719b3ee5",
+      "Type": "CheckHoursOfOperation",
+      "Transitions": {
+        "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+        "Conditions": [
+          {
+            "NextAction": "c11c92a8-0f0f-439a-ae20-0f7805be1840",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "True"
+              ]
+            }
+          },
+          {
+            "NextAction": "1c8c5909-408d-4524-81dc-9696d82ccdba",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "False"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "MetricType": "NumberOfAgentsOnline"
+      },
+      "Identifier": "c11c92a8-0f0f-439a-ae20-0f7805be1840",
+      "Type": "CheckMetricData",
+      "Transitions": {
+        "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+        "Conditions": [
+          {
+            "NextAction": "3d4bf595-b886-4474-9bb6-bc9954245e19",
+            "Condition": {
+              "Operator": "NumberGreaterThan",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "1c8c5909-408d-4524-81dc-9696d82ccdba",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_unstaffedMessage"
+      },
+      "Identifier": "251e17fd-2ab5-4cfa-9d8e-e8105ae6ab2b",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "558e16e5-22a4-48da-882d-05e2f876bc14"
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_unstaffedMessage"
+      },
+      "Identifier": "bd6cb346-9f17-41bc-95ad-c3e1dfc6c174",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "558e16e5-22a4-48da-882d-05e2f876bc14"
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "558e16e5-22a4-48da-882d-05e2f876bc14",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_unstaffedMessageType"
+      },
+      "Identifier": "1c8c5909-408d-4524-81dc-9696d82ccdba",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "558e16e5-22a4-48da-882d-05e2f876bc14",
+        "Conditions": [
+          {
+            "NextAction": "251e17fd-2ab5-4cfa-9d8e-e8105ae6ab2b",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "text"
+              ]
+            }
+          },
+          {
+            "NextAction": "bd6cb346-9f17-41bc-95ad-c3e1dfc6c174",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "8c886dad-cb3d-4e90-89c0-33c44b2bd668",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "558e16e5-22a4-48da-882d-05e2f876bc14",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_unstaffedMessagePromptArn"
+      },
+      "Identifier": "8c886dad-cb3d-4e90-89c0-33c44b2bd668",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "558e16e5-22a4-48da-882d-05e2f876bc14"
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_messageType"
+      },
+      "Identifier": "3d4bf595-b886-4474-9bb6-bc9954245e19",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "db52a2b2-365a-4a60-9f5d-8c703cd031b2",
+        "Conditions": [
+          {
+            "NextAction": "397488cf-bea2-4078-9d2b-4bf9c32ffa7e",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "text"
+              ]
+            }
+          },
+          {
+            "NextAction": "5abe69f5-4772-4f9f-a307-12194135807f",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "eacb8de4-da3a-4302-b466-8854f1d2ad24",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "db52a2b2-365a-4a60-9f5d-8c703cd031b2",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_message"
+      },
+      "Identifier": "397488cf-bea2-4078-9d2b-4bf9c32ffa7e",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "db52a2b2-365a-4a60-9f5d-8c703cd031b2"
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_message"
+      },
+      "Identifier": "5abe69f5-4772-4f9f-a307-12194135807f",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "db52a2b2-365a-4a60-9f5d-8c703cd031b2"
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_messagePromptArn"
+      },
+      "Identifier": "eacb8de4-da3a-4302-b466-8854f1d2ad24",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "db52a2b2-365a-4a60-9f5d-8c703cd031b2"
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "db52a2b2-365a-4a60-9f5d-8c703cd031b2",
+      "Type": "TransferContactToQueue",
+      "Transitions": {
+        "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "QueueAtCapacity"
+          },
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "{{lambdaFunctions.connectupdatestate.arn}}",
+        "InvocationTimeLimitSeconds": "3",
+        "LambdaInvocationAttributes": {
+          "key1": "NextRuleSet",
+          "value1": "$.External.CurrentRule_outOfHoursRuleSetName"
+        }
+      },
+      "Identifier": "797d8c68-defe-4f66-9ce5-feeb828f7659",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "60f52220-04a8-4d66-aaf3-362d342c0cac",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "{{lambdaFunctions.connectupdatestate.arn}}",
+        "InvocationTimeLimitSeconds": "7",
+        "LambdaInvocationAttributes": {
+          "key1": "NextRuleSet",
+          "value1": "$.External.CurrentRule_unstaffedRuleSetName"
+        }
+      },
+      "Identifier": "ae565d60-75c4-4c18-9c20-000d78b6fcd5",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "60f52220-04a8-4d66-aaf3-362d342c0cac",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "{{contactFlows.RulesEngineMain.arn}}"
+      },
+      "Identifier": "60f52220-04a8-4d66-aaf3-362d342c0cac",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_inCallbackQueueMessagePromptArn"
+      },
+      "Identifier": "a4aa601e-5ade-4497-935d-f3517e406bcb",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "fd4abecb-0068-4879-b147-cce319232022"
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_inCallbackQueueMessage"
+      },
+      "Identifier": "2a1373be-3eb2-43a2-a8d8-dff7e9ca7813",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "fd4abecb-0068-4879-b147-cce319232022"
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "fd4abecb-0068-4879-b147-cce319232022",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_inCallbackQueueMessageType"
+      },
+      "Identifier": "39becb5d-51a5-4791-9ab4-5395875fee5c",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "2a1373be-3eb2-43a2-a8d8-dff7e9ca7813",
+        "Conditions": [
+          {
+            "NextAction": "758daeb4-79f8-4177-9edb-86fcefcf0606",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "a4aa601e-5ade-4497-935d-f3517e406bcb",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "2a1373be-3eb2-43a2-a8d8-dff7e9ca7813",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_inCallbackQueueMessage"
+      },
+      "Identifier": "758daeb4-79f8-4177-9edb-86fcefcf0606",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "fd4abecb-0068-4879-b147-cce319232022"
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_CallbackStatus"
+      },
+      "Identifier": "4585b8ec-937e-4985-80ea-845697f27b7a",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+        "Conditions": [
+          {
+            "NextAction": "fd85fafc-8348-43b0-bd36-c4ea669a406f",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "OFFER"
+              ]
+            }
+          },
+          {
+            "NextAction": "39becb5d-51a5-4791-9ab4-5395875fee5c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "EXISTING"
+              ]
+            }
+          },
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "UNAVAILABLE"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_offerCallbackMessageType"
+      },
+      "Identifier": "fd85fafc-8348-43b0-bd36-c4ea669a406f",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "6a243d87-5d6b-4f72-a909-f2d720038406",
+        "Conditions": [
+          {
+            "NextAction": "182a30aa-5787-4dbf-91f8-20163f856e53",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "0a241baa-fd33-462e-b139-770784784819",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "6a243d87-5d6b-4f72-a909-f2d720038406",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_addToCallbackQueueFailedMessage"
+      },
+      "Identifier": "5b889079-9c7b-40f2-b368-a277ba92ee6d",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6"
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_addToCallbackQueueFailedMessagePromptArn"
+      },
+      "Identifier": "e12cbbe4-44b2-4dc2-82b3-4e0ae756c34e",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6"
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_addToCallbackQueueFailedMessage"
+      },
+      "Identifier": "02c01ac3-326c-4fc1-b1ea-0c01821696fd",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6"
+      }
+    },
+    {
+      "Parameters": {
+        "LoopCount": "3"
+      },
+      "Identifier": "602c88ee-8e2e-477e-9e99-5aafbf81068d",
+      "Type": "Loop",
+      "Transitions": {
+        "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+        "Conditions": [
+          {
+            "NextAction": "d0952646-b087-4de9-bf99-7e6db9ee22e6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ContinueLooping"
+              ]
+            }
+          },
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "DoneLooping"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "PromptId": "$.External.CurrentRule_askForCallbackNumberMessagePrompArn",
+        "InputValidation": {
+          "PhoneNumberValidation": {
+            "NumberFormat": "Local",
+            "CountryCode": "AU"
+          }
+        }
+      },
+      "Identifier": "fa973bb0-c60a-4675-af30-b4805c3071bb",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "2db661a0-6ec2-45fb-a8a1-7044f3c51cb3",
+        "Errors": [
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "602c88ee-8e2e-477e-9e99-5aafbf81068d",
+            "ErrorType": "InvalidPhoneNumber"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "Text": "$.External.CurrentRule_askForCallbackNumberMessage",
+        "InputValidation": {
+          "PhoneNumberValidation": {
+            "NumberFormat": "Local",
+            "CountryCode": "AU"
+          }
+        }
+      },
+      "Identifier": "b6999486-5a53-4689-b885-4888316d5da2",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "2db661a0-6ec2-45fb-a8a1-7044f3c51cb3",
+        "Errors": [
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "602c88ee-8e2e-477e-9e99-5aafbf81068d",
+            "ErrorType": "InvalidPhoneNumber"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "SSML": "$.External.CurrentRule_askForCallbackNumberMessage",
+        "InputValidation": {
+          "PhoneNumberValidation": {
+            "NumberFormat": "Local",
+            "CountryCode": "AU"
+          }
+        }
+      },
+      "Identifier": "7e4d0cdb-9f2b-4337-b292-dcb99f28dcc4",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "2db661a0-6ec2-45fb-a8a1-7044f3c51cb3",
+        "Errors": [
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          },
+          {
+            "NextAction": "602c88ee-8e2e-477e-9e99-5aafbf81068d",
+            "ErrorType": "InvalidPhoneNumber"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5",
+        "PromptId": "$.External.CurrentRule_offerCallbackMessagePromptArn"
+      },
+      "Identifier": "0a241baa-fd33-462e-b139-770784784819",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+        "Conditions": [
+          {
+            "NextAction": "cc5347b4-c8b7-4247-b34f-eea56fb4c566",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "d0952646-b087-4de9-bf99-7e6db9ee22e6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5",
+        "SSML": "$.External.CurrentRule_offerCallbackMessage"
+      },
+      "Identifier": "182a30aa-5787-4dbf-91f8-20163f856e53",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+        "Conditions": [
+          {
+            "NextAction": "cc5347b4-c8b7-4247-b34f-eea56fb4c566",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "d0952646-b087-4de9-bf99-7e6db9ee22e6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "False",
+        "InputTimeLimitSeconds": "5",
+        "Text": "$.External.CurrentRule_offerCallbackMessage"
+      },
+      "Identifier": "6a243d87-5d6b-4f72-a909-f2d720038406",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+        "Conditions": [
+          {
+            "NextAction": "cc5347b4-c8b7-4247-b34f-eea56fb4c566",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "d0952646-b087-4de9-bf99-7e6db9ee22e6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "InputTimeLimitExceeded"
+          },
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_CreateCallbackStatus"
+      },
+      "Identifier": "ad69c837-4256-41aa-b57b-e2638e2b0f12",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+        "Conditions": [
+          {
+            "NextAction": "775ab3af-16c5-45fb-b206-e2eb739cef93",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "CREATED"
+              ]
+            }
+          },
+          {
+            "NextAction": "39becb5d-51a5-4791-9ab4-5395875fee5c",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "EXISTING"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "9fea8b25-fbb2-4a9a-a472-a4023ab191b6",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "{{lambdaFunctions.connectcreatecallback.arn}}",
+        "InvocationTimeLimitSeconds": "7",
+        "LambdaInvocationAttributes": {
+          "phoneNumber": "$.CustomerCallBackPhoneNumber"
+        }
+      },
+      "Identifier": "988c6386-5df2-48c0-abc8-e3601bae44f8",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "ad69c837-4256-41aa-b57b-e2638e2b0f12",
+        "Errors": [
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_addToCallbackQueueFailedMessageType"
+      },
+      "Identifier": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "02c01ac3-326c-4fc1-b1ea-0c01821696fd",
+        "Conditions": [
+          {
+            "NextAction": "5b889079-9c7b-40f2-b368-a277ba92ee6d",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "e12cbbe4-44b2-4dc2-82b3-4e0ae756c34e",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "02c01ac3-326c-4fc1-b1ea-0c01821696fd",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "RetryDelaySeconds": "60",
+        "InitialCallDelaySeconds": "60",
+        "MaximumConnectionAttempts": "1"
+      },
+      "Identifier": "7512a4c4-fe87-48b1-bc54-cf7e5f7036d9",
+      "Type": "CreateCallbackContact",
+      "Transitions": {
+        "NextAction": "988c6386-5df2-48c0-abc8-e3601bae44f8",
+        "Errors": [
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "CallbackNumber": "$.External.OriginalCustomerNumber"
+      },
+      "Identifier": "cc5347b4-c8b7-4247-b34f-eea56fb4c566",
+      "Type": "UpdateContactCallbackNumber",
+      "Transitions": {
+        "NextAction": "8d7c7a06-dd1f-4761-be19-7dcd91ae3d77",
+        "Errors": [
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "InvalidCallbackNumber"
+          },
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "CallbackNumberNotDialable"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "CallbackNumber": "$.StoredCustomerInput"
+      },
+      "Identifier": "2db661a0-6ec2-45fb-a8a1-7044f3c51cb3",
+      "Type": "UpdateContactCallbackNumber",
+      "Transitions": {
+        "NextAction": "8d7c7a06-dd1f-4761-be19-7dcd91ae3d77",
+        "Errors": [
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "InvalidCallbackNumber"
+          },
+          {
+            "NextAction": "a3132d6a-5af4-42f7-8ad7-f56ad3be4d75",
+            "ErrorType": "CallbackNumberNotDialable"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Text": "$.External.CurrentRule_addedToCallbackQueueMessage"
+      },
+      "Identifier": "d138685b-58ab-4179-8615-905a1c1ab129",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "7512a4c4-fe87-48b1-bc54-cf7e5f7036d9"
+      }
+    },
+    {
+      "Parameters": {
+        "SSML": "$.External.CurrentRule_addedToCallbackQueueMessage"
+      },
+      "Identifier": "7dec7c4e-3376-4ebd-bcc7-2c0bde90ff5e",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "7512a4c4-fe87-48b1-bc54-cf7e5f7036d9"
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_addedToCallbackQueueMessage"
+      },
+      "Identifier": "8d7c7a06-dd1f-4761-be19-7dcd91ae3d77",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "7512a4c4-fe87-48b1-bc54-cf7e5f7036d9",
+        "Conditions": [
+          {
+            "NextAction": "d138685b-58ab-4179-8615-905a1c1ab129",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "text"
+              ]
+            }
+          },
+          {
+            "NextAction": "7dec7c4e-3376-4ebd-bcc7-2c0bde90ff5e",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "ssml"
+              ]
+            }
+          },
+          {
+            "NextAction": "ea31b8f9-f0d6-443f-89b6-5ef0cdf035d0",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "prompt"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "7512a4c4-fe87-48b1-bc54-cf7e5f7036d9",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "PromptId": "$.External.CurrentRule_addedToCallbackQueueMessagePromptArn"
+      },
+      "Identifier": "ea31b8f9-f0d6-443f-89b6-5ef0cdf035d0",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "7512a4c4-fe87-48b1-bc54-cf7e5f7036d9"
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "CustomerWhisper": "{{contactFlows.RulesEngineCustomerWhisper.arn}}"
+        }
+      },
+      "Identifier": "94d94f00-ffc9-4f55-9a9e-090677ab05e6",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "5d007684-a3e7-4bd2-a601-a7a81c22dba1",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "AgentWhisper": "{{contactFlows.RulesEngineAgentWhisper.arn}}"
+        }
+      },
+      "Identifier": "fb5ff28e-4e63-4f0f-a217-a62c346c622c",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "94d94f00-ffc9-4f55-9a9e-090677ab05e6",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "1"
+      },
+      "Identifier": "6f7049bc-bca1-425c-aad2-b0b65e7c4cdf",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "2"
+      },
+      "Identifier": "9a4d6c86-670c-41f7-8778-2de6bc44b420",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "3"
+      },
+      "Identifier": "e09fcfd8-07c1-494f-a0a9-9cb3d18ccb76",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "4"
+      },
+      "Identifier": "c5fa6128-8c47-43b0-8b8a-356d7f6ab02d",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "5"
+      },
+      "Identifier": "e7db948e-0413-4610-bab8-f76888501ad2",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "6"
+      },
+      "Identifier": "002a887b-c591-4be9-93c2-f85b5c40a8cc",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "7"
+      },
+      "Identifier": "50ccb31b-76aa-4e87-85fd-9981de6297c2",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "8"
+      },
+      "Identifier": "f6a2e201-ecdb-4efe-9e6e-c3b150b09361",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "9"
+      },
+      "Identifier": "bd26253e-d9db-460e-ba97-479f85484dea",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {
+        "QueuePriority": "10"
+      },
+      "Identifier": "329cbba7-db66-48c7-b3ae-390e521c7d86",
+      "Type": "UpdateContactRoutingBehavior",
+      "Transitions": {
+        "NextAction": "fb5ff28e-4e63-4f0f-a217-a62c346c622c"
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "b1be565b-86f5-4568-8fff-3407de70cb5b",
+      "Type": "CheckHoursOfOperation",
+      "Transitions": {
+        "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+        "Conditions": [
+          {
+            "NextAction": "7050d03a-e1a2-4229-b3a1-06ebaee6b608",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "True"
+              ]
+            }
+          },
+          {
+            "NextAction": "b2b80bd3-a193-426f-af16-4d2cb56e47bf",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "False"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "{{contactFlows.RulesEngineError.arn}}"
+      },
+      "Identifier": "5fa1010c-3c74-4313-bce0-14891a3ca95b",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "1af4eb15-4397-4aab-9b50-5933318a642e",
+        "Errors": [
+          {
+            "NextAction": "1af4eb15-4397-4aab-9b50-5933318a642e",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "1af4eb15-4397-4aab-9b50-5933318a642e",
+      "Type": "DisconnectParticipant",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "50465923-0b3a-4fe6-924f-b9ea3f20f21b",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "5fa1010c-3c74-4313-bce0-14891a3ca95b"
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "$.External.CurrentRule_attributeKey0": "$.External.CurrentRule_attributeValue0",
+          "$.External.CurrentRule_attributeKey1": "$.External.CurrentRule_attributeValue1",
+          "$.External.CurrentRule_attributeKey2": "$.External.CurrentRule_attributeValue2",
+          "$.External.CurrentRule_attributeKey3": "$.External.CurrentRule_attributeValue3",
+          "$.External.CurrentRule_attributeKey4": "$.External.CurrentRule_attributeValue4",
+          "$.External.CurrentRule_attributeKey5": "$.External.CurrentRule_attributeValue5",
+          "$.External.CurrentRule_attributeKey6": "$.External.CurrentRule_attributeValue6",
+          "$.External.CurrentRule_attributeKey7": "$.External.CurrentRule_attributeValue7",
+          "$.External.CurrentRule_attributeKey8": "$.External.CurrentRule_attributeValue8",
+          "$.External.CurrentRule_attributeKey9": "$.External.CurrentRule_attributeValue9",
+          "$.External.CurrentRule_attributeKey10": "$.External.CurrentRule_attributeValue10",
+          "$.External.CurrentRule_attributeKey11": "$.External.CurrentRule_attributeValue11",
+          "$.External.CurrentRule_attributeKey12": "$.External.CurrentRule_attributeValue12",
+          "$.External.CurrentRule_attributeKey13": "$.External.CurrentRule_attributeValue13",
+          "$.External.CurrentRule_attributeKey14": "$.External.CurrentRule_attributeValue14",
+          "$.External.CurrentRule_attributeKey15": "$.External.CurrentRule_attributeValue15",
+          "$.External.CurrentRule_attributeKey16": "$.External.CurrentRule_attributeValue16",
+          "$.External.CurrentRule_attributeKey17": "$.External.CurrentRule_attributeValue17",
+          "$.External.CurrentRule_attributeKey18": "$.External.CurrentRule_attributeValue18",
+          "$.External.CurrentRule_attributeKey19": "$.External.CurrentRule_attributeValue19",
+          "$.External.CurrentRule_attributeKey20": "$.External.CurrentRule_attributeValue20",
+          "$.External.CurrentRule_attributeKey21": "$.External.CurrentRule_attributeValue21",
+          "$.External.CurrentRule_attributeKey22": "$.External.CurrentRule_attributeValue22",
+          "$.External.CurrentRule_attributeKey23": "$.External.CurrentRule_attributeValue23",
+          "$.External.CurrentRule_attributeKey24": "$.External.CurrentRule_attributeValue24",
+          "$.External.CurrentRule_attributeKey25": "$.External.CurrentRule_attributeValue25",
+          "$.External.CurrentRule_attributeKey26": "$.External.CurrentRule_attributeValue26",
+          "$.External.CurrentRule_attributeKey27": "$.External.CurrentRule_attributeValue27",
+          "$.External.CurrentRule_attributeKey28": "$.External.CurrentRule_attributeValue28",
+          "$.External.CurrentRule_attributeKey29": "$.External.CurrentRule_attributeValue29",
+          "$.External.CurrentRule_attributeKey30": "$.External.CurrentRule_attributeValue30",
+          "$.External.CurrentRule_attributeKey31": "$.External.CurrentRule_attributeValue31",
+          "$.External.CurrentRule_attributeKey32": "$.External.CurrentRule_attributeValue32",
+          "$.External.CurrentRule_attributeKey33": "$.External.CurrentRule_attributeValue33",
+          "$.External.CurrentRule_attributeKey34": "$.External.CurrentRule_attributeValue34",
+          "$.External.CurrentRule_attributeKey35": "$.External.CurrentRule_attributeValue35",
+          "$.External.CurrentRule_attributeKey36": "$.External.CurrentRule_attributeValue36",
+          "$.External.CurrentRule_attributeKey37": "$.External.CurrentRule_attributeValue37",
+          "$.External.CurrentRule_attributeKey38": "$.External.CurrentRule_attributeValue38",
+          "$.External.CurrentRule_attributeKey39": "$.External.CurrentRule_attributeValue39",
+          "$.External.CurrentRule_attributeKey40": "$.External.CurrentRule_attributeValue40",
+          "$.External.CurrentRule_attributeKey41": "$.External.CurrentRule_attributeValue41",
+          "$.External.CurrentRule_attributeKey42": "$.External.CurrentRule_attributeValue42",
+          "$.External.CurrentRule_attributeKey43": "$.External.CurrentRule_attributeValue43",
+          "$.External.CurrentRule_attributeKey44": "$.External.CurrentRule_attributeValue44",
+          "$.External.CurrentRule_attributeKey45": "$.External.CurrentRule_attributeValue45",
+          "$.External.CurrentRule_attributeKey46": "$.External.CurrentRule_attributeValue46",
+          "$.External.CurrentRule_attributeKey47": "$.External.CurrentRule_attributeValue47",
+          "$.External.CurrentRule_attributeKey48": "$.External.CurrentRule_attributeValue48",
+          "$.External.CurrentRule_attributeKey49": "$.External.CurrentRule_attributeValue49",
+          "$.External.CurrentRule_attributeKey50": "$.External.CurrentRule_attributeValue50",
+          "$.External.CurrentRule_attributeKey51": "$.External.CurrentRule_attributeValue51",
+          "$.External.CurrentRule_attributeKey52": "$.External.CurrentRule_attributeValue52",
+          "$.External.CurrentRule_attributeKey53": "$.External.CurrentRule_attributeValue53",
+          "$.External.CurrentRule_attributeKey54": "$.External.CurrentRule_attributeValue54",
+          "$.External.CurrentRule_attributeKey55": "$.External.CurrentRule_attributeValue55",
+          "$.External.CurrentRule_attributeKey56": "$.External.CurrentRule_attributeValue56",
+          "$.External.CurrentRule_attributeKey57": "$.External.CurrentRule_attributeValue57",
+          "$.External.CurrentRule_attributeKey58": "$.External.CurrentRule_attributeValue58",
+          "$.External.CurrentRule_attributeKey59": "$.External.CurrentRule_attributeValue59",
+          "$.External.CurrentRule_attributeKey60": "$.External.CurrentRule_attributeValue60",
+          "$.External.CurrentRule_attributeKey61": "$.External.CurrentRule_attributeValue61",
+          "$.External.CurrentRule_attributeKey62": "$.External.CurrentRule_attributeValue62",
+          "$.External.CurrentRule_attributeKey63": "$.External.CurrentRule_attributeValue63",
+          "$.External.CurrentRule_attributeKey64": "$.External.CurrentRule_attributeValue64",
+          "$.External.CurrentRule_attributeKey65": "$.External.CurrentRule_attributeValue65",
+          "$.External.CurrentRule_attributeKey66": "$.External.CurrentRule_attributeValue66",
+          "$.External.CurrentRule_attributeKey67": "$.External.CurrentRule_attributeValue67",
+          "$.External.CurrentRule_attributeKey68": "$.External.CurrentRule_attributeValue68",
+          "$.External.CurrentRule_attributeKey69": "$.External.CurrentRule_attributeValue69",
+          "$.External.CurrentRule_attributeKey70": "$.External.CurrentRule_attributeValue70",
+          "$.External.CurrentRule_attributeKey71": "$.External.CurrentRule_attributeValue71",
+          "$.External.CurrentRule_attributeKey72": "$.External.CurrentRule_attributeValue72",
+          "$.External.CurrentRule_attributeKey73": "$.External.CurrentRule_attributeValue73",
+          "$.External.CurrentRule_attributeKey74": "$.External.CurrentRule_attributeValue74",
+          "$.External.CurrentRule_attributeKey75": "$.External.CurrentRule_attributeValue75",
+          "$.External.CurrentRule_attributeKey76": "$.External.CurrentRule_attributeValue76",
+          "$.External.CurrentRule_attributeKey77": "$.External.CurrentRule_attributeValue77",
+          "$.External.CurrentRule_attributeKey78": "$.External.CurrentRule_attributeValue78",
+          "$.External.CurrentRule_attributeKey79": "$.External.CurrentRule_attributeValue79",
+          "$.External.CurrentRule_attributeKey80": "$.External.CurrentRule_attributeValue80",
+          "$.External.CurrentRule_attributeKey81": "$.External.CurrentRule_attributeValue81",
+          "$.External.CurrentRule_attributeKey82": "$.External.CurrentRule_attributeValue82",
+          "$.External.CurrentRule_attributeKey83": "$.External.CurrentRule_attributeValue83",
+          "$.External.CurrentRule_attributeKey84": "$.External.CurrentRule_attributeValue84",
+          "$.External.CurrentRule_attributeKey85": "$.External.CurrentRule_attributeValue85",
+          "$.External.CurrentRule_attributeKey86": "$.External.CurrentRule_attributeValue86",
+          "$.External.CurrentRule_attributeKey87": "$.External.CurrentRule_attributeValue87",
+          "$.External.CurrentRule_attributeKey88": "$.External.CurrentRule_attributeValue88",
+          "$.External.CurrentRule_attributeKey89": "$.External.CurrentRule_attributeValue89",
+          "$.External.CurrentRule_attributeKey90": "$.External.CurrentRule_attributeValue90",
+          "$.External.CurrentRule_attributeKey91": "$.External.CurrentRule_attributeValue91",
+          "$.External.CurrentRule_attributeKey92": "$.External.CurrentRule_attributeValue92",
+          "$.External.CurrentRule_attributeKey93": "$.External.CurrentRule_attributeValue93",
+          "$.External.CurrentRule_attributeKey94": "$.External.CurrentRule_attributeValue94",
+          "$.External.CurrentRule_attributeKey95": "$.External.CurrentRule_attributeValue95",
+          "$.External.CurrentRule_attributeKey96": "$.External.CurrentRule_attributeValue96",
+          "$.External.CurrentRule_attributeKey97": "$.External.CurrentRule_attributeValue97",
+          "$.External.CurrentRule_attributeKey98": "$.External.CurrentRule_attributeValue98",
+          "$.External.CurrentRule_attributeKey99": "$.External.CurrentRule_attributeValue99",
+          "$.External.CurrentRule_attributeKey100": "$.External.CurrentRule_attributeValue100",
+          "$.External.CurrentRule_attributeKey101": "$.External.CurrentRule_attributeValue101",
+          "$.External.CurrentRule_attributeKey102": "$.External.CurrentRule_attributeValue102",
+          "$.External.CurrentRule_attributeKey103": "$.External.CurrentRule_attributeValue103",
+          "$.External.CurrentRule_attributeKey104": "$.External.CurrentRule_attributeValue104",
+          "$.External.CurrentRule_attributeKey105": "$.External.CurrentRule_attributeValue105",
+          "$.External.CurrentRule_attributeKey106": "$.External.CurrentRule_attributeValue106",
+          "$.External.CurrentRule_attributeKey107": "$.External.CurrentRule_attributeValue107",
+          "$.External.CurrentRule_attributeKey108": "$.External.CurrentRule_attributeValue108",
+          "$.External.CurrentRule_attributeKey109": "$.External.CurrentRule_attributeValue109",
+          "$.External.CurrentRule_attributeKey110": "$.External.CurrentRule_attributeValue110",
+          "$.External.CurrentRule_attributeKey111": "$.External.CurrentRule_attributeValue111",
+          "$.External.CurrentRule_attributeKey112": "$.External.CurrentRule_attributeValue112",
+          "$.External.CurrentRule_attributeKey113": "$.External.CurrentRule_attributeValue113",
+          "$.External.CurrentRule_attributeKey114": "$.External.CurrentRule_attributeValue114",
+          "$.External.CurrentRule_attributeKey115": "$.External.CurrentRule_attributeValue115",
+          "$.External.CurrentRule_attributeKey116": "$.External.CurrentRule_attributeValue116",
+          "$.External.CurrentRule_attributeKey117": "$.External.CurrentRule_attributeValue117",
+          "$.External.CurrentRule_attributeKey118": "$.External.CurrentRule_attributeValue118",
+          "$.External.CurrentRule_attributeKey119": "$.External.CurrentRule_attributeValue119",
+          "$.External.CurrentRule_attributeKey120": "$.External.CurrentRule_attributeValue120",
+          "$.External.CurrentRule_attributeKey121": "$.External.CurrentRule_attributeValue121",
+          "$.External.CurrentRule_attributeKey122": "$.External.CurrentRule_attributeValue122",
+          "$.External.CurrentRule_attributeKey123": "$.External.CurrentRule_attributeValue123",
+          "$.External.CurrentRule_attributeKey124": "$.External.CurrentRule_attributeValue124",
+          "$.External.CurrentRule_attributeKey125": "$.External.CurrentRule_attributeValue125",
+          "$.External.CurrentRule_attributeKey126": "$.External.CurrentRule_attributeValue126",
+          "$.External.CurrentRule_attributeKey127": "$.External.CurrentRule_attributeValue127",
+          "$.External.CurrentRule_attributeKey128": "$.External.CurrentRule_attributeValue128",
+          "$.External.CurrentRule_attributeKey129": "$.External.CurrentRule_attributeValue129",
+          "$.External.CurrentRule_attributeKey130": "$.External.CurrentRule_attributeValue130",
+          "$.External.CurrentRule_attributeKey131": "$.External.CurrentRule_attributeValue131",
+          "$.External.CurrentRule_attributeKey132": "$.External.CurrentRule_attributeValue132",
+          "$.External.CurrentRule_attributeKey133": "$.External.CurrentRule_attributeValue133",
+          "$.External.CurrentRule_attributeKey134": "$.External.CurrentRule_attributeValue134",
+          "$.External.CurrentRule_attributeKey135": "$.External.CurrentRule_attributeValue135",
+          "$.External.CurrentRule_attributeKey136": "$.External.CurrentRule_attributeValue136",
+          "$.External.CurrentRule_attributeKey137": "$.External.CurrentRule_attributeValue137",
+          "$.External.CurrentRule_attributeKey138": "$.External.CurrentRule_attributeValue138",
+          "$.External.CurrentRule_attributeKey139": "$.External.CurrentRule_attributeValue139",
+          "$.External.CurrentRule_attributeKey140": "$.External.CurrentRule_attributeValue140",
+          "$.External.CurrentRule_attributeKey141": "$.External.CurrentRule_attributeValue141",
+          "$.External.CurrentRule_attributeKey142": "$.External.CurrentRule_attributeValue142",
+          "$.External.CurrentRule_attributeKey143": "$.External.CurrentRule_attributeValue143",
+          "$.External.CurrentRule_attributeKey144": "$.External.CurrentRule_attributeValue144",
+          "$.External.CurrentRule_attributeKey145": "$.External.CurrentRule_attributeValue145",
+          "$.External.CurrentRule_attributeKey146": "$.External.CurrentRule_attributeValue146",
+          "$.External.CurrentRule_attributeKey147": "$.External.CurrentRule_attributeValue147",
+          "$.External.CurrentRule_attributeKey148": "$.External.CurrentRule_attributeValue148",
+          "$.External.CurrentRule_attributeKey149": "$.External.CurrentRule_attributeValue149",
+          "$.External.CurrentRule_attributeKey150": "$.External.CurrentRule_attributeValue150",
+          "$.External.CurrentRule_attributeKey151": "$.External.CurrentRule_attributeValue151",
+          "$.External.CurrentRule_attributeKey152": "$.External.CurrentRule_attributeValue152",
+          "$.External.CurrentRule_attributeKey153": "$.External.CurrentRule_attributeValue153",
+          "$.External.CurrentRule_attributeKey154": "$.External.CurrentRule_attributeValue154",
+          "$.External.CurrentRule_attributeKey155": "$.External.CurrentRule_attributeValue155",
+          "$.External.CurrentRule_attributeKey156": "$.External.CurrentRule_attributeValue156",
+          "$.External.CurrentRule_attributeKey157": "$.External.CurrentRule_attributeValue157",
+          "$.External.CurrentRule_attributeKey158": "$.External.CurrentRule_attributeValue158",
+          "$.External.CurrentRule_attributeKey159": "$.External.CurrentRule_attributeValue159",
+          "$.External.CurrentRule_attributeKey160": "$.External.CurrentRule_attributeValue160",
+          "$.External.CurrentRule_attributeKey161": "$.External.CurrentRule_attributeValue161",
+          "$.External.CurrentRule_attributeKey162": "$.External.CurrentRule_attributeValue162",
+          "$.External.CurrentRule_attributeKey163": "$.External.CurrentRule_attributeValue163",
+          "$.External.CurrentRule_attributeKey164": "$.External.CurrentRule_attributeValue164",
+          "$.External.CurrentRule_attributeKey165": "$.External.CurrentRule_attributeValue165",
+          "$.External.CurrentRule_attributeKey166": "$.External.CurrentRule_attributeValue166",
+          "$.External.CurrentRule_attributeKey167": "$.External.CurrentRule_attributeValue167",
+          "$.External.CurrentRule_attributeKey168": "$.External.CurrentRule_attributeValue168",
+          "$.External.CurrentRule_attributeKey169": "$.External.CurrentRule_attributeValue169",
+          "$.External.CurrentRule_attributeKey170": "$.External.CurrentRule_attributeValue170",
+          "$.External.CurrentRule_attributeKey171": "$.External.CurrentRule_attributeValue171",
+          "$.External.CurrentRule_attributeKey172": "$.External.CurrentRule_attributeValue172",
+          "$.External.CurrentRule_attributeKey173": "$.External.CurrentRule_attributeValue173",
+          "$.External.CurrentRule_attributeKey174": "$.External.CurrentRule_attributeValue174",
+          "$.External.CurrentRule_attributeKey175": "$.External.CurrentRule_attributeValue175",
+          "$.External.CurrentRule_attributeKey176": "$.External.CurrentRule_attributeValue176",
+          "$.External.CurrentRule_attributeKey177": "$.External.CurrentRule_attributeValue177",
+          "$.External.CurrentRule_attributeKey178": "$.External.CurrentRule_attributeValue178",
+          "$.External.CurrentRule_attributeKey179": "$.External.CurrentRule_attributeValue179",
+          "$.External.CurrentRule_attributeKey180": "$.External.CurrentRule_attributeValue180",
+          "$.External.CurrentRule_attributeKey181": "$.External.CurrentRule_attributeValue181",
+          "$.External.CurrentRule_attributeKey182": "$.External.CurrentRule_attributeValue182",
+          "$.External.CurrentRule_attributeKey183": "$.External.CurrentRule_attributeValue183",
+          "$.External.CurrentRule_attributeKey184": "$.External.CurrentRule_attributeValue184",
+          "$.External.CurrentRule_attributeKey185": "$.External.CurrentRule_attributeValue185",
+          "$.External.CurrentRule_attributeKey186": "$.External.CurrentRule_attributeValue186",
+          "$.External.CurrentRule_attributeKey187": "$.External.CurrentRule_attributeValue187",
+          "$.External.CurrentRule_attributeKey188": "$.External.CurrentRule_attributeValue188",
+          "$.External.CurrentRule_attributeKey189": "$.External.CurrentRule_attributeValue189",
+          "$.External.CurrentRule_attributeKey190": "$.External.CurrentRule_attributeValue190",
+          "$.External.CurrentRule_attributeKey191": "$.External.CurrentRule_attributeValue191",
+          "$.External.CurrentRule_attributeKey192": "$.External.CurrentRule_attributeValue192",
+          "$.External.CurrentRule_attributeKey193": "$.External.CurrentRule_attributeValue193",
+          "$.External.CurrentRule_attributeKey194": "$.External.CurrentRule_attributeValue194",
+          "$.External.CurrentRule_attributeKey195": "$.External.CurrentRule_attributeValue195",
+          "$.External.CurrentRule_attributeKey196": "$.External.CurrentRule_attributeValue196",
+          "$.External.CurrentRule_attributeKey197": "$.External.CurrentRule_attributeValue197",
+          "$.External.CurrentRule_attributeKey198": "$.External.CurrentRule_attributeValue198",
+          "$.External.CurrentRule_attributeKey199": "$.External.CurrentRule_attributeValue199"
+        }
+      },
+      "Identifier": "b0c5c42e-d138-4dc3-a6ad-7e71e84b872d",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "3d7349de-52c4-43d1-8265-8f5452463cff",
+        "Errors": [
+          {
+            "NextAction": "50465923-0b3a-4fe6-924f-b9ea3f20f21b",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Disabled"
+      },
+      "Identifier": "3af713b5-8513-4553-a193-824d2480d522",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "b0c5c42e-d138-4dc3-a6ad-7e71e84b872d"
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "3d7349de-52c4-43d1-8265-8f5452463cff",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "55516752-90df-4cd9-b3fe-8d90f5ec8ae7"
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_attributeCount"
+      },
+      "Identifier": "cb1fa26f-70d3-41ed-8d5b-145979aa3af3",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "55516752-90df-4cd9-b3fe-8d90f5ec8ae7",
+        "Conditions": [
+          {
+            "NextAction": "3af713b5-8513-4553-a193-824d2480d522",
+            "Condition": {
+              "Operator": "NumberGreaterThan",
+              "Operands": [
+                "0"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "55516752-90df-4cd9-b3fe-8d90f5ec8ae7",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_queueRoutingPriority"
+      },
+      "Identifier": "077fc71e-fa45-4b19-ae89-e6032c1cbaf0",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "329cbba7-db66-48c7-b3ae-390e521c7d86",
+        "Conditions": [
+          {
+            "NextAction": "6f7049bc-bca1-425c-aad2-b0b65e7c4cdf",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "1"
+              ]
+            }
+          },
+          {
+            "NextAction": "9a4d6c86-670c-41f7-8778-2de6bc44b420",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "2"
+              ]
+            }
+          },
+          {
+            "NextAction": "e09fcfd8-07c1-494f-a0a9-9cb3d18ccb76",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "3"
+              ]
+            }
+          },
+          {
+            "NextAction": "c5fa6128-8c47-43b0-8b8a-356d7f6ab02d",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "4"
+              ]
+            }
+          },
+          {
+            "NextAction": "e7db948e-0413-4610-bab8-f76888501ad2",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "5"
+              ]
+            }
+          },
+          {
+            "NextAction": "002a887b-c591-4be9-93c2-f85b5c40a8cc",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "6"
+              ]
+            }
+          },
+          {
+            "NextAction": "50ccb31b-76aa-4e87-85fd-9981de6297c2",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "7"
+              ]
+            }
+          },
+          {
+            "NextAction": "f6a2e201-ecdb-4efe-9e6e-c3b150b09361",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "8"
+              ]
+            }
+          },
+          {
+            "NextAction": "bd26253e-d9db-460e-ba97-479f85484dea",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "9"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "329cbba7-db66-48c7-b3ae-390e521c7d86",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.CurrentRule_profileSearchEnabled"
+      },
+      "Identifier": "55516752-90df-4cd9-b3fe-8d90f5ec8ae7",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "077fc71e-fa45-4b19-ae89-e6032c1cbaf0",
+        "Conditions": [
+          {
+            "NextAction": "f2e426d5-6abc-428e-b630-ecc6ac2e7486",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "true"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "077fc71e-fa45-4b19-ae89-e6032c1cbaf0",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "profileSearchKey": "$.External.CurrentRule_profileSearchKey",
+          "profileSearchValue": "$.External.CurrentRule_profileSearchValue"
+        }
+      },
+      "Identifier": "f2e426d5-6abc-428e-b630-ecc6ac2e7486",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "077fc71e-fa45-4b19-ae89-e6032c1cbaf0",
+        "Errors": [
+          {
+            "NextAction": "077fc71e-fa45-4b19-ae89-e6032c1cbaf0",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "CustomerQueue": "{{contactFlows.RulesEngineCustomerQueue.arn}}"
+        }
+      },
+      "Identifier": "5d007684-a3e7-4bd2-a601-a7a81c22dba1",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "4cbf7c31-1996-47a4-a872-f862a19723f4",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "{{contactFlows.RulesEngineError.arn}}"
+      },
+      "Identifier": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "76c95b63-e1f5-4901-b488-d350f47d35c4",
+        "Errors": [
+          {
+            "NextAction": "76c95b63-e1f5-4901-b488-d350f47d35c4",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "QueueId": "$.External.CurrentRule_queueArn"
+      },
+      "Identifier": "e3afa7d0-ad72-4398-8e3d-e4b69bb33ae7",
+      "Type": "UpdateContactTargetQueue",
+      "Transitions": {
+        "NextAction": "b1be565b-86f5-4568-8fff-3407de70cb5b",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "EventHooks": {
+          "CustomerRemaining": "{{contactFlows.RulesEngineDisconnect.arn}}"
+        }
+      },
+      "Identifier": "4cbf7c31-1996-47a4-a872-f862a19723f4",
+      "Type": "UpdateContactEventHooks",
+      "Transitions": {
+        "NextAction": "e3afa7d0-ad72-4398-8e3d-e4b69bb33ae7",
+        "Errors": [
+          {
+            "NextAction": "4a1253b1-feb9-4681-93d5-29bf9b44b399",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
