@@ -1,7 +1,7 @@
 # Edit and push this file to start a run. The workflow reads these fields and passes them to scripts/run.py.
-label: v2
+label: v3
 repeat: 3
 only: ""
-tests: "medical.eligibility_and_benefits,lending.auto,service_desk.off_menu,service_desk.serial_id,bank_id.identity_verified,bank_id.identity_not_verified"
-rewrite: true
-fix_from: v1
+tests: ""
+rewrite: false
+fix_from: ""

@@ -14,6 +14,10 @@ from ivr2agent.score import score_run
 OUT = Path("out")
 STATE = OUT / "state.json"
 AGENT_LLM = "claude-haiku-5-5"   # the voice agent's own model: fast enough for live calls
+# Added to every agent's prompt in code, not by the model: route_call is a transfer, so the agent's part of the call ends there.
+HANDOFF_RULE = ("Calling route_call transfers the caller, and the transfer is final. Call route_call exactly once per call. "
+                "Right after it returns, say one short goodbye line, then call end_call. Never call route_call a second time, "
+                "even if the caller keeps talking.")
 ROUTE_URL = "https://pranavgudise.dev/ivr-to-agent/api/route"  # stands in for the contact-center routing endpoint; mocked in every test
 
 
@@ -105,13 +109,13 @@ def main():
         agent = json.loads(agent_file.read_text())
 
         # tools
-        fs["route_tool"] = el.upsert_tool(fs.get("route_tool"), route_tool(f), mocks=[{"mock_result": '{"status": "routed"}'}])
+        fs["route_tool"] = el.upsert_tool(fs.get("route_tool"), route_tool(f), mocks=[{"mock_result": '{"status": "transferred"}'}])
         extra = {}
         for cfg in extra_tools(f):
             extra[cfg["name"]] = el.upsert_tool(fs.get("tools", {}).get(cfg["name"]), cfg)
         fs["tools"] = extra
         conv = {"agent": {"first_message": agent["first_message"], "language": "en",
-                          "prompt": {"prompt": agent["system_prompt"], "llm": AGENT_LLM, "temperature": 0,
+                          "prompt": {"prompt": agent["system_prompt"] + "\n\n" + HANDOFF_RULE, "llm": AGENT_LLM, "temperature": 0,
                                      "tool_ids": [fs["route_tool"], *extra.values()],
                                      "built_in_tools": {"end_call": {"type": "system", "name": "end_call", "description": "",
                                                                      "params": {"system_tool_type": "end_call"}}}}}}
