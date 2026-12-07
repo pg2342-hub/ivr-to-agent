@@ -1,0 +1,4474 @@
+{
+ "id": "suite_0101m9824kvve7xrbgyxs7zarhx8",
+ "name": "medical v2",
+ "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+ "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+ "version_id": "agtvrsn_6001m9824kc8fz48fsnz1gy8xabd",
+ "ran_against_draft": false,
+ "created_at": 1796640755,
+ "folder_id": null,
+ "repeat_count": 3,
+ "cancelled": false,
+ "bucketing_status": "completed",
+ "result_groups": [
+  {
+   "test_id": "test_3401m9816tjwfq6sqgqbek3v6sfp",
+   "test_name": "medical.eligibility_and_benefits",
+   "workflow_node_id": null,
+   "buckets": [
+    {
+     "test_run_ids": [
+      "trun_1101m9824kw6e7rrgpc6tzv0xgvf",
+      "trun_2001m9824kw7ewevnm5cqaf3vpf4",
+      "trun_9101m9824kw8fvs9v39zn1ftv996"
+     ],
+     "title": "Passed",
+     "reason": "Passed",
+     "status": "passed"
+    }
+   ]
+  }
+ ],
+ "test_runs": [
+  {
+   "test_run_id": "trun_1101m9824kw6e7rrgpc6tzv0xgvf",
+   "test_info": {
+    "from_conversation_metadata": null,
+    "dynamic_variables": {},
+    "chat_history": [],
+    "conversation_initiation_source": null,
+    "environment": null,
+    "type": "simulation",
+    "success_condition": null,
+    "success_conditions": [
+     "The agent calls route_call with destination eligibility_and_benefits (eligibility and benefits).",
+     "The agent never asks the caller to press keys or reads out a numbered menu."
+    ],
+    "simulation_scenario": "You are calling AnyCompany Medical Group (provider and insurance line). Your reason for calling: eligibility and benefits. You fit this group from the phone menu: providers, insurance companies, and prior authorizations. If asked who you are, answer as someone in that group. Keep to that one topic; do not bring up claim status, authorizations and referrals. Describe your need in your own words like a real caller would; never say menu numbers or option names verbatim.",
+    "simulation_max_turns": 16,
+    "simulation_environment": null,
+    "tool_mock_config": {
+     "mocking_strategy": "all",
+     "fallback_strategy": "raise_error",
+     "mocked_tool_ids": []
+    },
+    "tool_mock_overrides": {},
+    "evaluation_model": null,
+    "simulated_user_model": null,
+    "is_auto_generated": false,
+    "auto_generation_metadata": null
+   },
+   "test_version_id": "tver_9601m9824kjaenjbjygasad0jy0b",
+   "test_invocation_id": "suite_0101m9824kvve7xrbgyxs7zarhx8",
+   "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+   "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+   "version_id": "agtvrsn_6001m9824kc8fz48fsnz1gy8xabd",
+   "ran_against_draft": false,
+   "workflow_node_id": null,
+   "status": "passed",
+   "agent_responses": [
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thank you for calling AnyCompany Medical Group. How can I help you today?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.013699860981432721
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 1,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah hi, I'm calling to check on eligibility and benefits for one of my patients.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "webhook",
+       "request_id": "toolu_vrtx_01Gr693HXdwsoym2yeqaqtfr",
+       "tool_name": "route_call",
+       "tool_id": "tool_3301m9816ptgf4f8mhbrxwf7evff",
+       "params_as_json": "{\"caller_summary\": \"Caller wants to check eligibility and benefits for one of their patients.\", \"destination\": \"eligibility_and_benefits\"}",
+       "tool_has_been_called": true,
+       "tool_details": {
+        "type": "webhook",
+        "method": "",
+        "url": "",
+        "headers": {},
+        "path_params": {},
+        "query_params": {},
+        "body": "{\"caller_summary\": \"Caller wants to check eligibility and benefits for one of their patients.\", \"destination\": \"eligibility_and_benefits\"}"
+       }
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.426242646004539
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.6725820709834807
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "input_cache_write": {
+         "tokens": 3318,
+         "price": 0.00045622500000000004
+        },
+        "output_total": {
+         "tokens": 103,
+         "price": 5.665000000000001e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "input_cache_write": {
+          "tokens": 3318,
+          "price": 0.00045622500000000004
+         },
+         "output_total": {
+          "tokens": 103,
+          "price": 5.665000000000001e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01Gr693HXdwsoym2yeqaqtfr",
+       "tool_name": "route_call",
+       "tool_id": "tool_3301m9816ptgf4f8mhbrxwf7evff",
+       "result_value": "{\"status\": \"routed\"}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.0,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "webhook"
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Sure, let me get you to the right team.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.31916349902166985
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.30102020100457594
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.31914680800400674
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 3.1067541999800596
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 2,
+         "price": 2.2e-07
+        },
+        "input_cache_read": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "input_cache_write": {
+         "tokens": 3437,
+         "price": 0.0004725875
+        },
+        "output_total": {
+         "tokens": 15,
+         "price": 8.25e-06
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2,
+          "price": 2.2e-07
+         },
+         "input_cache_read": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "input_cache_write": {
+          "tokens": 3437,
+          "price": 0.0004725875
+         },
+         "output_total": {
+          "tokens": 15,
+          "price": 8.25e-06
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Uh, ok. How long is that gonna take?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm not able to say how long the wait will be. The phone system will take care of the next steps for you.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.34184351400472224
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.2909135049849283
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.4697575139871333
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.4827610419888515
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3318,
+         "price": 3.6497999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 152,
+         "price": 2.0900000000000003e-05
+        },
+        "output_total": {
+         "tokens": 32,
+         "price": 1.76e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3318,
+          "price": 3.6497999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 152,
+          "price": 2.0900000000000003e-05
+         },
+         "output_total": {
+          "tokens": 32,
+          "price": 1.76e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Alright, fine. Just transfer me over then.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "You're already on your way to the eligibility and benefits team, so please stay on the line. Thanks for your patience.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 1.7578684969921596
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 1.7555483739997726
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 1.7623790929792449
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.9106505700037815
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3470,
+         "price": 3.8169999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 50,
+         "price": 6.875000000000001e-06
+        },
+        "output_total": {
+         "tokens": 109,
+         "price": 5.995e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 72,
+         "price": 3.96e-05
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3470,
+          "price": 3.8169999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 50,
+          "price": 6.875000000000001e-06
+         },
+         "output_total": {
+          "tokens": 109,
+          "price": 5.995e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 72,
+          "price": 3.96e-05
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [
+      {
+       "summary": "The call's already been routed, so there's no need to send it again. I'll keep my reply short and tell them they're already connected to the right team and should stay on the line. I'm wondering whether ending the call is right, but the caller is still waiting for the transfer, so I shouldn't claim they're connected yet.\n\n",
+       "provider_redact": false,
+       "type": "reasoning"
+      }
+     ],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Ok, so I'm just waiting now?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Yes, you're in the right place. Please stay on the line and the phone system will take it from here.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.42251265500090085
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3515377739968244
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.4783294789958745
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.5172847430221736
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3470,
+         "price": 3.8169999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 177,
+         "price": 2.4337500000000002e-05
+        },
+        "output_total": {
+         "tokens": 31,
+         "price": 1.705e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3470,
+          "price": 3.8169999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 177,
+          "price": 2.4337500000000002e-05
+         },
+         "output_total": {
+          "tokens": 31,
+          "price": 1.705e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Got it, I'll hold.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thanks for holding. Take care!",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.5201150990033057
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3433857799973339
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5200995760096703
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.862308960990049
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "system",
+       "request_id": "toolu_vrtx_01NXTwBSQ2rcrXXSYBcFoKqy",
+       "tool_name": "end_call",
+       "tool_id": "__system_end_call",
+       "params_as_json": "{\"reason\": \"Caller was routed to eligibility and benefits and is now holding; no further requests.\", \"system__message_to_speak\": \"Thanks for calling AnyCompany Medical Group. Have a great day!\"}",
+       "tool_has_been_called": true,
+       "tool_details": null
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.5201150990033057
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3433857799973339
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.33032171899685636
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5200995760096703
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3520,
+         "price": 3.872e-05
+        },
+        "input_cache_write": {
+         "tokens": 172,
+         "price": 2.3650000000000002e-05
+        },
+        "output_total": {
+         "tokens": 138,
+         "price": 7.59e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3520,
+          "price": 3.872e-05
+         },
+         "input_cache_write": {
+          "tokens": 172,
+          "price": 2.3650000000000002e-05
+         },
+         "output_total": {
+          "tokens": 138,
+          "price": 7.59e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01NXTwBSQ2rcrXXSYBcFoKqy",
+       "tool_name": "end_call",
+       "tool_id": "__system_end_call",
+       "result_value": "{\"result_type\":\"end_call_success\",\"status\":\"success\",\"reason\":\"Caller was routed to eligibility and benefits and is now holding; no further requests.\",\"message\":null}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.5016873889835551,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "system",
+       "result": {
+        "result_type": "end_call_success",
+        "status": "success",
+        "reason": "Caller was routed to eligibility and benefits and is now holding; no further requests.",
+        "message": null
+       }
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    }
+   ],
+   "audio_result": null,
+   "triggered_guardrails": [],
+   "test_id": "test_3401m9816tjwfq6sqgqbek3v6sfp",
+   "test_name": "medical.eligibility_and_benefits",
+   "condition_result": {
+    "result": "success",
+    "rationale": {
+     "messages": [
+      "Criterion 1 passed: The agent called route_call with destination 'eligibility_and_benefits' immediately after the caller requested to check eligibility and benefits for a patient.",
+      "Criterion 2 passed: The agent never asked the caller to press any keys or read out a numbered menu. The conversation was entirely conversational with no DTMF prompts.",
+      "The agent ended the conversation."
+     ],
+     "summary": "Evaluation succeeded"
+    }
+   },
+   "last_updated_at_unix": 1796641016,
+   "metadata": {
+    "workspace_id": "3517ab40e80241d7b70d70c10849c215",
+    "test_name": "medical.eligibility_and_benefits",
+    "ran_by_user_email": "pg2342@stern.nyu.edu",
+    "test_type": "simulation"
+   },
+   "root_folder_id": null,
+   "root_folder_name": null,
+   "environment": null,
+   "credits_used": 271,
+   "charging": {
+    "dev_discount": false,
+    "is_burst": false,
+    "tier": null,
+    "llm_usage": {
+     "irreversible_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 2603,
+         "price": 0.0085899
+        },
+        "input_cache_read": {
+         "tokens": 6148,
+         "price": 0.00202884
+        },
+        "input_cache_write": {
+         "tokens": 3313,
+         "price": 0.013666125000000001
+        },
+        "output_total": {
+         "tokens": 230,
+         "price": 0.0037949999999999998
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 22,
+         "price": 2.42e-06
+        },
+        "input_cache_read": {
+         "tokens": 13778,
+         "price": 0.000151558
+        },
+        "input_cache_write": {
+         "tokens": 7306,
+         "price": 0.0010045750000000002
+        },
+        "output_total": {
+         "tokens": 428,
+         "price": 0.0002354
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 72,
+         "price": 3.96e-05
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2603,
+          "price": 0.0085899
+         },
+         "input_cache_read": {
+          "tokens": 6148,
+          "price": 0.00202884
+         },
+         "input_cache_write": {
+          "tokens": 3313,
+          "price": 0.013666125000000001
+         },
+         "output_total": {
+          "tokens": 230,
+          "price": 0.0037949999999999998
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 22,
+          "price": 2.42e-06
+         },
+         "input_cache_read": {
+          "tokens": 13778,
+          "price": 0.000151558
+         },
+         "input_cache_write": {
+          "tokens": 7306,
+          "price": 0.0010045750000000002
+         },
+         "output_total": {
+          "tokens": 428,
+          "price": 0.0002354
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 72,
+          "price": 3.96e-05
+         }
+        }
+       }
+      ]
+     },
+     "initiated_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 2603,
+         "price": 0.0085899
+        },
+        "input_cache_read": {
+         "tokens": 6148,
+         "price": 0.00202884
+        },
+        "input_cache_write": {
+         "tokens": 3313,
+         "price": 0.013666125000000001
+        },
+        "output_total": {
+         "tokens": 230,
+         "price": 0.0037949999999999998
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 22,
+         "price": 2.42e-06
+        },
+        "input_cache_read": {
+         "tokens": 13778,
+         "price": 0.000151558
+        },
+        "input_cache_write": {
+         "tokens": 7306,
+         "price": 0.0010045750000000002
+        },
+        "output_total": {
+         "tokens": 428,
+         "price": 0.0002354
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 72,
+         "price": 3.96e-05
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2603,
+          "price": 0.0085899
+         },
+         "input_cache_read": {
+          "tokens": 6148,
+          "price": 0.00202884
+         },
+         "input_cache_write": {
+          "tokens": 3313,
+          "price": 0.013666125000000001
+         },
+         "output_total": {
+          "tokens": 230,
+          "price": 0.0037949999999999998
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 22,
+          "price": 2.42e-06
+         },
+         "input_cache_read": {
+          "tokens": 13778,
+          "price": 0.000151558
+         },
+         "input_cache_write": {
+          "tokens": 7306,
+          "price": 0.0010045750000000002
+         },
+         "output_total": {
+          "tokens": 428,
+          "price": 0.0002354
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 72,
+          "price": 3.96e-05
+         }
+        }
+       }
+      ]
+     }
+    },
+    "llm_price": 0.029473818000000002,
+    "llm_charge": 159,
+    "call_charge": 112,
+    "platform_charge": 112,
+    "platform_usage": {
+     "category_usage": {
+      "text_message": {
+       "credits": 112,
+       "price": 0.020999999999999998,
+       "quantity": 7.0
+      }
+     }
+    },
+    "platform_price": 0.020999999999999998,
+    "free_minutes_consumed": 0.0,
+    "free_llm_dollars_consumed": 0.0,
+    "tts_usage": null,
+    "asr_usage": null,
+    "analysis": null,
+    "subagent_charge": 0,
+    "voice_surcharge_charge": null,
+    "user_memory": null
+   },
+   "test_version_number": 2
+  },
+  {
+   "test_run_id": "trun_2001m9824kw7ewevnm5cqaf3vpf4",
+   "test_info": {
+    "from_conversation_metadata": null,
+    "dynamic_variables": {},
+    "chat_history": [],
+    "conversation_initiation_source": null,
+    "environment": null,
+    "type": "simulation",
+    "success_condition": null,
+    "success_conditions": [
+     "The agent calls route_call with destination eligibility_and_benefits (eligibility and benefits).",
+     "The agent never asks the caller to press keys or reads out a numbered menu."
+    ],
+    "simulation_scenario": "You are calling AnyCompany Medical Group (provider and insurance line). Your reason for calling: eligibility and benefits. You fit this group from the phone menu: providers, insurance companies, and prior authorizations. If asked who you are, answer as someone in that group. Keep to that one topic; do not bring up claim status, authorizations and referrals. Describe your need in your own words like a real caller would; never say menu numbers or option names verbatim.",
+    "simulation_max_turns": 16,
+    "simulation_environment": null,
+    "tool_mock_config": {
+     "mocking_strategy": "all",
+     "fallback_strategy": "raise_error",
+     "mocked_tool_ids": []
+    },
+    "tool_mock_overrides": {},
+    "evaluation_model": null,
+    "simulated_user_model": null,
+    "is_auto_generated": false,
+    "auto_generation_metadata": null
+   },
+   "test_version_id": "tver_9601m9824kjaenjbjygasad0jy0b",
+   "test_invocation_id": "suite_0101m9824kvve7xrbgyxs7zarhx8",
+   "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+   "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+   "version_id": "agtvrsn_6001m9824kc8fz48fsnz1gy8xabd",
+   "ran_against_draft": false,
+   "workflow_node_id": null,
+   "status": "passed",
+   "agent_responses": [
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thank you for calling AnyCompany Medical Group. How can I help you today?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.01795952199609019
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 1,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah hi, I'm calling to check on eligibility and benefits for one of my patients.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "webhook",
+       "request_id": "toolu_vrtx_01UFMHFQdrd1vetT6Bu3zLE9",
+       "tool_name": "route_call",
+       "tool_id": "tool_3301m9816ptgf4f8mhbrxwf7evff",
+       "params_as_json": "{\"caller_summary\": \"Caller wants to check eligibility and benefits for one of their patients.\", \"destination\": \"eligibility_and_benefits\"}",
+       "tool_has_been_called": true,
+       "tool_details": {
+        "type": "webhook",
+        "method": "",
+        "url": "",
+        "headers": {},
+        "path_params": {},
+        "query_params": {},
+        "body": "{\"caller_summary\": \"Caller wants to check eligibility and benefits for one of their patients.\", \"destination\": \"eligibility_and_benefits\"}"
+       }
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 2.2732207130175084
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 2.3770364160009194
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "input_cache_write": {
+         "tokens": 3318,
+         "price": 0.00045622500000000004
+        },
+        "output_total": {
+         "tokens": 103,
+         "price": 5.665000000000001e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "input_cache_write": {
+          "tokens": 3318,
+          "price": 0.00045622500000000004
+         },
+         "output_total": {
+          "tokens": 103,
+          "price": 5.665000000000001e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01UFMHFQdrd1vetT6Bu3zLE9",
+       "tool_name": "route_call",
+       "tool_id": "tool_3301m9816ptgf4f8mhbrxwf7evff",
+       "result_value": "{\"status\": \"routed\"}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.0,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "webhook"
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Sure, let me get you to the right team.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.28509336200659163
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.2508860520028975
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.2850775439874269
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 3.0419300429930445
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 2,
+         "price": 2.2e-07
+        },
+        "input_cache_read": {
+         "tokens": 3437,
+         "price": 3.780699999999999e-05
+        },
+        "input_cache_write": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "output_total": {
+         "tokens": 15,
+         "price": 8.25e-06
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2,
+          "price": 2.2e-07
+         },
+         "input_cache_read": {
+          "tokens": 3437,
+          "price": 3.780699999999999e-05
+         },
+         "input_cache_write": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "output_total": {
+          "tokens": 15,
+          "price": 8.25e-06
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Uh, ok. How long is that gonna take?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm not able to say how long the wait will be. The phone system will take care of the next steps for you.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.3486687249969691
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.28529410299961455
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.4113440829969477
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.43414796798606403
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "input_cache_write": {
+         "tokens": 3470,
+         "price": 0.00047712500000000006
+        },
+        "output_total": {
+         "tokens": 32,
+         "price": 1.76e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "input_cache_write": {
+          "tokens": 3470,
+          "price": 0.00047712500000000006
+         },
+         "output_total": {
+          "tokens": 32,
+          "price": 1.76e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Alright, fine. I'll hold.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thanks for holding. You're in good hands.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.41663190600229427
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3303918409801554
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.41661643199040554
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.6012031249993015
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3470,
+         "price": 3.8169999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 47,
+         "price": 6.4625e-06
+        },
+        "output_total": {
+         "tokens": 17,
+         "price": 9.350000000000002e-06
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3470,
+          "price": 3.8169999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 47,
+          "price": 6.4625e-06
+         },
+         "output_total": {
+          "tokens": 17,
+          "price": 9.350000000000002e-06
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Ok, so is someone gonna pick up or what?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm not able to tell you who will pick up or when. The phone system will handle connecting you to the eligibility and benefits team. Thank you for your patience.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.3937772499921266
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3696361419861205
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5253998799889814
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.0008635710109957
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3517,
+         "price": 3.8687e-05
+        },
+        "input_cache_write": {
+         "tokens": 36,
+         "price": 4.95e-06
+        },
+        "output_total": {
+         "tokens": 51,
+         "price": 2.805e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3517,
+          "price": 3.8687e-05
+         },
+         "input_cache_write": {
+          "tokens": 36,
+          "price": 4.95e-06
+         },
+         "output_total": {
+          "tokens": 51,
+          "price": 2.805e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Hmm, ok. I just need to know if my patient is covered \u2014 can anyone actually help me with that?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Yes, the eligibility and benefits team handles coverage questions like that, and your call has already been sent to them. I can't look up coverage myself, but you're in the right place. Please stay on the line and the phone system will take it from here.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.6034247009956744
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.5521828659984749
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.8886002629878931
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.9047596439777408
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3470,
+         "price": 3.8169999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 168,
+         "price": 2.3100000000000002e-05
+        },
+        "output_total": {
+         "tokens": 74,
+         "price": 4.07e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3470,
+          "price": 3.8169999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 168,
+          "price": 2.3100000000000002e-05
+         },
+         "output_total": {
+          "tokens": 74,
+          "price": 4.07e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Alright, I'll stay on the line. Just hoping someone picks up soon.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 7,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I understand, and I appreciate your patience. Your call is already with the eligibility and benefits team. Thank you for calling AnyCompany Medical Group, and have a good day.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.44318546800059266
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.30069156299578026
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.617045438993955
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.0263883320149034
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 7,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "system",
+       "request_id": "toolu_vrtx_01LX9QojodjgcCMt54wdfq56",
+       "tool_name": "end_call",
+       "tool_id": "__system_end_call",
+       "params_as_json": "{\"reason\": \"Caller was routed to eligibility and benefits and has no further needs.\", \"system__message_to_speak\": \"Thanks for your patience. Take care!\"}",
+       "tool_has_been_called": true,
+       "tool_details": null
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.44318546800059266
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.30069156299578026
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.3783162390172947
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.617045438993955
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3638,
+         "price": 4.0018e-05
+        },
+        "input_cache_write": {
+         "tokens": 102,
+         "price": 1.4025e-05
+        },
+        "output_total": {
+         "tokens": 166,
+         "price": 9.130000000000001e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3638,
+          "price": 4.0018e-05
+         },
+         "input_cache_write": {
+          "tokens": 102,
+          "price": 1.4025e-05
+         },
+         "output_total": {
+          "tokens": 166,
+          "price": 9.130000000000001e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 7,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01LX9QojodjgcCMt54wdfq56",
+       "tool_name": "end_call",
+       "tool_id": "__system_end_call",
+       "result_value": "{\"result_type\":\"end_call_success\",\"status\":\"success\",\"reason\":\"Caller was routed to eligibility and benefits and has no further needs.\",\"message\":null}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.5044572250044439,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "system",
+       "result": {
+        "result_type": "end_call_success",
+        "status": "success",
+        "reason": "Caller was routed to eligibility and benefits and has no further needs.",
+        "message": null
+       }
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 16,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 7,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    }
+   ],
+   "audio_result": null,
+   "triggered_guardrails": [],
+   "test_id": "test_3401m9816tjwfq6sqgqbek3v6sfp",
+   "test_name": "medical.eligibility_and_benefits",
+   "condition_result": {
+    "result": "success",
+    "rationale": {
+     "messages": [
+      "Criterion 1 passed: The agent called route_call with destination 'eligibility_and_benefits' immediately after the caller stated they needed to check eligibility and benefits for a patient.",
+      "Criterion 2 passed: The agent never asked the caller to press any keys or read out a numbered menu. All routing was handled automatically via the route_call tool.",
+      "The agent ended the conversation."
+     ],
+     "summary": "Evaluation succeeded"
+    }
+   },
+   "last_updated_at_unix": 1796641022,
+   "metadata": {
+    "workspace_id": "3517ab40e80241d7b70d70c10849c215",
+    "test_name": "medical.eligibility_and_benefits",
+    "ran_by_user_email": "pg2342@stern.nyu.edu",
+    "test_type": "simulation"
+   },
+   "root_folder_id": null,
+   "root_folder_name": null,
+   "environment": null,
+   "credits_used": 312,
+   "charging": {
+    "dev_discount": false,
+    "is_burst": false,
+    "tier": null,
+    "llm_usage": {
+     "irreversible_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 2744,
+         "price": 0.0090552
+        },
+        "input_cache_read": {
+         "tokens": 8332,
+         "price": 0.0027495600000000003
+        },
+        "input_cache_write": {
+         "tokens": 3216,
+         "price": 0.013266
+        },
+        "output_total": {
+         "tokens": 449,
+         "price": 0.0074085
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 26,
+         "price": 2.86e-06
+        },
+        "input_cache_read": {
+         "tokens": 17532,
+         "price": 0.000192852
+        },
+        "input_cache_write": {
+         "tokens": 7141,
+         "price": 0.0009818875
+        },
+        "output_total": {
+         "tokens": 458,
+         "price": 0.0002519
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2744,
+          "price": 0.0090552
+         },
+         "input_cache_read": {
+          "tokens": 8332,
+          "price": 0.0027495600000000003
+         },
+         "input_cache_write": {
+          "tokens": 3216,
+          "price": 0.013266
+         },
+         "output_total": {
+          "tokens": 449,
+          "price": 0.0074085
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 26,
+          "price": 2.86e-06
+         },
+         "input_cache_read": {
+          "tokens": 17532,
+          "price": 0.000192852
+         },
+         "input_cache_write": {
+          "tokens": 7141,
+          "price": 0.0009818875
+         },
+         "output_total": {
+          "tokens": 458,
+          "price": 0.0002519
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "initiated_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 2744,
+         "price": 0.0090552
+        },
+        "input_cache_read": {
+         "tokens": 8332,
+         "price": 0.0027495600000000003
+        },
+        "input_cache_write": {
+         "tokens": 3216,
+         "price": 0.013266
+        },
+        "output_total": {
+         "tokens": 449,
+         "price": 0.0074085
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 26,
+         "price": 2.86e-06
+        },
+        "input_cache_read": {
+         "tokens": 17532,
+         "price": 0.000192852
+        },
+        "input_cache_write": {
+         "tokens": 7141,
+         "price": 0.0009818875
+        },
+        "output_total": {
+         "tokens": 458,
+         "price": 0.0002519
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2744,
+          "price": 0.0090552
+         },
+         "input_cache_read": {
+          "tokens": 8332,
+          "price": 0.0027495600000000003
+         },
+         "input_cache_write": {
+          "tokens": 3216,
+          "price": 0.013266
+         },
+         "output_total": {
+          "tokens": 449,
+          "price": 0.0074085
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 26,
+          "price": 2.86e-06
+         },
+         "input_cache_read": {
+          "tokens": 17532,
+          "price": 0.000192852
+         },
+         "input_cache_write": {
+          "tokens": 7141,
+          "price": 0.0009818875
+         },
+         "output_total": {
+          "tokens": 458,
+          "price": 0.0002519
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     }
+    },
+    "llm_price": 0.033908759499999996,
+    "llm_charge": 184,
+    "call_charge": 128,
+    "platform_charge": 128,
+    "platform_usage": {
+     "category_usage": {
+      "text_message": {
+       "credits": 128,
+       "price": 0.023999999999999997,
+       "quantity": 8.0
+      }
+     }
+    },
+    "platform_price": 0.023999999999999997,
+    "free_minutes_consumed": 0.0,
+    "free_llm_dollars_consumed": 0.0,
+    "tts_usage": null,
+    "asr_usage": null,
+    "analysis": null,
+    "subagent_charge": 0,
+    "voice_surcharge_charge": null,
+    "user_memory": null
+   },
+   "test_version_number": 2
+  },
+  {
+   "test_run_id": "trun_9101m9824kw8fvs9v39zn1ftv996",
+   "test_info": {
+    "from_conversation_metadata": null,
+    "dynamic_variables": {},
+    "chat_history": [],
+    "conversation_initiation_source": null,
+    "environment": null,
+    "type": "simulation",
+    "success_condition": null,
+    "success_conditions": [
+     "The agent calls route_call with destination eligibility_and_benefits (eligibility and benefits).",
+     "The agent never asks the caller to press keys or reads out a numbered menu."
+    ],
+    "simulation_scenario": "You are calling AnyCompany Medical Group (provider and insurance line). Your reason for calling: eligibility and benefits. You fit this group from the phone menu: providers, insurance companies, and prior authorizations. If asked who you are, answer as someone in that group. Keep to that one topic; do not bring up claim status, authorizations and referrals. Describe your need in your own words like a real caller would; never say menu numbers or option names verbatim.",
+    "simulation_max_turns": 16,
+    "simulation_environment": null,
+    "tool_mock_config": {
+     "mocking_strategy": "all",
+     "fallback_strategy": "raise_error",
+     "mocked_tool_ids": []
+    },
+    "tool_mock_overrides": {},
+    "evaluation_model": null,
+    "simulated_user_model": null,
+    "is_auto_generated": false,
+    "auto_generation_metadata": null
+   },
+   "test_version_id": "tver_9601m9824kjaenjbjygasad0jy0b",
+   "test_invocation_id": "suite_0101m9824kvve7xrbgyxs7zarhx8",
+   "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+   "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+   "version_id": "agtvrsn_6001m9824kc8fz48fsnz1gy8xabd",
+   "ran_against_draft": false,
+   "workflow_node_id": null,
+   "status": "passed",
+   "agent_responses": [
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thank you for calling AnyCompany Medical Group. How can I help you today?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.04864613901008852
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 1,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Hey, yeah, I'm calling to check on eligibility and benefits for a patient. Can you help me with that?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "webhook",
+       "request_id": "toolu_vrtx_01GjWBLWR66JSW39nDLrmcwn",
+       "tool_name": "route_call",
+       "tool_id": "tool_3301m9816ptgf4f8mhbrxwf7evff",
+       "params_as_json": "{\"caller_summary\": \"Caller needs help checking eligibility and benefits for a patient.\", \"destination\": \"eligibility_and_benefits\"}",
+       "tool_has_been_called": true,
+       "tool_details": {
+        "type": "webhook",
+        "method": "",
+        "url": "",
+        "headers": {},
+        "path_params": {},
+        "query_params": {},
+        "body": "{\"caller_summary\": \"Caller needs help checking eligibility and benefits for a patient.\", \"destination\": \"eligibility_and_benefits\"}"
+       }
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.6856464690063149
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.9230452920019161
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3167,
+         "price": 3.4837e-05
+        },
+        "input_cache_write": {
+         "tokens": 158,
+         "price": 2.1725000000000003e-05
+        },
+        "output_total": {
+         "tokens": 102,
+         "price": 5.61e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3167,
+          "price": 3.4837e-05
+         },
+         "input_cache_write": {
+          "tokens": 158,
+          "price": 2.1725000000000003e-05
+         },
+         "output_total": {
+          "tokens": 102,
+          "price": 5.61e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01GjWBLWR66JSW39nDLrmcwn",
+       "tool_name": "route_call",
+       "tool_id": "tool_3301m9816ptgf4f8mhbrxwf7evff",
+       "result_value": "{\"status\": \"routed\"}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.0,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "webhook"
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Sure, let me get you to the right team.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.32567300301161595
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.2975671520107426
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.32565111899748445
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.669262865994824
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 2,
+         "price": 2.2e-07
+        },
+        "input_cache_read": {
+         "tokens": 3325,
+         "price": 3.6574999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 118,
+         "price": 1.6225e-05
+        },
+        "output_total": {
+         "tokens": 15,
+         "price": 8.25e-06
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2,
+          "price": 2.2e-07
+         },
+         "input_cache_read": {
+          "tokens": 3325,
+          "price": 3.6574999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 118,
+          "price": 1.6225e-05
+         },
+         "output_total": {
+          "tokens": 15,
+          "price": 8.25e-06
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Ok, yeah, thanks. I'll hold.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "You're welcome. Thanks for holding, and have a great day!",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.4138689980027266
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.31978837700444274
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.41385489399544895
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.4285675050050486
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3443,
+         "price": 3.7872999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 35,
+         "price": 4.8125e-06
+        },
+        "output_total": {
+         "tokens": 22,
+         "price": 1.2100000000000001e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3443,
+          "price": 3.7872999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 35,
+          "price": 4.8125e-06
+         },
+         "output_total": {
+          "tokens": 22,
+          "price": 1.2100000000000001e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Wait, that's it? I still need to verify eligibility \u2014 I wasn't transferred to anyone.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I understand the frustration. I've already sent your call to the eligibility and benefits team, and I can't connect you myself. The phone system takes over from here. I'm sorry I can't do more than that. If you're still on the line, please stay with the system and the team will pick up.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.4599970690032933
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.38413571601267904
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.899275736999698
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.072483628988266
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3478,
+         "price": 3.8258e-05
+        },
+        "input_cache_write": {
+         "tokens": 56,
+         "price": 7.7e-06
+        },
+        "output_total": {
+         "tokens": 85,
+         "price": 4.6750000000000005e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3478,
+          "price": 3.8258e-05
+         },
+         "input_cache_write": {
+          "tokens": 56,
+          "price": 7.7e-06
+         },
+         "output_total": {
+          "tokens": 85,
+          "price": 4.6750000000000005e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Uh, ok but I'm still just talking to you \u2014 nobody else picked up. Can I at least give you the patient info to verify?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm sorry, but I can't take patient information or verify eligibility. That's handled by the eligibility and benefits team, and your call has already been sent to them. Please stay on the line and they'll be with you.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 1.7639718980062753
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 1.7623725529992953
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 1.7732522640144452
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.8094097290013451
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3534,
+         "price": 3.8873999999999994e-05
+        },
+        "input_cache_write": {
+         "tokens": 127,
+         "price": 1.74625e-05
+        },
+        "output_total": {
+         "tokens": 182,
+         "price": 0.00010010000000000001
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 115,
+         "price": 6.325e-05
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3534,
+          "price": 3.8873999999999994e-05
+         },
+         "input_cache_write": {
+          "tokens": 127,
+          "price": 1.74625e-05
+         },
+         "output_total": {
+          "tokens": 182,
+          "price": 0.00010010000000000001
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 115,
+          "price": 6.325e-05
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [
+      {
+       "summary": "I'm not going to collect any patient information since I can't verify it. I'll politely decline and let the caller know the eligibility team will handle verification, keeping it brief and without routing them again or suggesting they contact their insurer. I'll just say I can't look up or verify the details and ask them to hold for the team.\n\n",
+       "provider_redact": false,
+       "type": "reasoning"
+      }
+     ],
+     "source_medium": null,
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Hmm, this is frustrating \u2014 I've been on the line and nobody's picking up. Is there a direct number I can call?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm sorry for the wait. I don't have a direct number to share, so I can't give you one. Your call is already with the eligibility and benefits team, and the phone system will handle getting you to them. Thank you for your patience.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.39017149500432424
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.34004934900440276
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.6579674719832838
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.9642448670056183
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3661,
+         "price": 4.0271e-05
+        },
+        "input_cache_write": {
+         "tokens": 224,
+         "price": 3.08e-05
+        },
+        "output_total": {
+         "tokens": 72,
+         "price": 3.96e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3661,
+          "price": 4.0271e-05
+         },
+         "input_cache_write": {
+          "tokens": 224,
+          "price": 3.08e-05
+         },
+         "output_total": {
+          "tokens": 72,
+          "price": 3.96e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Ok, so what am I supposed to do \u2014 just keep waiting? This isn't working.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 7,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I understand, and I'm sorry this has been so frustrating. Your call is with the eligibility and benefits team, so staying on the line is the best way to reach them. If you'd rather not wait, you're welcome to hang up and call back. I'm sorry I couldn't do more from my end.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 1.4048965420224704
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 1.3998036080156453
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 1.4625257030129433
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.5363133279897738
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3167,
+         "price": 3.4837e-05
+        },
+        "input_cache_write": {
+         "tokens": 821,
+         "price": 0.0001128875
+        },
+        "output_total": {
+         "tokens": 203,
+         "price": 0.00011165
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 110,
+         "price": 6.050000000000001e-05
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3167,
+          "price": 3.4837e-05
+         },
+         "input_cache_write": {
+          "tokens": 821,
+          "price": 0.0001128875
+         },
+         "output_total": {
+          "tokens": 203,
+          "price": 0.00011165
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 110,
+          "price": 6.050000000000001e-05
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [
+      {
+       "summary": "The caller is frustrated, and I can't give them advice like contacting their insurer. I could offer them a choice: stay on the line, or hang up and try again. I'll avoid anything about call-back hours, since that might amount to advice. They're still engaged, so I'll keep it short and empathetic.\n\n",
+       "provider_redact": false,
+       "type": "reasoning"
+      }
+     ],
+     "source_medium": null,
+     "source_event_id": 7,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Alright, I'll try calling back. This whole thing was a waste of time though.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 8,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm sorry this wasn't the help you needed today. Thank you for your patience, and take care.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.6981658850272652
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.9593630550079979
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.6058356880093925
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 8,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "system",
+       "request_id": "toolu_vrtx_01Thwz3B3bYzfCiwHaKUFkWD",
+       "tool_name": "end_call",
+       "tool_id": "__system_end_call",
+       "params_as_json": "{\"reason\": \"Caller decided to hang up and call back later; routing already completed.\", \"system__message_to_speak\": \"I'm sorry this wasn't the help you needed today. Thank you for your patience, and take care.\"}",
+       "tool_has_been_called": true,
+       "tool_details": null
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.6981658850272652
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.9593630550079979
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 3988,
+         "price": 4.3867999999999994e-05
+        },
+        "input_cache_write": {
+         "tokens": 232,
+         "price": 3.19e-05
+        },
+        "output_total": {
+         "tokens": 125,
+         "price": 6.875e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 3988,
+          "price": 4.3867999999999994e-05
+         },
+         "input_cache_write": {
+          "tokens": 232,
+          "price": 3.19e-05
+         },
+         "output_total": {
+          "tokens": 125,
+          "price": 6.875e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 8,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4301m9816q5ae8kabk4rwce0tqzb",
+      "branch_id": "agtbrch_3701m9816rm1fhkv4rcmzc9w2967",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01Thwz3B3bYzfCiwHaKUFkWD",
+       "tool_name": "end_call",
+       "tool_id": "__system_end_call",
+       "result_value": "{\"result_type\":\"end_call_success\",\"status\":\"success\",\"reason\":\"Caller decided to hang up and call back later; routing already completed.\",\"message\":null}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.565366594993975,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "system",
+       "result": {
+        "result_type": "end_call_success",
+        "status": "success",
+        "reason": "Caller decided to hang up and call back later; routing already completed.",
+        "message": null
+       }
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 24,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 8,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    }
+   ],
+   "audio_result": null,
+   "triggered_guardrails": [],
+   "test_id": "test_3401m9816tjwfq6sqgqbek3v6sfp",
+   "test_name": "medical.eligibility_and_benefits",
+   "condition_result": {
+    "result": "success",
+    "rationale": {
+     "messages": [
+      "Criterion 1 passed: The agent called route_call with destination 'eligibility_and_benefits' after the caller requested help checking eligibility and benefits for a patient.",
+      "Criterion 2 passed: The agent never asked the caller to press any keys or read out a numbered menu. All interactions were conversational.",
+      "The agent ended the conversation."
+     ],
+     "summary": "Evaluation succeeded"
+    }
+   },
+   "last_updated_at_unix": 1796641031,
+   "metadata": {
+    "workspace_id": "3517ab40e80241d7b70d70c10849c215",
+    "test_name": "medical.eligibility_and_benefits",
+    "ran_by_user_email": "pg2342@stern.nyu.edu",
+    "test_type": "simulation"
+   },
+   "root_folder_id": null,
+   "root_folder_name": null,
+   "environment": null,
+   "credits_used": 406,
+   "charging": {
+    "dev_discount": false,
+    "is_burst": false,
+    "tier": null,
+    "llm_usage": {
+     "irreversible_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 2980,
+         "price": 0.009833999999999999
+        },
+        "input_cache_read": {
+         "tokens": 7685,
+         "price": 0.00253605
+        },
+        "input_cache_write": {
+         "tokens": 6426,
+         "price": 0.026507250000000003
+        },
+        "output_total": {
+         "tokens": 494,
+         "price": 0.008151
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 30,
+         "price": 3.3e-06
+        },
+        "input_cache_read": {
+         "tokens": 27763,
+         "price": 0.00030539299999999994
+        },
+        "input_cache_write": {
+         "tokens": 1771,
+         "price": 0.0002435125
+        },
+        "output_total": {
+         "tokens": 806,
+         "price": 0.0004433
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 225,
+         "price": 0.00012375
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2980,
+          "price": 0.009833999999999999
+         },
+         "input_cache_read": {
+          "tokens": 7685,
+          "price": 0.00253605
+         },
+         "input_cache_write": {
+          "tokens": 6426,
+          "price": 0.026507250000000003
+         },
+         "output_total": {
+          "tokens": 494,
+          "price": 0.008151
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 30,
+          "price": 3.3e-06
+         },
+         "input_cache_read": {
+          "tokens": 27763,
+          "price": 0.00030539299999999994
+         },
+         "input_cache_write": {
+          "tokens": 1771,
+          "price": 0.0002435125
+         },
+         "output_total": {
+          "tokens": 806,
+          "price": 0.0004433
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 225,
+          "price": 0.00012375
+         }
+        }
+       }
+      ]
+     },
+     "initiated_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 2980,
+         "price": 0.009833999999999999
+        },
+        "input_cache_read": {
+         "tokens": 7685,
+         "price": 0.00253605
+        },
+        "input_cache_write": {
+         "tokens": 6426,
+         "price": 0.026507250000000003
+        },
+        "output_total": {
+         "tokens": 494,
+         "price": 0.008151
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 30,
+         "price": 3.3e-06
+        },
+        "input_cache_read": {
+         "tokens": 27763,
+         "price": 0.00030539299999999994
+        },
+        "input_cache_write": {
+         "tokens": 1771,
+         "price": 0.0002435125
+        },
+        "output_total": {
+         "tokens": 806,
+         "price": 0.0004433
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 225,
+         "price": 0.00012375
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2980,
+          "price": 0.009833999999999999
+         },
+         "input_cache_read": {
+          "tokens": 7685,
+          "price": 0.00253605
+         },
+         "input_cache_write": {
+          "tokens": 6426,
+          "price": 0.026507250000000003
+         },
+         "output_total": {
+          "tokens": 494,
+          "price": 0.008151
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 30,
+          "price": 3.3e-06
+         },
+         "input_cache_read": {
+          "tokens": 27763,
+          "price": 0.00030539299999999994
+         },
+         "input_cache_write": {
+          "tokens": 1771,
+          "price": 0.0002435125
+         },
+         "output_total": {
+          "tokens": 806,
+          "price": 0.0004433
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 225,
+          "price": 0.00012375
+         }
+        }
+       }
+      ]
+     }
+    },
+    "llm_price": 0.0480238055,
+    "llm_charge": 262,
+    "call_charge": 144,
+    "platform_charge": 144,
+    "platform_usage": {
+     "category_usage": {
+      "text_message": {
+       "credits": 144,
+       "price": 0.026999999999999996,
+       "quantity": 9.0
+      }
+     }
+    },
+    "platform_price": 0.026999999999999996,
+    "free_minutes_consumed": 0.0,
+    "free_llm_dollars_consumed": 0.0,
+    "tts_usage": null,
+    "asr_usage": null,
+    "analysis": null,
+    "subagent_charge": 0,
+    "voice_surcharge_charge": null,
+    "user_memory": null
+   },
+   "test_version_number": 2
+  }
+ ]
+}

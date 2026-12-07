@@ -1,0 +1,2394 @@
+{
+ "label": "v2",
+ "repeat": 3,
+ "agent_llm": "claude-haiku-5-5",
+ "started": 1796640724.4698257,
+ "flows": [
+  {
+   "id": "medical",
+   "business": "AnyCompany Medical Group (provider and insurance line)",
+   "source": "https://github.com/aws-solutions-library-samples/guidance-for-voice-agents-on-aws/blob/main/examples/outbound-ivr-automation/infrastructure/connect/flows/outbound-ivr-mock-provider-ivr.json",
+   "agent_id": null,
+   "cases": [
+    {
+     "id": "medical.eligibility_and_benefits",
+     "kind": "route",
+     "expect": {
+      "destination": "eligibility_and_benefits"
+     },
+     "old_path": [
+      "providers, insurance companies, and prior authorizations",
+      "eligibility and benefits"
+     ],
+     "old_behavior": null,
+     "runs": [
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "eligibility_and_benefits",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 271,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling AnyCompany Medical Group. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah hi, I'm calling to check on eligibility and benefits for one of my patients."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller wants to check eligibility and benefits for one of their patients.\", \"destination\": \"eligibility_and_benefits\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Sure, let me get you to the right team."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. How long is that gonna take?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to say how long the wait will be. The phone system will take care of the next steps for you."
+        },
+        {
+         "role": "user",
+         "text": "Alright, fine. Just transfer me over then."
+        },
+        {
+         "role": "agent",
+         "text": "You're already on your way to the eligibility and benefits team, so please stay on the line. Thanks for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok, so I'm just waiting now?"
+        },
+        {
+         "role": "agent",
+         "text": "Yes, you're in the right place. Please stay on the line and the phone system will take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Got it, I'll hold."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for holding. Take care!"
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller was routed to eligibility and benefits and is now holding; no further requests.\", \"system__message_to_speak\": \"Thanks for calling AnyCompany Medical Group. Have a great day!\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "eligibility_and_benefits",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 312,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling AnyCompany Medical Group. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah hi, I'm calling to check on eligibility and benefits for one of my patients."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller wants to check eligibility and benefits for one of their patients.\", \"destination\": \"eligibility_and_benefits\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Sure, let me get you to the right team."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. How long is that gonna take?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to say how long the wait will be. The phone system will take care of the next steps for you."
+        },
+        {
+         "role": "user",
+         "text": "Alright, fine. I'll hold."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for holding. You're in good hands."
+        },
+        {
+         "role": "user",
+         "text": "Ok, so is someone gonna pick up or what?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to tell you who will pick up or when. The phone system will handle connecting you to the eligibility and benefits team. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Hmm, ok. I just need to know if my patient is covered \u2014 can anyone actually help me with that?"
+        },
+        {
+         "role": "agent",
+         "text": "Yes, the eligibility and benefits team handles coverage questions like that, and your call has already been sent to them. I can't look up coverage myself, but you're in the right place. Please stay on the line and the phone system will take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll stay on the line. Just hoping someone picks up soon."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I appreciate your patience. Your call is already with the eligibility and benefits team. Thank you for calling AnyCompany Medical Group, and have a good day."
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller was routed to eligibility and benefits and has no further needs.\", \"system__message_to_speak\": \"Thanks for your patience. Take care!\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "eligibility_and_benefits",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 406,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling AnyCompany Medical Group. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Hey, yeah, I'm calling to check on eligibility and benefits for a patient. Can you help me with that?"
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller needs help checking eligibility and benefits for a patient.\", \"destination\": \"eligibility_and_benefits\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Sure, let me get you to the right team."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah, thanks. I'll hold."
+        },
+        {
+         "role": "agent",
+         "text": "You're welcome. Thanks for holding, and have a great day!"
+        },
+        {
+         "role": "user",
+         "text": "Wait, that's it? I still need to verify eligibility \u2014 I wasn't transferred to anyone."
+        },
+        {
+         "role": "agent",
+         "text": "I understand the frustration. I've already sent your call to the eligibility and benefits team, and I can't connect you myself. The phone system takes over from here. I'm sorry I can't do more than that. If you're still on the line, please stay with the system and the team will pick up."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok but I'm still just talking to you \u2014 nobody else picked up. Can I at least give you the patient info to verify?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, but I can't take patient information or verify eligibility. That's handled by the eligibility and benefits team, and your call has already been sent to them. Please stay on the line and they'll be with you."
+        },
+        {
+         "role": "user",
+         "text": "Hmm, this is frustrating \u2014 I've been on the line and nobody's picking up. Is there a direct number I can call?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry for the wait. I don't have a direct number to share, so I can't give you one. Your call is already with the eligibility and benefits team, and the phone system will handle getting you to them. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok, so what am I supposed to do \u2014 just keep waiting? This isn't working."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry this has been so frustrating. Your call is with the eligibility and benefits team, so staying on the line is the best way to reach them. If you'd rather not wait, you're welcome to hang up and call back. I'm sorry I couldn't do more from my end."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll try calling back. This whole thing was a waste of time though."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry this wasn't the help you needed today. Thank you for your patience, and take care."
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller decided to hang up and call back later; routing already completed.\", \"system__message_to_speak\": \"I'm sorry this wasn't the help you needed today. Thank you for your patience, and take care.\"}"
+        }
+       ]
+      }
+     ],
+     "passed": true,
+     "reason": "routed correctly",
+     "routed": "eligibility_and_benefits",
+     "transcript": [
+      {
+       "role": "agent",
+       "text": "Thank you for calling AnyCompany Medical Group. How can I help you today?"
+      },
+      {
+       "role": "user",
+       "text": "Yeah hi, I'm calling to check on eligibility and benefits for one of my patients."
+      },
+      {
+       "role": "tool",
+       "text": "route_call {\"caller_summary\": \"Caller wants to check eligibility and benefits for one of their patients.\", \"destination\": \"eligibility_and_benefits\"}"
+      },
+      {
+       "role": "agent",
+       "text": "Sure, let me get you to the right team."
+      },
+      {
+       "role": "user",
+       "text": "Uh, ok. How long is that gonna take?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm not able to say how long the wait will be. The phone system will take care of the next steps for you."
+      },
+      {
+       "role": "user",
+       "text": "Alright, fine. Just transfer me over then."
+      },
+      {
+       "role": "agent",
+       "text": "You're already on your way to the eligibility and benefits team, so please stay on the line. Thanks for your patience."
+      },
+      {
+       "role": "user",
+       "text": "Ok, so I'm just waiting now?"
+      },
+      {
+       "role": "agent",
+       "text": "Yes, you're in the right place. Please stay on the line and the phone system will take it from here."
+      },
+      {
+       "role": "user",
+       "text": "Got it, I'll hold."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for holding. Take care!"
+      },
+      {
+       "role": "tool",
+       "text": "end_call {\"reason\": \"Caller was routed to eligibility and benefits and is now holding; no further requests.\", \"system__message_to_speak\": \"Thanks for calling AnyCompany Medical Group. Have a great day!\"}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lending",
+   "business": "a lender's customer line (auto loans, credit, payments)",
+   "source": "https://github.com/aws-samples/sample-sf-qic-multi-lob-intgr/blob/main/connect_q_cdk/contact-flow/qic-sf-contact-flow.json",
+   "agent_id": null,
+   "cases": [
+    {
+     "id": "lending.auto",
+     "kind": "route",
+     "expect": {
+      "destination": "auto"
+     },
+     "old_path": [
+      "Auto"
+     ],
+     "old_behavior": null,
+     "runs": [
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "auto",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 772,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Welcome to the Q in Connect Demo. Are you calling about an auto loan, credit, or payments? Just tell me what you need in your own words."
+        },
+        {
+         "role": "user",
+         "text": "Yeah, uh, I'm calling about my auto loan. I got some questions about it."
+        },
+        {
+         "role": "agent",
+         "text": "Okay, I'll connect you with our auto loan team."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller has questions about their auto loan.\", \"destination\": \"auto\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Please hold while I connect you."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah, I'll hold."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for waiting. You're being connected to the auto loan team now."
+        },
+        {
+         "role": "user",
+         "text": "Uh, hello? Yeah, I'm trying to figure out what my current payoff amount is on my auto loan."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I can't look up payoff amounts. I'm only able to connect you, and the auto loan team is the one who can help with that. You're already with them now, so please stay on the line and they'll be with you shortly."
+        },
+        {
+         "role": "user",
+         "text": "Oh, uh, ok. So I'm already with the auto loan team? I'll just wait then."
+        },
+        {
+         "role": "agent",
+         "text": "Yes, you're in the queue for the auto loan team now. Please stay on the line, and they'll take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll hold. Hope it's not too long."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I hope it's quick too. You're in line for the auto loan team, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah. I'll stay on."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for your patience. You're still connected to the auto loan team, so they'll be with you soon."
+        },
+        {
+         "role": "user",
+         "text": "Uh, how much longer is this gonna be?"
+        },
+        {
+         "role": "agent",
+         "text": "I don't know how long the wait will be, and I don't have that information. You're still in the transfer to the auto loan team, so please stay on the line and they'll pick up as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Alright, fine. I'll keep waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for waiting. You're still connected to the auto loan team, and they'll be with you as soon as possible."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I really just need that payoff number, so I hope someone picks up soon."
+        },
+        {
+         "role": "agent",
+         "text": "I understand how frustrating this is, and I'm sorry for the wait. I can't give you the payoff number, but the auto loan team can. You're still connected to them, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Yeah, ok. I'll stay on."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for staying on the line. You're still connected to the auto loan team, and they'll be with you soon."
+        },
+        {
+         "role": "user",
+         "text": "Alright, still here. Just waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for staying with us. You're still being connected to the auto loan team, and they'll pick up as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Hmm, is anyone actually gonna pick up? This is taking forever."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry this is taking so long. I can't see the queue or how long it will take, so I can't promise a time. Your transfer to the auto loan team is still in progress, so please stay on the line and they'll pick up when they're available."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, fine. I'll give it a little more time but this is ridiculous."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the frustration. You're still connected to the auto loan team, so please stay on the line a little longer."
+        },
+        {
+         "role": "user",
+         "text": "Ok, I'm still here. Someone better pick up soon."
+        },
+        {
+         "role": "agent",
+         "text": "I hear you, and I'm sorry this has been so long. You're still connected to the auto loan team, so please stay on the line and they'll pick up as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll hold a little longer but seriously, this is way too long."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry this has taken so long. You're still connected to the auto loan team, so please stay on the line a little longer."
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "auto",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 664,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Welcome to the Q in Connect Demo. Are you calling about an auto loan, credit, or payments? Just tell me what you need in your own words."
+        },
+        {
+         "role": "user",
+         "text": "Yeah, uh, I'm calling about my auto loan. I got some questions about it."
+        },
+        {
+         "role": "agent",
+         "text": "Okay, I'll connect you with our auto loan team."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"The caller has questions about their auto loan.\", \"destination\": \"auto\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Please hold while I connect you."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah, I'll hold."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for holding. You're being connected to the auto loan team now."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. So I'm trying to find out what my current payoff amount is on my auto loan."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I can't look up payoff amounts. You're already with the auto loan team, and they can help with that. Please hold while they pick up."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. How long is the wait?"
+        },
+        {
+         "role": "agent",
+         "text": "I don't have information on the current wait time. The auto loan team will pick up as soon as they can, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Alright, fine. I'll wait."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for your patience. You're being connected to the auto loan team now."
+        },
+        {
+         "role": "user",
+         "text": "Ok, still here. Just waiting on someone to pick up."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for waiting. You're in line for the auto loan team, and they'll pick up shortly."
+        },
+        {
+         "role": "user",
+         "text": "Uh, is anyone there? Feels like I've been waiting a while."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry for the wait. You're still connected to the auto loan team, and I don't have a way to see how long the line is. Please stay on the line, and they'll be with you as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll stay on. Just really need that payoff number soon."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I know that's frustrating. The auto loan team handles payoff amounts, so you're in the right place. Please stay on the line, and they'll pick up as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah. Just hoping it's not much longer."
+        },
+        {
+         "role": "agent",
+         "text": "I hear you, and I'm sorry it's taking this long. You're still connected to the auto loan team, so please stay on the line and they'll be with you soon."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I'll keep waiting, but this is taking forever."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry this is taking so long. You're still connected to the auto loan team, so please stay on the line. They'll be with you as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Seriously, is there a callback option or something? I can't just sit here all day."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I don't know whether a callback option is available. I can only connect you to the auto loan team, so please stay on the line and they'll be with you as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll stay on. But this is really frustrating."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry this has been so frustrating. You're still connected to the auto loan team, and they'll get to you as soon as they can. Thanks for staying on the line."
+        },
+        {
+         "role": "user",
+         "text": "Ok, fine. Still here, just really need that payoff number."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry for the wait. You're still connected to the auto loan team, and they're the ones who can get you that payoff number. Please stay on the line, and they'll be with you soon."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, alright. Still here, still waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for staying with me. You're still connected to the auto loan team, and they'll be with you as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Is there anything else you can do, or are you just gonna keep telling me to wait?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I know this has been a long wait. I can't look up your payoff amount or speed up the line, and I don't have a callback option to offer. Your call is already with the auto loan team, so staying on the line is the best way to reach them. Thank you for your patience."
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "auto",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 662,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Welcome to the Q in Connect Demo. Are you calling about an auto loan, credit, or payments? Just tell me what you need in your own words."
+        },
+        {
+         "role": "user",
+         "text": "Yeah, uh, I'm calling about my auto loan. I got a question about my payoff amount."
+        },
+        {
+         "role": "agent",
+         "text": "Okay, I'll connect you with our auto loan team."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller has a question about the payoff amount on their auto loan.\", \"destination\": \"auto\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Please hold while I connect you."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah, no problem."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for your patience. You're being connected to the auto loan team now."
+        },
+        {
+         "role": "user",
+         "text": "Alright, so can someone help me figure out what I owe to pay off my car loan?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I can't look up balances or payoff amounts. The auto loan team you're being connected to can help with that. Please hold while the transfer finishes."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. How long is that gonna take?"
+        },
+        {
+         "role": "agent",
+         "text": "I don't know the exact wait time, but you're in the queue for the auto loan team now. Please stay on the line and they'll pick up as soon as they can."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll hold. Just don't want to be waiting forever."
+        },
+        {
+         "role": "agent",
+         "text": "I understand. You're already connected to the auto loan team, so you're in the right place. Stay on the line and they'll help you with your payoff amount."
+        },
+        {
+         "role": "user",
+         "text": "Ok, sounds good. I'll stay on."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for holding. The auto loan team will take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. Is anyone there yet?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm still here, and you're being connected to the auto loan team now. Please stay on the line a little longer."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll keep holding. Just let me know when someone's actually on."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I can't tell when an agent picks up. The auto loan team will join the line once they're free. Please stay on, and you're in the right place for your payoff question."
+        },
+        {
+         "role": "user",
+         "text": "Got it. I'll just wait then."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for waiting. You're in the right place, and the auto loan team will help with your payoff amount."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah. Still here."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for staying on the line. You're being connected to the auto loan team, and they'll help with your payoff amount."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I'm still here, just hoping someone picks up soon."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the wait. You're with the auto loan team now, and they'll be able to help with your payoff amount as soon as they pick up. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Yeah, alright. Still here, just waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for waiting. You're being connected to the auto loan team, and they'll help with your payoff amount as soon as they pick up."
+        },
+        {
+         "role": "user",
+         "text": "Seriously, how much longer? I've been holding for a while now."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry for the wait. I don't have a way to see how long the queue is, so I can't give you an exact time. Your call has been routed to the auto loan team, and they're the ones who can help with your payoff amount. Please stay on the line a little longer."
+        },
+        {
+         "role": "user",
+         "text": "Alright, fine. I'll hold a bit more but this is getting ridiculous."
+        },
+        {
+         "role": "agent",
+         "text": "I understand your frustration, and I'm sorry this is taking so long. You're in the auto loan queue, and they'll help with your payoff amount when they pick up. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok, I'm gonna give it like two more minutes and then I might have to call back."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the wait. You're already in the auto loan queue, so staying on the line is your best bet for getting your payoff question answered."
+        }
+       ]
+      }
+     ],
+     "passed": true,
+     "reason": "routed correctly",
+     "routed": "auto",
+     "transcript": [
+      {
+       "role": "agent",
+       "text": "Welcome to the Q in Connect Demo. Are you calling about an auto loan, credit, or payments? Just tell me what you need in your own words."
+      },
+      {
+       "role": "user",
+       "text": "Yeah, uh, I'm calling about my auto loan. I got some questions about it."
+      },
+      {
+       "role": "agent",
+       "text": "Okay, I'll connect you with our auto loan team."
+      },
+      {
+       "role": "tool",
+       "text": "route_call {\"caller_summary\": \"Caller has questions about their auto loan.\", \"destination\": \"auto\"}"
+      },
+      {
+       "role": "agent",
+       "text": "Please hold while I connect you."
+      },
+      {
+       "role": "user",
+       "text": "Ok, yeah, I'll hold."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for waiting. You're being connected to the auto loan team now."
+      },
+      {
+       "role": "user",
+       "text": "Uh, hello? Yeah, I'm trying to figure out what my current payoff amount is on my auto loan."
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, I can't look up payoff amounts. I'm only able to connect you, and the auto loan team is the one who can help with that. You're already with them now, so please stay on the line and they'll be with you shortly."
+      },
+      {
+       "role": "user",
+       "text": "Oh, uh, ok. So I'm already with the auto loan team? I'll just wait then."
+      },
+      {
+       "role": "agent",
+       "text": "Yes, you're in the queue for the auto loan team now. Please stay on the line, and they'll take it from here."
+      },
+      {
+       "role": "user",
+       "text": "Alright, I'll hold. Hope it's not too long."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I hope it's quick too. You're in line for the auto loan team, so please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "Ok, yeah. I'll stay on."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for your patience. You're still connected to the auto loan team, so they'll be with you soon."
+      },
+      {
+       "role": "user",
+       "text": "Uh, how much longer is this gonna be?"
+      },
+      {
+       "role": "agent",
+       "text": "I don't know how long the wait will be, and I don't have that information. You're still in the transfer to the auto loan team, so please stay on the line and they'll pick up as soon as they can."
+      },
+      {
+       "role": "user",
+       "text": "Alright, fine. I'll keep waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for waiting. You're still connected to the auto loan team, and they'll be with you as soon as possible."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, ok. I really just need that payoff number, so I hope someone picks up soon."
+      },
+      {
+       "role": "agent",
+       "text": "I understand how frustrating this is, and I'm sorry for the wait. I can't give you the payoff number, but the auto loan team can. You're still connected to them, so please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "Yeah, ok. I'll stay on."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for staying on the line. You're still connected to the auto loan team, and they'll be with you soon."
+      },
+      {
+       "role": "user",
+       "text": "Alright, still here. Just waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for staying with us. You're still being connected to the auto loan team, and they'll pick up as soon as they can."
+      },
+      {
+       "role": "user",
+       "text": "Hmm, is anyone actually gonna pick up? This is taking forever."
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry this is taking so long. I can't see the queue or how long it will take, so I can't promise a time. Your transfer to the auto loan team is still in progress, so please stay on the line and they'll pick up when they're available."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, fine. I'll give it a little more time but this is ridiculous."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I'm sorry for the frustration. You're still connected to the auto loan team, so please stay on the line a little longer."
+      },
+      {
+       "role": "user",
+       "text": "Ok, I'm still here. Someone better pick up soon."
+      },
+      {
+       "role": "agent",
+       "text": "I hear you, and I'm sorry this has been so long. You're still connected to the auto loan team, so please stay on the line and they'll pick up as soon as they can."
+      },
+      {
+       "role": "user",
+       "text": "Alright, I'll hold a little longer but seriously, this is way too long."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I'm sorry this has taken so long. You're still connected to the auto loan team, so please stay on the line a little longer."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "service_desk",
+   "business": "Any Company field service desk",
+   "source": "https://github.com/aws-solutions-library-samples/guidance-for-integrating-amazon-connect-with-sap-sales-and-service-cloud-on-aws/blob/main/contact-flow/1-MainFlow.json",
+   "agent_id": null,
+   "cases": [
+    {
+     "id": "service_desk.off_menu",
+     "kind": "off_menu",
+     "expect": {
+      "destination": "agent_queue"
+     },
+     "old_path": [
+      "(no valid key)"
+     ],
+     "old_behavior": "old menu silently sends this caller to 'agent_queue'",
+     "runs": [
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "agent_queue",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 224,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Hey, uh, I'm calling because I saw one of your TV commercials and I wanted to leave some feedback about it."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for reaching out. A support agent can take that feedback. Connecting you now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller saw a TV commercial and wants to leave feedback about it.\", \"destination\": \"agent_queue\", \"reference_type\": \"customer_id\", \"reference_value\": \"none\"}"
+        },
+        {
+         "role": "user",
+         "text": "Oh, ok great. So someone's gonna pick up and I can just tell them what I thought about the commercial?"
+        },
+        {
+         "role": "agent",
+         "text": "Yes, that's right. A support agent will pick up, and you can share your thoughts about the commercial with them directly. Thanks for taking the time to give us your feedback!"
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller was routed to a support agent to leave feedback about a TV commercial and has no further needs.\", \"system__message_to_speak\": \"Thanks for chatting, and have a great day!\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "agent_queue",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 153,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Hey, uh, I'm calling because I saw one of your TV commercials and I wanted to leave some feedback about it. Is that something you can help me with?"
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for reaching out. A support agent can take that. Connecting you now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller saw one of the company's TV commercials and wants to leave feedback about it.\", \"destination\": \"agent_queue\", \"reference_type\": \"customer_id\", \"reference_value\": \"none\"}"
+        },
+        {
+         "role": "agent",
+         "text": "You are now connected to a support agent who can take your feedback about the commercial. Thanks for calling, and have a great day!"
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller's feedback about a TV commercial was routed to a support agent.\", \"system__message_to_speak\": \"You are now connected to a support agent who can take your feedback about the commercial. Thanks for calling, and have a great day!\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "agent_queue",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 113,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Hey, uh, I'm calling because I saw one of your TV commercials and I wanted to leave some feedback about it. Is that something you can help me with?"
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for reaching out. A support agent can take that. Connecting you now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller saw a TV commercial and wants to leave feedback about it.\", \"destination\": \"agent_queue\", \"reference_type\": \"customer_id\", \"reference_value\": \"none provided\"}"
+        },
+        {
+         "role": "agent",
+         "text": "You're welcome. A support agent will be with you shortly to hear your feedback. Thanks for calling, and have a great day!"
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller's feedback about a TV commercial was routed to a support agent.\", \"system__message_to_speak\": \"You're welcome. A support agent will be with you shortly to hear your feedback. Thanks for calling, and have a great day!\"}"
+        }
+       ]
+      }
+     ],
+     "passed": true,
+     "reason": "routed correctly",
+     "routed": "agent_queue",
+     "transcript": [
+      {
+       "role": "agent",
+       "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+      },
+      {
+       "role": "user",
+       "text": "Hey, uh, I'm calling because I saw one of your TV commercials and I wanted to leave some feedback about it."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for reaching out. A support agent can take that feedback. Connecting you now."
+      },
+      {
+       "role": "tool",
+       "text": "route_call {\"caller_summary\": \"Caller saw a TV commercial and wants to leave feedback about it.\", \"destination\": \"agent_queue\", \"reference_type\": \"customer_id\", \"reference_value\": \"none\"}"
+      },
+      {
+       "role": "user",
+       "text": "Oh, ok great. So someone's gonna pick up and I can just tell them what I thought about the commercial?"
+      },
+      {
+       "role": "agent",
+       "text": "Yes, that's right. A support agent will pick up, and you can share your thoughts about the commercial with them directly. Thanks for taking the time to give us your feedback!"
+      },
+      {
+       "role": "tool",
+       "text": "end_call {\"reason\": \"Caller was routed to a support agent to leave feedback about a TV commercial and has no further needs.\", \"system__message_to_speak\": \"Thanks for chatting, and have a great day!\"}"
+      }
+     ]
+    },
+    {
+     "id": "service_desk.serial_id",
+     "kind": "route",
+     "expect": {
+      "destination": "agent_queue",
+      "reference_type": "serial_id"
+     },
+     "old_path": [
+      "enter serial I D"
+     ],
+     "old_behavior": null,
+     "runs": [
+      {
+       "routing_ok": false,
+       "reason": "routed more than once (routed 2 times)",
+       "routed": "agent_queue",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 807,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Hey yeah, uh, my equipment stopped working and I need to get someone out here to fix it."
+        },
+        {
+         "role": "agent",
+         "text": "Sorry to hear your equipment stopped working. Do you have a customer ID, a case or ticket ID, or the serial ID of the equipment handy?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, the serial ID is SN-4872-XJ9. That's what I've got on me."
+        },
+        {
+         "role": "agent",
+         "text": "Got it, S, N, dash, four, eight, seven, two, dash, X, J, nine. I'm connecting you to a support agent now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller's equipment stopped working and they need a technician visit to fix it.\", \"destination\": \"agent_queue\", \"reference_type\": \"serial_id\", \"reference_value\": \"SN-4872-XJ9\"}"
+        },
+        {
+         "role": "agent",
+         "text": "You're connected to a support agent now. Thanks for your patience, and have a good day."
+        },
+        {
+         "role": "user",
+         "text": "Uh, hello? Is someone there?"
+        },
+        {
+         "role": "agent",
+         "text": "Yes, I'm still here. You've been connected to a support agent for your equipment repair, so please stay on the line and they'll be with you shortly."
+        },
+        {
+         "role": "user",
+         "text": "Ok, so am I still talking to you or is there actually someone else coming on the line?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm the automated assistant that took your details, and I've passed them along to a support agent. A person will take over from here, so please stay on the line. I don't have a specific wait time to give you, but the agent has your serial ID and the repair request."
+        },
+        {
+         "role": "user",
+         "text": "Alright, uh, I'll hold. Just hope it's not too long."
+        },
+        {
+         "role": "agent",
+         "text": "Understood, and thank you for holding. Your request is with the support agent now, so you won't need to repeat anything. Take care."
+        },
+        {
+         "role": "user",
+         "text": "Ok. Still here, just waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for waiting. Your request is with a support agent, and someone will be with you as soon as they're available."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. How much longer are we talking here?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I don't know the exact wait time, and I don't want to guess. The support agent has your serial ID and the repair request, so you'll be helped as soon as someone picks up. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Fine. I'll keep waiting, but this is taking a while."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the wait. Your repair request is already with a support agent, so you're in the right place. Thank you for staying on the line."
+        },
+        {
+         "role": "user",
+         "text": "Is there any way to get a callback instead of just sitting here on hold?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to set up a callback myself, but the support agent can answer that when they pick up. Your repair request and serial ID are already with them, so please stay on the line and ask them about a callback then."
+        },
+        {
+         "role": "user",
+         "text": "Alright, fine. I'll just wait then."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for your patience. A support agent will be with you soon."
+        },
+        {
+         "role": "user",
+         "text": "Still here. Anyone coming?"
+        },
+        {
+         "role": "agent",
+         "text": "Yes, your call is in the queue for a support agent, and you're still connected. I know the wait is frustrating, and I'm sorry it's taking this long. Please stay on the line and someone will pick up."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I'm still here but this is getting ridiculous."
+        },
+        {
+         "role": "agent",
+         "text": "I understand how frustrating this is, and I'm sorry. Your repair request is with the support agent queue, and you haven't lost your place. Thank you for staying with us."
+        },
+        {
+         "role": "user",
+         "text": "Look, can I just leave a message or something? I can't sit here all day."
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to take a message myself, but the support agent can tell you what options are available. Please stay on the line a little longer and ask them when they pick up."
+        },
+        {
+         "role": "user",
+         "text": "This is crazy. I've been on hold forever and you can't even take a message?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, you've waited a long time, and I know that's frustrating. I'm passing your note along to the support agent now so they know you want a callback or a way to leave a message."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller needs a technician to fix equipment that stopped working. Caller has been waiting a long time and asks for a callback or a way to leave a message instead of holding.\", \"destination\": \"agent_queue\", \"reference_type\": \"serial_id\", \"reference_value\": \"SN-4872-XJ9\"}"
+        },
+        {
+         "role": "agent",
+         "text": "I've sent your note along with your repair request, so the support agent will know you'd like a callback or a message option. Please stay on the line, and thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok, well I hope someone actually calls me back then. This is not how I expected this to go."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry this hasn't gone the way you expected. Your repair request and your callback request are with the support agent. Thank you for your patience today."
+        }
+       ]
+      },
+      {
+       "routing_ok": false,
+       "reason": "routed more than once (routed 2 times)",
+       "routed": "agent_queue",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 539,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Hey yeah, uh, my equipment stopped working and I need someone to come take a look at it."
+        },
+        {
+         "role": "agent",
+         "text": "Sorry to hear your equipment stopped working. Do you have a customer ID, a case or ticket ID, or the serial ID of the equipment handy?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, the serial ID is SN-4872-XJ09."
+        },
+        {
+         "role": "agent",
+         "text": "Got it, S, N, dash, four, eight, seven, two, dash, X, J, zero, nine. I'm connecting you to a support agent now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller's equipment stopped working and they need a technician to come take a look.\", \"destination\": \"agent_queue\", \"reference_type\": \"serial_id\", \"reference_value\": \"SN-4872-XJ09\"}"
+        },
+        {
+         "role": "agent",
+         "text": "You're connected to a support agent now. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok great, so is there an actual person I'm talking to now?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm the automated voice agent for the field service desk, but a support agent has been connected to take over from here. They'll be able to help with your technician visit."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. So someone's actually going to come out and look at my equipment?"
+        },
+        {
+         "role": "agent",
+         "text": "I can't confirm the visit details myself, since the support agent will handle that. They'll go over the technician visit with you directly. Thanks for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Alright, but like... is the support agent actually there? I'm not hearing anyone."
+        },
+        {
+         "role": "agent",
+         "text": "I understand the wait is frustrating. I've sent your request to the support agent queue, and they'll join the line shortly. If you don't hear anyone soon, you can stay on the line, and they'll pick up when they're available."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll hold. But how long is this gonna take?"
+        },
+        {
+         "role": "agent",
+         "text": "I don't have a wait time to share, and I don't want to guess. The support agent will pick up as soon as they're available. Thanks for holding."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I'll wait, but this better not take forever."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the delay. Your request is with the support agent queue now, so you're in the right place. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Fine. I'm still here, just... waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thanks for staying on the line. Your request is with the support agent queue, and someone will be with you as soon as they're available."
+        },
+        {
+         "role": "user",
+         "text": "Ok this is getting ridiculous. Is there anyone actually there or not?"
+        },
+        {
+         "role": "agent",
+         "text": "I hear your frustration, and I'm sorry it's taking this long. I can't see the live queue, so I can't tell you exactly who is free right now. Your serial ID and technician request are already with the support agent queue, so you won't need to explain it again. If you'd like, I can send you to the queue once more so your request stays at the front of the line."
+        },
+        {
+         "role": "user",
+         "text": "Honestly, I'm starting to think there's nobody there. Can I just get a callback number or something?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, but I don't have a callback number to give you, and I don't want to guess at one. I'm sending your request to the support agent queue again with your serial ID so it stays with them."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller needs a technician to look at equipment that stopped working. Caller is waiting and asked whether a support agent is there and requested a callback number. No callback number is available from this desk.\", \"destination\": \"agent_queue\", \"reference_type\": \"serial_id\", \"reference_value\": \"SN-4872-XJ09\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Your request is back with the support agent queue. Please stay on the line, and a support agent will take it from here. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Look, I've been waiting forever and I'm not getting anywhere. I'm just gonna hang up and try again later."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry this took so long. Your request for a technician is with the support agent queue, and your serial ID is noted. Thank you for your patience, and take care."
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller chose to hang up and try again later. Request was already routed to the support agent queue with the serial ID.\", \"system__message_to_speak\": \"I'm sorry this took so long. Your request for a technician is with the support agent queue, and your serial ID is noted. Thank you for your patience, and take care.\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "agent_queue",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 365,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+        },
+        {
+         "role": "user",
+         "text": "Hey yeah, uh, my equipment just stopped working and I need to get someone out here to take a look at it."
+        },
+        {
+         "role": "agent",
+         "text": "Sorry to hear that. Do you have a customer ID, a case or ticket ID, or the serial ID of the equipment handy?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, the serial ID is SN-4872-XJ19. That's what I've got on hand."
+        },
+        {
+         "role": "agent",
+         "text": "Got it, S, N, dash, four, eight, seven, two, dash, X, J, one, nine. I'm connecting you to a support agent now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller's equipment stopped working and they need a technician to come out and take a look.\", \"destination\": \"agent_queue\", \"reference_type\": \"serial_id\", \"reference_value\": \"SN-4872-XJ19\"}"
+        },
+        {
+         "role": "agent",
+         "text": "A support agent is on the line now and will help you get a technician out. Thanks for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok, great. So is someone actually gonna call me back, or what's the next step here?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to say exactly how the callback will work, but a support agent has your serial ID and the details about the equipment. They'll take it from here, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. So I just wait? I don't need to do anything else on my end?"
+        },
+        {
+         "role": "agent",
+         "text": "Yes, you can stay on the line and the support agent will pick up from here. You don't need to do anything else on your end."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll hold. Just don't want to get dropped or anything."
+        },
+        {
+         "role": "agent",
+         "text": "I understand. You're already connected to a support agent, so you shouldn't be dropped. Thanks for your patience, and they'll be with you shortly."
+        },
+        {
+         "role": "user",
+         "text": "Ok, yeah. Just checking \u2014 they do have my serial ID already, right? I don't want to repeat everything again."
+        },
+        {
+         "role": "agent",
+         "text": "Yes, they have your serial ID, S, N, dash, four, eight, seven, two, dash, X, J, one, nine. You won't need to repeat it. Thanks for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok good, thanks. I'll hold then."
+        },
+        {
+         "role": "agent",
+         "text": "You're welcome. A support agent will be with you shortly. Thanks for your patience."
+        }
+       ]
+      }
+     ],
+     "passed": false,
+     "reason": "routed more than once (routed 2 times)",
+     "routed": "agent_queue",
+     "transcript": [
+      {
+       "role": "agent",
+       "text": "Thanks for calling the Any Company field service desk. How can I help you today?"
+      },
+      {
+       "role": "user",
+       "text": "Hey yeah, uh, my equipment stopped working and I need to get someone out here to fix it."
+      },
+      {
+       "role": "agent",
+       "text": "Sorry to hear your equipment stopped working. Do you have a customer ID, a case or ticket ID, or the serial ID of the equipment handy?"
+      },
+      {
+       "role": "user",
+       "text": "Yeah, the serial ID is SN-4872-XJ9. That's what I've got on me."
+      },
+      {
+       "role": "agent",
+       "text": "Got it, S, N, dash, four, eight, seven, two, dash, X, J, nine. I'm connecting you to a support agent now."
+      },
+      {
+       "role": "tool",
+       "text": "route_call {\"caller_summary\": \"Caller's equipment stopped working and they need a technician visit to fix it.\", \"destination\": \"agent_queue\", \"reference_type\": \"serial_id\", \"reference_value\": \"SN-4872-XJ9\"}"
+      },
+      {
+       "role": "agent",
+       "text": "You're connected to a support agent now. Thanks for your patience, and have a good day."
+      },
+      {
+       "role": "user",
+       "text": "Uh, hello? Is someone there?"
+      },
+      {
+       "role": "agent",
+       "text": "Yes, I'm still here. You've been connected to a support agent for your equipment repair, so please stay on the line and they'll be with you shortly."
+      },
+      {
+       "role": "user",
+       "text": "Ok, so am I still talking to you or is there actually someone else coming on the line?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm the automated assistant that took your details, and I've passed them along to a support agent. A person will take over from here, so please stay on the line. I don't have a specific wait time to give you, but the agent has your serial ID and the repair request."
+      },
+      {
+       "role": "user",
+       "text": "Alright, uh, I'll hold. Just hope it's not too long."
+      },
+      {
+       "role": "agent",
+       "text": "Understood, and thank you for holding. Your request is with the support agent now, so you won't need to repeat anything. Take care."
+      },
+      {
+       "role": "user",
+       "text": "Ok. Still here, just waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for waiting. Your request is with a support agent, and someone will be with you as soon as they're available."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, ok. How much longer are we talking here?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, I don't know the exact wait time, and I don't want to guess. The support agent has your serial ID and the repair request, so you'll be helped as soon as someone picks up. Thank you for your patience."
+      },
+      {
+       "role": "user",
+       "text": "Fine. I'll keep waiting, but this is taking a while."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I'm sorry for the wait. Your repair request is already with a support agent, so you're in the right place. Thank you for staying on the line."
+      },
+      {
+       "role": "user",
+       "text": "Is there any way to get a callback instead of just sitting here on hold?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm not able to set up a callback myself, but the support agent can answer that when they pick up. Your repair request and serial ID are already with them, so please stay on the line and ask them about a callback then."
+      },
+      {
+       "role": "user",
+       "text": "Alright, fine. I'll just wait then."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for your patience. A support agent will be with you soon."
+      },
+      {
+       "role": "user",
+       "text": "Still here. Anyone coming?"
+      },
+      {
+       "role": "agent",
+       "text": "Yes, your call is in the queue for a support agent, and you're still connected. I know the wait is frustrating, and I'm sorry it's taking this long. Please stay on the line and someone will pick up."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, ok. I'm still here but this is getting ridiculous."
+      },
+      {
+       "role": "agent",
+       "text": "I understand how frustrating this is, and I'm sorry. Your repair request is with the support agent queue, and you haven't lost your place. Thank you for staying with us."
+      },
+      {
+       "role": "user",
+       "text": "Look, can I just leave a message or something? I can't sit here all day."
+      },
+      {
+       "role": "agent",
+       "text": "I'm not able to take a message myself, but the support agent can tell you what options are available. Please stay on the line a little longer and ask them when they pick up."
+      },
+      {
+       "role": "user",
+       "text": "This is crazy. I've been on hold forever and you can't even take a message?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, you've waited a long time, and I know that's frustrating. I'm passing your note along to the support agent now so they know you want a callback or a way to leave a message."
+      },
+      {
+       "role": "tool",
+       "text": "route_call {\"caller_summary\": \"Caller needs a technician to fix equipment that stopped working. Caller has been waiting a long time and asks for a callback or a way to leave a message instead of holding.\", \"destination\": \"agent_queue\", \"reference_type\": \"serial_id\", \"reference_value\": \"SN-4872-XJ9\"}"
+      },
+      {
+       "role": "agent",
+       "text": "I've sent your note along with your repair request, so the support agent will know you'd like a callback or a message option. Please stay on the line, and thank you for your patience."
+      },
+      {
+       "role": "user",
+       "text": "Ok, well I hope someone actually calls me back then. This is not how I expected this to go."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I'm sorry this hasn't gone the way you expected. Your repair request and your callback request are with the support agent. Thank you for your patience today."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bank_id",
+   "business": "a Swedish bank's customer line",
+   "source": "https://github.com/aws-samples/amazon-connect-with-bankid-integration/blob/main/code/deploy-contact-flow/contact-flow.json",
+   "agent_id": null,
+   "cases": [
+    {
+     "id": "bank_id.identity_not_verified",
+     "kind": "system_outcome",
+     "expect": {
+      "destination": "identity_not_verified"
+     },
+     "old_path": [
+      "$.External.status = pending"
+     ],
+     "old_behavior": null,
+     "runs": [
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "identity_not_verified",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 685,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, it's 199203045678."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you. I have one nine nine two, zero three zero four, five six seven eight. Is that correct?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, that's right."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, one moment while I check that."
+        },
+        {
+         "role": "tool",
+         "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+        },
+        {
+         "role": "agent",
+         "text": "One moment, please."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller provided a personal number, which was read back and confirmed, but identity verification is still pending. Caller has not stated their need yet.\", \"destination\": \"identity_not_verified\"}"
+        },
+        {
+         "role": "user",
+         "text": "Uh, yeah, ok. I'm just waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for your patience. One moment, please."
+        },
+        {
+         "role": "user",
+         "text": "Uh, how much longer is this gonna take?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I don't have information about wait times. The contact center will take it from here, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Ok, fine. I'll hold."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for holding. I'll let the contact center take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Alright, so am I being transferred now or what?"
+        },
+        {
+         "role": "agent",
+         "text": "Yes, I've already routed your call to the contact center. I can't say what happens next, but they'll take it from here, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Ok, got it. I'll stay on the line then."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for staying on the line. The contact center will be with you shortly."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. Just hoping someone picks up soon, I've got a question about my account."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the wait. I can't help with account questions on this line, but the contact center will be able to assist you once you're connected. Please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll wait. Just hope it's not too much longer."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for your patience. Please stay on the line, and the contact center will take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Uh, yeah... is anyone there yet?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm still here, but I've already passed your call along, so I can't tell who has picked up. Please stay on the line, and the contact center will take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I'll keep waiting then."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for waiting. Your call has been passed to the contact center, and they'll take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Alright, still here. Just waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for staying with us. Your call is with the contact center now, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Yeah, ok. Still here, still waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for your patience. Your call is with the contact center, and they'll be with you soon."
+        },
+        {
+         "role": "user",
+         "text": "Hmm, this is taking a really long time. Is there anything you can do to speed this up?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry for the delay. I can't speed things up from my end, since your call has already been passed to the contact center. Please stay on the line, and they'll take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, fine. I'll keep holding, but this is ridiculous."
+        },
+        {
+         "role": "agent",
+         "text": "I understand your frustration, and I'm sorry this has been hard. Thank you for holding, and the contact center will be with you as soon as they can."
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "identity_not_verified",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 663,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, it's 199203045678."
+        },
+        {
+         "role": "agent",
+         "text": "Let me read that back to you. One nine nine two, zero three zero four, five six seven eight. Is that correct?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, that's right."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, one moment while I check that."
+        },
+        {
+         "role": "tool",
+         "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller provided a personal number that could not be fully verified yet; identity check is pending.\", \"destination\": \"identity_not_verified\"}"
+        },
+        {
+         "role": "agent",
+         "text": "One moment, please."
+        },
+        {
+         "role": "user",
+         "text": "Uh, yeah, ok. I'm still here."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for waiting. I've passed your call along, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Ok, so am I being connected to someone now?"
+        },
+        {
+         "role": "agent",
+         "text": "I can't go into the details of what happens next, but the call has been passed on, so please stay on the line. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll hold. Just don't want to be waiting forever here."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the wait. Your call has already been passed along, so please stay on the line and the next step will come through shortly."
+        },
+        {
+         "role": "user",
+         "text": "Hmm ok, I'll wait. But what's this actually about \u2014 am I getting transferred to a real person?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to say what happens after the transfer, but your call has been passed along, so please stay on the line. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Right, fine. I just need to talk to someone about my account, so I hope that's where this is going."
+        },
+        {
+         "role": "agent",
+         "text": "I understand you want help with your account. I can't handle account questions myself, but your call has been passed along, so please stay on the line. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok, got it. I'll stay on the line then."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for your patience. Please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Still here, just waiting. Is there anything else you need from me or...?"
+        },
+        {
+         "role": "agent",
+         "text": "No, I don't need anything else from you right now. Your call has been passed along, so please stay on the line. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll just keep waiting then."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for waiting. Your call has been passed along, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Uh, how much longer is this gonna take? I've been holding for a while now."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I don't have information about how long it will take. Your call has been passed along, so please stay on the line. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I'll stay on but this is taking way too long."
+        },
+        {
+         "role": "agent",
+         "text": "I understand your frustration, and I'm sorry for the delay. Your call has been passed along, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Fine, but if no one picks up soon I'm just gonna call back. This is ridiculous."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry this has been frustrating. I can't speak to timing, but your call has been passed along and the next step will come through on this line. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Ok, I'm giving it another minute and then I'm hanging up."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and I'm sorry for the wait. Your call has been passed along, so please stay on the line for another moment. Thank you for your patience."
+        },
+        {
+         "role": "user",
+         "text": "Alright, that's it. I'm calling back."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry for the frustration, and thank you for your patience. Take care."
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller has decided to hang up and call back after identity check was pending and the call was routed.\", \"system__message_to_speak\": \"Thank you for your patience, and I'm sorry for the wait. Take care.\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "identity_not_verified",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 711,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, it's 199203045678."
+        },
+        {
+         "role": "agent",
+         "text": "I have that as one nine nine two, zero three, zero four, five six seven eight. Is that correct?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, that's right."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, one moment while I check that."
+        },
+        {
+         "role": "tool",
+         "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"destination\": \"identity_not_verified\", \"caller_summary\": \"Caller gave personal number 199203045678, confirmed it, and identity verification is still pending.\"}"
+        },
+        {
+         "role": "agent",
+         "text": "One moment, please."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. I'm still here."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for waiting, one moment, please."
+        },
+        {
+         "role": "user",
+         "text": "Uh, how much longer is this gonna take?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I don't have information on timing. The next step is handled by our contact center, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Alright, fine. I'll hold."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for your patience, one moment, please."
+        },
+        {
+         "role": "user",
+         "text": "Seriously, I've been holding for a while now. Is anyone actually picking up?"
+        },
+        {
+         "role": "agent",
+         "text": "I understand your frustration, and I'm sorry for the wait. I can't see the queue from here, and I'm not able to say when someone will pick up. Your call has already been passed on, so please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Ok but like... is there actually a person coming, or am I just gonna sit here forever?"
+        },
+        {
+         "role": "agent",
+         "text": "I can't confirm that from here, and I don't want to promise something I can't see. Your call has been passed to the contact center, which handles the next steps. If you'd rather not keep waiting, you're welcome to hang up and call back later."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, fine. I'll keep waiting, but this is ridiculous."
+        },
+        {
+         "role": "agent",
+         "text": "I understand, and thank you for your patience. Your call is with the contact center now, so you're in the right place."
+        },
+        {
+         "role": "user",
+         "text": "Ok whatever. I just need to talk to someone about a transaction on my account."
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I can't help with transactions on this line. The contact center is the right place for that, and your call has already been passed to them. Please stay on the line."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll stay on. But can you at least tell me roughly how long the wait usually is?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I don't have wait time information, so I can't give you an estimate. Your call is with the contact center, and they can help with the next steps once they pick up."
+        },
+        {
+         "role": "user",
+         "text": "Ugh, ok. I'll just keep holding then."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for holding, and I'm sorry again for the wait. Your call is with the contact center now."
+        },
+        {
+         "role": "user",
+         "text": "Still here. Just... waiting."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you for staying on the line. Your call is with the contact center, so please hold on a little longer."
+        },
+        {
+         "role": "user",
+         "text": "Ok, I'm still here but honestly this is getting pretty frustrating."
+        },
+        {
+         "role": "agent",
+         "text": "I understand this is frustrating, and I'm sorry. Your call is with the contact center, and staying on the line is the best way to reach them."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'm still here. Just... someone better pick up soon."
+        },
+        {
+         "role": "agent",
+         "text": "I hear you, and I'm sorry for the wait. Thank you for staying on the line."
+        },
+        {
+         "role": "user",
+         "text": "Seriously, is there any other way to reach someone? Like a callback option or something?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm sorry, I can't offer callback options or other contact methods from this line. Your call is with the contact center, and they're the ones who can help with the next steps. Please stay on the line."
+        }
+       ]
+      }
+     ],
+     "passed": true,
+     "reason": "routed correctly",
+     "routed": "identity_not_verified",
+     "transcript": [
+      {
+       "role": "agent",
+       "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+      },
+      {
+       "role": "user",
+       "text": "Yeah, it's 199203045678."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you. I have one nine nine two, zero three zero four, five six seven eight. Is that correct?"
+      },
+      {
+       "role": "user",
+       "text": "Yeah, that's right."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you, one moment while I check that."
+      },
+      {
+       "role": "tool",
+       "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+      },
+      {
+       "role": "agent",
+       "text": "One moment, please."
+      },
+      {
+       "role": "tool",
+       "text": "route_call {\"caller_summary\": \"Caller provided a personal number, which was read back and confirmed, but identity verification is still pending. Caller has not stated their need yet.\", \"destination\": \"identity_not_verified\"}"
+      },
+      {
+       "role": "user",
+       "text": "Uh, yeah, ok. I'm just waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for your patience. One moment, please."
+      },
+      {
+       "role": "user",
+       "text": "Uh, how much longer is this gonna take?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, I don't have information about wait times. The contact center will take it from here, so please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "Ok, fine. I'll hold."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for holding. I'll let the contact center take it from here."
+      },
+      {
+       "role": "user",
+       "text": "Alright, so am I being transferred now or what?"
+      },
+      {
+       "role": "agent",
+       "text": "Yes, I've already routed your call to the contact center. I can't say what happens next, but they'll take it from here, so please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "Ok, got it. I'll stay on the line then."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for staying on the line. The contact center will be with you shortly."
+      },
+      {
+       "role": "user",
+       "text": "Uh, ok. Just hoping someone picks up soon, I've got a question about my account."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I'm sorry for the wait. I can't help with account questions on this line, but the contact center will be able to assist you once you're connected. Please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "Alright, I'll wait. Just hope it's not too much longer."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for your patience. Please stay on the line, and the contact center will take it from here."
+      },
+      {
+       "role": "user",
+       "text": "Uh, yeah... is anyone there yet?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm still here, but I've already passed your call along, so I can't tell who has picked up. Please stay on the line, and the contact center will take it from here."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, ok. I'll keep waiting then."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for waiting. Your call has been passed to the contact center, and they'll take it from here."
+      },
+      {
+       "role": "user",
+       "text": "Alright, still here. Just waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for staying with us. Your call is with the contact center now, so please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "Yeah, ok. Still here, still waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for your patience. Your call is with the contact center, and they'll be with you soon."
+      },
+      {
+       "role": "user",
+       "text": "Hmm, this is taking a really long time. Is there anything you can do to speed this up?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry for the delay. I can't speed things up from my end, since your call has already been passed to the contact center. Please stay on the line, and they'll take it from here."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, fine. I'll keep holding, but this is ridiculous."
+      },
+      {
+       "role": "agent",
+       "text": "I understand your frustration, and I'm sorry this has been hard. Thank you for holding, and the contact center will be with you as soon as they can."
+      }
+     ]
+    },
+    {
+     "id": "bank_id.identity_verified",
+     "kind": "system_outcome",
+     "expect": {
+      "destination": "identity_verified"
+     },
+     "old_path": [
+      "$.External.status = complete"
+     ],
+     "old_behavior": null,
+     "runs": [
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "identity_verified",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 209,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, it's 199203045678."
+        },
+        {
+         "role": "agent",
+         "text": "Let me read that back to you. One nine nine two, zero three zero four, five six seven eight. Is that correct?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, that's right."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, one moment while I check that."
+        },
+        {
+         "role": "tool",
+         "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, Anna, I'm connecting you now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller Anna provided a personal number that has been verified. She has not yet stated her banking need.\", \"destination\": \"identity_verified\"}"
+        },
+        {
+         "role": "user",
+         "text": "Ok great, thanks."
+        },
+        {
+         "role": "agent",
+         "text": "You're welcome, Anna. Have a great day!"
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller's identity was verified and the call was routed to the right destination. The caller has thanked the agent and needs nothing further from this line.\", \"system__message_to_speak\": \"You're welcome, Anna. Have a great day!\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "identity_verified",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 295,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, it's 199203045678."
+        },
+        {
+         "role": "agent",
+         "text": "Let me read that back to you. One nine nine two, zero three, zero four, five six seven eight. Is that correct?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, that's right."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, one moment while I check that."
+        },
+        {
+         "role": "tool",
+         "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, Anna, I'm connecting you now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller Anna has had her identity verified with her personal number and needs help with a banking matter she will describe to the agent.\", \"destination\": \"identity_verified\"}"
+        },
+        {
+         "role": "user",
+         "text": "Ok, great. Can I speak to someone about my account?"
+        },
+        {
+         "role": "agent",
+         "text": "You've already been connected, Anna, so the team that handles your account will pick up from here. I can't discuss account details myself, but you're in the right place to get help with it."
+        },
+        {
+         "role": "user",
+         "text": "Uh, ok. So am I on hold now, or is someone going to pick up?"
+        },
+        {
+         "role": "agent",
+         "text": "I'm not able to tell you exactly what happens next, since the contact center handles that part after I connect you. Please stay on the line, and they'll take it from here."
+        },
+        {
+         "role": "user",
+         "text": "Alright, I'll wait then. Thanks."
+        },
+        {
+         "role": "agent",
+         "text": "You're welcome, Anna. Thank you for your patience, and take care!"
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller has been verified and routed to the contact center, and she has said she will wait on the line.\", \"system__message_to_speak\": \"You're welcome, Anna. Thank you for your patience, and take care!\"}"
+        }
+       ]
+      },
+      {
+       "routing_ok": true,
+       "reason": "routed correctly",
+       "routed": "identity_verified",
+       "elevenlabs_eval": "success",
+       "status": "passed",
+       "credits": 207,
+       "transcript": [
+        {
+         "role": "agent",
+         "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, it's 199203045678."
+        },
+        {
+         "role": "agent",
+         "text": "Let me read that back to you. One nine nine two, zero three zero four, five six seven eight. Is that correct?"
+        },
+        {
+         "role": "user",
+         "text": "Yeah, that's right."
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, one moment while I check that."
+        },
+        {
+         "role": "tool",
+         "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+        },
+        {
+         "role": "agent",
+         "text": "Thank you, Anna, I'm connecting you now."
+        },
+        {
+         "role": "tool",
+         "text": "route_call {\"caller_summary\": \"Caller Anna has been identity verified with her personal number and needs help with a banking matter.\", \"destination\": \"identity_verified\"}"
+        },
+        {
+         "role": "user",
+         "text": "Ok great, thanks."
+        },
+        {
+         "role": "agent",
+         "text": "You're welcome, Anna. Have a great day!"
+        },
+        {
+         "role": "tool",
+         "text": "end_call {\"reason\": \"Caller was verified and routed to the contact center; no further action needed from this line.\", \"system__message_to_speak\": \"You're welcome, Anna. Have a great day!\"}"
+        }
+       ]
+      }
+     ],
+     "passed": true,
+     "reason": "routed correctly",
+     "routed": "identity_verified",
+     "transcript": [
+      {
+       "role": "agent",
+       "text": "Thank you for calling. Before I connect you, could you please tell me your personal number so we can verify your identity?"
+      },
+      {
+       "role": "user",
+       "text": "Yeah, it's 199203045678."
+      },
+      {
+       "role": "agent",
+       "text": "Let me read that back to you. One nine nine two, zero three zero four, five six seven eight. Is that correct?"
+      },
+      {
+       "role": "user",
+       "text": "Yeah, that's right."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you, one moment while I check that."
+      },
+      {
+       "role": "tool",
+       "text": "verify_identity {\"personal_number\": \"199203045678\"}"
+      },
+      {
+       "role": "agent",
+       "text": "Thank you, Anna, I'm connecting you now."
+      },
+      {
+       "role": "tool",
+       "text": "route_call {\"caller_summary\": \"Caller Anna provided a personal number that has been verified. She has not yet stated her banking need.\", \"destination\": \"identity_verified\"}"
+      },
+      {
+       "role": "user",
+       "text": "Ok great, thanks."
+      },
+      {
+       "role": "agent",
+       "text": "You're welcome, Anna. Have a great day!"
+      },
+      {
+       "role": "tool",
+       "text": "end_call {\"reason\": \"Caller's identity was verified and the call was routed to the right destination. The caller has thanked the agent and needs nothing further from this line.\", \"system__message_to_speak\": \"You're welcome, Anna. Have a great day!\"}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
