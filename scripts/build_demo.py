@@ -198,6 +198,24 @@ def main():
         notes.append(f'<details><summary><b>{E(NAMES[f["id"]])}</b> <span class="n">{len(a_["migration_notes"])} to confirm</span></summary>'
                      f'<p class="first">Agent opens with: <q>{E(a_["first_message"])}</q></p><ul>{items}</ul></details>')
 
+    demo = json.loads((ROOT / "out" / "demo_agent.json").read_text()) if (ROOT / "out" / "demo_agent.json").exists() else None
+    TRY = ""
+    WIDGET = ""
+    if demo:
+        TRY = f'''<section class="try" aria-labelledby="try-h">
+ <div><h2 id="try-h">Call the migrated medical line</h2>
+ <p>This is the medical group's agent from the final pass, live on ElevenLabs. Open the call button at the bottom right, allow the microphone, and say what you need, the way a caller would. When the agent transfers you, the transfer shows up here.</p>
+ <p class="small">Calls are capped at three minutes. Try "I need to check on a referral" or "is this procedure covered under my plan".</p></div>
+ <div class="xfer" aria-live="polite"><h3>Transfer</h3><p id="xfer-out">No call yet.</p></div>
+</section>'''
+        WIDGET = (f'<elevenlabs-convai agent-id="{demo["agent_id"]}"></elevenlabs-convai>'
+                  '<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>'
+                  '<script>const NAMES=' + json.dumps(demo["destinations"]) + ';'
+                  'const w=document.querySelector("elevenlabs-convai");'
+                  'w&&w.addEventListener("elevenlabs-convai:call",e=>{e.detail.config.clientTools={route_call:({destination,caller_summary})=>{'
+                  'const o=document.getElementById("xfer-out");o.innerHTML="";const b=document.createElement("b");b.textContent=NAMES[destination]||destination;'
+                  'const s=document.createElement("span");s.textContent=caller_summary||"";o.append(b,s);return "transferred";}}});</script>')
+
     # history
     v1_total = sum(len(x) for x in first.values())
     v1_pass = sum(c["passed"] for x in first.values() for c in x.values())
@@ -219,6 +237,7 @@ def main():
  <div class="legend"><span><i class="pass"></i>Kept in every run</span><span><i class="fail"></i>Missed in at least one run</span><span>Each square is one case. Select one to read its call.</span></div>
 </section>
 
+{TRY}
 <div class="layout">
 <div class="content">
  <h2 id="why">Why start from the old flow</h2>
@@ -251,7 +270,7 @@ def main():
 
 <aside class="side" aria-label="About this build">
  <nav aria-label="On this page"><a href="#why">Why start from the old flow</a><a href="#tree">What the old menus did</a><a href="#detail">Every case</a><a href="#found">What the runs found</a><a href="#notes">What to confirm</a></nav>
- <div><h3>Data</h3><p>The five contact flows are Amazon Connect exports from public AWS sample repos (aws-samples and aws-solutions-library-samples; links in flows.yml). They are sample flows, and some end in placeholder closing messages. Callers are simulated by ElevenLabs agent testing, and route_call is a mocked webhook standing in for the contact center transfer, as is the identity tool, so no real call or system is touched. Simulated calls are text, so speech recognition is not tested here. The agents run on {E(final_run["agent_llm"])}. ElevenLabs' own judge agreed with the code check on {agree} of {len(runs_all)} calls; the page uses the code check. The final pass used {credits:,} ElevenLabs credits.</p></div>
+ <div><h3>Data</h3><p>The five contact flows are Amazon Connect exports from public AWS sample repos (aws-samples and aws-solutions-library-samples; links in flows.yml). They are sample flows, and some end in placeholder closing messages. Callers are simulated by ElevenLabs agent testing, and route_call is a mocked webhook standing in for the contact center transfer, as is the identity tool, so no real call or system is touched. Simulated calls are text, so speech recognition is not tested here. The call card at the top runs a live copy of the medical agent whose transfer is shown on this page, so no call is routed anywhere. The agents run on {E(final_run["agent_llm"])}. ElevenLabs' own judge agreed with the code check on {agree} of {len(runs_all)} calls; the page uses the code check. The final pass used {credits:,} ElevenLabs credits.</p></div>
  <div><h3>Run it yourself</h3><p>Python 3.12 with an ElevenLabs and an Anthropic key.</p><pre>pip install -r requirements.txt
 rm out/state.json   # it holds this account&#x27;s agent ids
 python scripts/run.py --label mine --repeat 3</pre></div>
@@ -268,7 +287,7 @@ document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{{
  document.querySelectorAll('#cases tr.lit').forEach(r=>r.classList.remove('lit'));
  const row=document.getElementById('case-'+c.dataset.case);row&&row.classList.add('lit');
 }}));
-</script></body></html>'''
+</script>{WIDGET}</body></html>'''
     (ROOT / "docs").mkdir(exist_ok=True)
     # house rule: no em or en dashes in visible text, including quoted transcripts
     page = page.replace(" I D", " ID").replace(" \u2014 ", ", ").replace("\u2014", ", ").replace("\u2013", " to ")
@@ -301,6 +320,13 @@ details summary{cursor:pointer;color:var(--ink-2);font-size:14px;margin-top:8px}
 .convo{margin-top:8px;border-left:1px solid var(--rule);padding-left:12px;font-size:14px}
 .convo p{margin:0 0 6px}.convo .tool{font-family:var(--mono);font-size:12px;color:var(--green-deep)}
 .found li{margin-bottom:10px;max-width:44em}
+.try{margin:24px 0 0;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;border:1px solid var(--rule);border-radius:16px;padding:22px 24px;background:var(--paper)}
+.try h2{all:unset;display:block;font:300 22px/1.2 var(--serif);margin-bottom:8px}
+.try p{margin:0 0 8px;max-width:40em}.try .small{color:var(--ink-2);font-size:14px}
+.xfer{align-self:start;border:1px solid var(--rule);border-radius:12px;background:#f7f7f5;padding:14px 16px}
+.xfer h3{margin:0 0 6px;font:500 13px/1.3 var(--mono);color:var(--ink-2)}
+.xfer p{margin:0;color:var(--ink-2)}.xfer b{display:block;font:300 22px/1.2 var(--serif);color:var(--green-deep)}.xfer span{display:block;font-size:14px;margin-top:4px}
+@media (max-width:800px){.try{grid-template-columns:minmax(0,1fr)}}
 .notes details{border-top:1px solid var(--rule-soft);padding:12px 0}
 .notes summary{font-size:16px;color:var(--ink)}
 .notes summary .n{color:var(--ink-2);margin-left:8px}
