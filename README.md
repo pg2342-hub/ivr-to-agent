@@ -19,4 +19,4 @@ The final pass (v5) kept 22 of 22 cases, 66 of 66 calls, for 9,570 ElevenLabs cr
 
 To run against your own account, delete out/state.json first; it holds this account's agent and test ids.
 
-Demo: https://pranavgudise.dev/ivr-to-agent/
+Demo: https://pranavgudise.dev/ivr-to-agent/ (you can call the migrated medical line from the page; scripts/make_demo_agent.py makes that public copy, with the transfer shown on the page and calls capped at three minutes and 40 a day)
