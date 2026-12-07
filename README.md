@@ -10,3 +10,9 @@ Turns an Amazon Connect contact flow (the JSON export of a phone IVR) into an El
 Flows come from public AWS sample repos (see `flows.yml` for each source link).
 
 Runs happen in GitHub Actions: edit `runs/request.yml` and push. Results land in `out/`.
+
+## Results
+
+Five real flows (a medical group, an airline, a lender, a field service desk and a bank ID check), 22 old outcomes, three runs each: 21 of 22 outcomes kept in every run, 65 of 66 simulated calls routed right. The miss is on the lender line, where "a payment on my auto loan" fits two old options and the old menu has no rule for it, so that agent waits on a business decision. ElevenLabs' own test judge agreed with the code check on all 66 calls. The final pass used 14,776 ElevenLabs credits.
+
+Demo: https://pranavgudise.dev/ivr-to-agent/
