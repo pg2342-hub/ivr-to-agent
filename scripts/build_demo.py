@@ -154,8 +154,8 @@ def main():
         n = sum(1 for t in f["tests"] if res.get(t["id"], {}).get("passed"))
         go = n == len(f["tests"])
         vrows.append(f'''<div class="vrow"><div class="vwho"><b>{E(NAMES[f["id"]])}</b><span>{E(f["business"])}</span></div>
-<div class="strip" role="group" aria-label="{E(NAMES[f["id"]])}: every old outcome">{"".join(cells)}</div>
-<div class="vscore"><b>{n}</b><span>of {len(f["tests"])} old outcomes<br>kept in all {repeat} runs</span></div>
+<div class="strip" role="group" aria-label="{E(NAMES[f["id"]])}: every case">{"".join(cells)}</div>
+<div class="vscore"><b>{n}</b><span>of {len(f["tests"])} cases<br>kept in all {repeat} runs</span></div>
 <span class="gate {"go" if go else "nogo"}">{"GO" if go else "NO-GO"}</span></div>''')
 
     # case table
@@ -204,7 +204,7 @@ def main():
 
     page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IVR to voice agent migration kit</title>
-<meta name="description" content="Five real Amazon Connect phone menus converted to ElevenLabs voice agents; {passed} of {total} old outcomes kept in all {repeat} simulated runs.">
+<meta name="description" content="Five Amazon Connect sample phone menus converted to ElevenLabs voice agents; {passed} of {total} test cases kept in all {repeat} simulated runs.">
 <style>
 {STYLE}
 </style></head><body><main>
@@ -214,9 +214,9 @@ def main():
 </div>
 
 <section class="verdict" aria-labelledby="verdict-h">
- <div class="vhead"><h2 id="verdict-h">Five real phone menus, {total} old outcomes</h2><p>Gate: <b>the agent routes every old outcome the same way, in all {repeat} runs</b></p></div>
+ <div class="vhead"><h2 id="verdict-h">{passed} of {total} cases kept in all {repeat} runs</h2><p>Gate: <b>the agent sends each caller where the old menu did, once, then ends its part of the call</b></p></div>
  {"".join(vrows)}
- <div class="legend"><span><i class="pass"></i>Kept in every run</span><span><i class="fail"></i>Missed in at least one run</span><span>Each square is one old outcome. Select one to read its call.</span></div>
+ <div class="legend"><span><i class="pass"></i>Kept in every run</span><span><i class="fail"></i>Missed in at least one run</span><span>Each square is one case. Select one to read its call.</span></div>
 </section>
 
 <div class="layout">
@@ -225,7 +225,7 @@ def main():
  <p class="point">Most voice agent deployments replace a phone menu someone built years ago, and that menu is the only written record of where each caller should go. The kit treats it as the answer key: <b>the routing contract is pulled out in code, and no model touches it.</b> Claude writes only the agent's prompt. ElevenLabs' own simulation tests then play a caller for each old outcome, and a test passes only if the agent's transfer lands where the old menu sent that caller.</p>
 
  <h2 id="tree">What the old menus did</h2>
- <p class="note">Each row is a key a caller could press. The last row is the part nobody writes down: where callers who press nothing or the wrong key end up. In {len(silent)} of the 5 menus those callers were quietly sent to a default line.</p>
+ <p class="note">Each row is a key a caller could press. The last row is the part nobody writes down: where callers who press nothing or the wrong key end up. In {len(silent)} of the 4 menus those callers went to a default line the menu never mentions. The agent tests play that as a caller whose need fits no option.</p>
  <div class="seg" role="radiogroup" aria-label="Pick a phone menu" id="treeseg">{"".join(tseg)}</div>
  <div class="treewrap">{trees}</div>
  <div class="legend tl"><span><i class="pass"></i>Agent kept this branch in every run</span><span><i class="fail"></i>Missed at least once</span><span><i class="dash"></i>Unwritten default route</span></div>
@@ -237,11 +237,11 @@ def main():
  </tbody></table></div>
 
  <h2 id="found">What the runs found</h2>
- <p class="note">The first pass kept {v1_pass} of {v1_total} outcomes on four menus before the account ran out of test credits. After fixes, the final pass kept {passed} of {total} in all {repeat} runs. The misses were the useful part:</p>
+ <p class="note">The first pass kept {v1_pass} of {v1_total} cases on four menus before the account ran out of test credits. Four more rounds, each a full pass of three runs, got to {passed} of {total}. The misses were the useful part:</p>
  <ul class="found">
-  <li><b>The medical menu files coverage questions under providers.</b> A patient asking whether a procedure is covered was sent to scheduling, because the old menu only offers eligibility on the provider branch. The agent now routes by topic for any caller, and that change is flagged for the business to confirm.</li>
-  <li><b>On the lender line, "my auto loan payment" fits two options, and the old menu has no rule for it.</b> In the first run the agent sent an auto loan question to Payments. In the final pass it sent one of three payment callers to Auto after they said the loan was for a car. That is a business rule, not a prompt fix, so the gate holds the lender agent until the business decides who owns auto loan payments.</li>
-  <li><b>A transfer has to end the agent's part of the call.</b> When the simulated caller kept talking after the handoff, the agent transferred them a second time. Every agent now ends the call right after one transfer, a rule added in code.</li>
+  <li><b>The medical menu files coverage questions under providers.</b> A patient asking whether a procedure is covered was sent to scheduling, because the old menu only offers eligibility on the provider branch. The agent now routes by topic for any caller, and that change is on the list for the business to confirm.</li>
+  <li><b>Overlapping options need a business rule, and the agent should not invent one.</b> On the lender line, "my auto loan payment" fits both Auto and Payments. The first fix told the agent the auto loan always wins, and the next full pass sent a payment caller to Auto. The airline line had the same gap between reservations and "something else" for flight status. Agents now route by what the caller needs done, and each overlap goes on the confirm list.</li>
+  <li><b>A transfer has to end the agent's part of the call.</b> One agent transferred a caller twice when they kept talking after the handoff, and a read through the transcripts found others chatting on after "transferring", which the first scorer counted as passes. The gate now fails any call where the caller speaks again before the agent hangs up after the transfer. Rescored that way, the earlier pass fell to 15 of 22.</li>
  </ul>
 
  <h2 id="notes">What a deployment owner should confirm</h2>
@@ -251,8 +251,9 @@ def main():
 
 <aside class="side" aria-label="About this build">
  <nav aria-label="On this page"><a href="#why">Why start from the old flow</a><a href="#tree">What the old menus did</a><a href="#detail">Every case</a><a href="#found">What the runs found</a><a href="#notes">What to confirm</a></nav>
- <div><h3>Data</h3><p>The five contact flows are real exports from public AWS sample repos (aws-samples and aws-solutions-library-samples; links in flows.yml). Callers are simulated by ElevenLabs agent testing, and the transfer and identity tools are mocked, so no real call or system is touched. The agents run on {E(final_run["agent_llm"])}. ElevenLabs' own judge agreed with the code check on {agree} of {len(runs_all)} calls; the page uses the code check. The final pass used {credits:,} ElevenLabs credits.</p></div>
+ <div><h3>Data</h3><p>The five contact flows are Amazon Connect exports from public AWS sample repos (aws-samples and aws-solutions-library-samples; links in flows.yml). They are sample flows, and some end in placeholder closing messages. Callers are simulated by ElevenLabs agent testing, and route_call is a mocked webhook standing in for the contact center transfer, as is the identity tool, so no real call or system is touched. Simulated calls are text, so speech recognition is not tested here. The agents run on {E(final_run["agent_llm"])}. ElevenLabs' own judge agreed with the code check on {agree} of {len(runs_all)} calls; the page uses the code check. The final pass used {credits:,} ElevenLabs credits.</p></div>
  <div><h3>Run it yourself</h3><p>Python 3.12 with an ElevenLabs and an Anthropic key.</p><pre>pip install -r requirements.txt
+rm out/state.json   # it holds this account&#x27;s agent ids
 python scripts/run.py --label mine --repeat 3</pre></div>
  <div><a class="pill" href="https://github.com/pg2342-hub/{REPO}">Code on GitHub</a></div>
 </aside>

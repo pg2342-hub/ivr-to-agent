@@ -13,6 +13,10 @@ Runs happen in GitHub Actions: edit `runs/request.yml` and push. Results land in
 
 ## Results
 
-Five real flows (a medical group, an airline, a lender, a field service desk and a bank ID check), 22 old outcomes, three runs each: 21 of 22 outcomes kept in every run, 65 of 66 simulated calls routed right. The miss is on the lender line, where "a payment on my auto loan" fits two old options and the old menu has no rule for it, so that agent waits on a business decision. ElevenLabs' own test judge agreed with the code check on all 66 calls. The final pass used 14,776 ElevenLabs credits.
+Five Amazon Connect sample flows from public AWS repos (a medical group, an airline, a lender, a field service desk and a bank ID check) give 22 test cases: every key path, both identity check results, and a caller whose need fits no option. A case passes only if, in every one of three runs, the agent calls route_call once with the old menu's destination (and the caller's reference, where the old flow asked for one) and then ends its part of the call before the caller speaks again.
+
+The final pass (v5) kept 22 of 22 cases, 66 of 66 calls, for 9,570 ElevenLabs credits. ElevenLabs' own test judge agreed with the code check on all 66. Earlier passes are in out/runs: v1 kept 16 of 20 before free credits ran out, and v3 kept 15 of 22 once the stricter end-of-call check was added. route_call is a mocked webhook and the simulated calls are text, so speech recognition is not tested.
+
+To run against your own account, delete out/state.json first; it holds this account's agent and test ids.
 
 Demo: https://pranavgudise.dev/ivr-to-agent/
