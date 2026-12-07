@@ -1,0 +1,14 @@
+{
+ "tool_id": "tool_8201m9889vt9f3vspv26wdr5a9xv",
+ "agent_id": "agent_6201m9889vxtex280xpq8kxw1y2y",
+ "flow": "medical",
+ "destinations": {
+  "billing_questions": "billing questions",
+  "patients_and_appointment_scheduling": "patients and appointment scheduling",
+  "claim_status": "claim status",
+  "eligibility_and_benefits": "eligibility and benefits",
+  "referral_status": "referral status",
+  "imaging_and_procedure_prior_authorizations": "imaging and procedure prior authorizations",
+  "pharmacy_prior_authorizations": "pharmacy prior authorizations"
+ }
+}
