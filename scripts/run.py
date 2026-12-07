@@ -124,7 +124,7 @@ def main():
                 tid = extra["verify_identity"]
                 overrides[tid] = [{"mock_result": json.dumps({"status": "complete", "givenName": "Anna"} if t["mock_status"] == "complete" else {"status": "pending"})}]
             body = {"type": "simulation", "name": t["id"], "simulation_scenario": t["scenario"],
-                    "success_conditions": success_condition(f, t), "simulation_max_turns": 10,
+                    "success_conditions": success_condition(f, t), "simulation_max_turns": 16,
                     "tool_mock_config": {"mocking_strategy": "all", "fallback_strategy": "raise_error"}}
             if overrides:
                 body["tool_mock_overrides"] = overrides

@@ -30,6 +30,15 @@ def destinations(c):
     return list(dests.values()), sorted(set(refs))
 
 
+def siblings(c, e):
+    """Other options on the same menu as this endpoint, so a test caller stays on one topic."""
+    for m in c["menus"]:
+        labels = [v for k, v in m["options"].items() if k != "*"]
+        if e["path"][-1] in labels and m["path"] == e["path"][:-1]:
+            return [v for v in labels if v != e["path"][-1]]
+    return []
+
+
 def cases(c, business):
     dests, refs = destinations(c)
     out = []
@@ -46,9 +55,10 @@ def cases(c, business):
         elif e["keys"]:
             trail = " > ".join(e["path"])
             out.append({"id": f"{c['flow_id']}.{e['dest']}", "kind": "route",
-                        "scenario": f"You are calling {business}. Your reason for calling: {e['path'][-1]}"
-                                    + (f" (context: {', '.join(e['path'][:-1])})" if len(e['path']) > 1 else "")
-                                    + ". Describe your need in your own words like a real caller would; never say menu numbers or option names verbatim.",
+                        "scenario": f"You are calling {business}. Your reason for calling: {e['path'][-1]}."
+                                    + (f" You fit this group from the phone menu: {', '.join(e['path'][:-1])}. If asked who you are, answer as someone in that group." if len(e['path']) > 1 else "")
+                                    + (f" Keep to that one topic; do not bring up {', '.join(sib)}." if (sib := siblings(c, e)) else "")
+                                    + " Describe your need in your own words like a real caller would; never say menu numbers or option names verbatim.",
                         "expect": {"destination": e["dest"]}, "old_path": e["path"]})
         else:
             status = e["conditions"][-1].split("=")[-1].strip()
