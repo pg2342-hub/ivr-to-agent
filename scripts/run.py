@@ -84,9 +84,12 @@ def main():
             if args.fix_from:
                 prev = json.loads((OUT / "runs" / f"{args.fix_from}.json").read_text())
                 pf = next((x for x in prev["flows"] if x["id"] == f["id"]), None)
-                fix = [{"test": c["id"], "expected": c["expect"], "agent_routed_to": c.get("routed"),
-                        "why": c.get("reason"), "transcript": c.get("transcript", [])[-8:]}
-                       for c in (pf or {}).get("cases", []) if not c["passed"]]
+                fix = []
+                for c in (pf or {}).get("cases", []):
+                    bad = [r for r in c.get("runs", []) if not r["routing_ok"]]
+                    if bad:
+                        fix.append({"test": c["id"], "expected": c["expect"], "agent_routed_to": bad[0].get("routed"),
+                                    "why": bad[0].get("reason"), "transcript": bad[0].get("transcript", [])})
                 if not fix:
                     print(f["id"], "no failures to fix; keeping agent")
             if fix is not None and not fix and agent_file.exists():
