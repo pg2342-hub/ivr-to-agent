@@ -1,7 +1,7 @@
 # Edit and push this file to start a run. The workflow reads these fields and passes them to scripts/run.py.
-label: v3
+label: v4
 repeat: 3
 only: ""
 tests: ""
-rewrite: false
-fix_from: ""
+rewrite: true
+fix_from: v3

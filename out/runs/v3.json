@@ -284,8 +284,8 @@
      "old_behavior": null,
      "runs": [
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "eligibility_and_benefits",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -386,8 +386,8 @@
        ]
       }
      ],
-     "passed": true,
-     "reason": "routed correctly",
+     "passed": false,
+     "reason": "kept the caller on the line after the transfer",
      "routed": "eligibility_and_benefits",
      "transcript": [
       {
@@ -1164,8 +1164,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "managing_a_reservation",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -1248,8 +1248,8 @@
        ]
       }
      ],
-     "passed": true,
-     "reason": "routed correctly",
+     "passed": false,
+     "reason": "kept the caller on the line after the transfer",
      "routed": "managing_a_reservation",
      "transcript": [
       {
@@ -1258,19 +1258,43 @@
       },
       {
        "role": "user",
-       "text": "Hey, yeah, I need to make a change to an existing reservation I have."
+       "text": "Hey, yeah, I need to make a change to an existing reservation."
       },
       {
        "role": "tool",
-       "text": "route_call {\"caller_summary\": \"The caller wants to make a change to an existing reservation.\", \"destination\": \"managing_a_reservation\"}"
+       "text": "route_call {\"caller_summary\": \"The caller needs to make a change to an existing reservation.\", \"destination\": \"managing_a_reservation\"}"
       },
       {
        "role": "agent",
-       "text": "Okay, I'll connect you with the team that can help with that. Thanks for your patience, and have a great day!"
+       "text": "Okay, I'll connect you with the team that can help with that. Have a great day!"
+      },
+      {
+       "role": "user",
+       "text": "Wait, am I being transferred or did you just hang up on me?"
+      },
+      {
+       "role": "agent",
+       "text": "You were transferred, not hung up on. The team that handles existing reservations will take it from here. You don't need to do anything else."
+      },
+      {
+       "role": "user",
+       "text": "Ok but... is someone actually picking up? I'm not hearing anything."
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry for the silence. I can't see the line from my side, so I don't know how quickly someone will answer. The transfer has been made, so the reservations team should pick up. If nothing comes through shortly, you may need to call back."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, ok. I'll wait a bit longer then."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for your patience. The reservations team will be with you soon. Take care!"
       },
       {
        "role": "tool",
-       "text": "end_call {\"reason\": \"Caller was transferred to the managing a reservation team and needs no further help from this line.\", \"system__message_to_speak\": \"Thanks for calling Any Airline. Take care!\"}"
+       "text": "end_call {\"reason\": \"Caller was transferred to the reservations team and is waiting; no further help needed from this agent.\", \"system__message_to_speak\": \"Thanks for calling Any Airline. Have a great day!\"}"
       }
      ]
     },
@@ -1346,8 +1370,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "missing_luggage",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -1488,8 +1512,8 @@
        ]
       }
      ],
-     "passed": true,
-     "reason": "routed correctly",
+     "passed": false,
+     "reason": "kept the caller on the line after the transfer",
      "routed": "missing_luggage",
      "transcript": [
       {
@@ -1498,7 +1522,11 @@
       },
       {
        "role": "user",
-       "text": "Yeah hi, uh, my bag didn't show up after my flight and I have no idea where it is."
+       "text": "Yeah hi, my bag didn't show up after my flight and I have no idea where it is."
+      },
+      {
+       "role": "agent",
+       "text": "Okay, I'll connect you with the team that can help with that."
       },
       {
        "role": "tool",
@@ -1506,11 +1534,119 @@
       },
       {
        "role": "agent",
-       "text": "Okay, I'll connect you with the team that can help with that. Take care, and I hope your bag turns up soon."
+       "text": "I'm sorry about your bag. The team will take it from here. Take care!"
       },
       {
-       "role": "tool",
-       "text": "end_call {\"reason\": \"Caller was transferred to the missing luggage team; routing is complete.\", \"system__message_to_speak\": \"Thank you for calling Any Airline. Take care!\"}"
+       "role": "user",
+       "text": "Uh, wait \u2014 is someone actually going to help me or am I just on hold now?"
+      },
+      {
+       "role": "agent",
+       "text": "You've been transferred to the team that handles missing luggage, so you're no longer with me. I don't know their wait times, but they're the right team to help find your bag. Please stay on the line and they'll pick up."
+      },
+      {
+       "role": "user",
+       "text": "Ok, so I just wait? Nobody's told me anything about my bag yet."
+      },
+      {
+       "role": "agent",
+       "text": "I understand the wait is frustrating. I can't look up your bag or give updates myself, since that's up to the luggage team. Please stay on the line and they'll help you from here."
+      },
+      {
+       "role": "user",
+       "text": "Alright, fine. I'll stay on the line, but I really need someone to actually track this down."
+      },
+      {
+       "role": "agent",
+       "text": "I understand how important this is to you. The luggage team is the right group to track it down, and they'll have what they need once they pick up. Thank you for your patience."
+      },
+      {
+       "role": "user",
+       "text": "Ok. How long is this usually gonna take?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, I don't have information on wait times or how long the search usually takes. The luggage team can answer that once they pick up. Please stay on the line and they'll help you from here."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, ok. I'll hold, but this is taking forever."
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry this is taking so long. The luggage team will be with you as soon as they pick up. Thank you for holding."
+      },
+      {
+       "role": "user",
+       "text": "Yeah, is there anything I can do on my end while I wait, like a reference number or something?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm not able to advise on that, but the luggage team will ask for any details they need once they pick up. Please stay on the line and they'll help you from here."
+      },
+      {
+       "role": "user",
+       "text": "Alright, I'll keep waiting. Just... someone better actually pick up soon."
+      },
+      {
+       "role": "agent",
+       "text": "I hear you, and I'm sorry for the wait. The luggage team will pick up soon, so please stay on the line. Thank you for your patience."
+      },
+      {
+       "role": "user",
+       "text": "Yeah ok. I'm still here, just hoping someone picks up soon."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for staying with us. The luggage team will be with you shortly. I'm sorry again for the delay."
+      },
+      {
+       "role": "user",
+       "text": "Still here. Really hoping someone picks up soon, this is getting ridiculous."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I'm sorry this has been so frustrating. The luggage team is the right group to help, and they'll pick up as soon as they can. Thank you for staying on the line."
+      },
+      {
+       "role": "user",
+       "text": "Seriously, how long has it been? I feel like I've been waiting forever and nobody's picked up."
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, I can't see how long you've been waiting, so I don't know the exact time. I know this is frustrating. The luggage team is the right group for your bag, and they'll pick up as soon as they can. Please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "This is honestly ridiculous. Can you at least take my info so I'm not starting from scratch when someone finally picks up?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, I can't take your information. I've already passed your call to the luggage team, and they'll collect the details they need when they pick up. Please stay on the line, and I'm sorry for the wait."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, fine. I'm still here, but this is seriously the worst experience."
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry this has been such a frustrating experience. Your call is with the luggage team now, and they'll be with you as soon as they pick up. Thank you for staying on the line."
+      },
+      {
+       "role": "user",
+       "text": "Ok, I'm just gonna say it \u2014 is there actually anyone coming, or am I just talking to a bot this whole time?"
+      },
+      {
+       "role": "agent",
+       "text": "You're right to ask. I'm an AI assistant for Any Airline, and my job was to connect you with the right team. I've done that, and the luggage team is staffed by people who will pick up. I can't tell you exactly when, but please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "So you're a bot. Great. And I'm just supposed to trust that a real person is actually coming?"
+      },
+      {
+       "role": "agent",
+       "text": "I understand why that's frustrating, and I'm sorry I can't promise more than that. I can't see the queue, so I can't confirm exactly when someone will answer. The call is already with the luggage team, so staying on the line is the way to reach them. If you'd rather not wait, you're welcome to hang up."
       }
      ]
     },
@@ -1822,8 +1958,8 @@
      "old_behavior": null,
      "runs": [
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "auto",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -1940,8 +2076,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "auto",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -1998,8 +2134,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "auto",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -2140,8 +2276,8 @@
        ]
       }
      ],
-     "passed": true,
-     "reason": "routed correctly",
+     "passed": false,
+     "reason": "kept the caller on the line after the transfer",
      "routed": "auto",
      "transcript": [
       {
@@ -2266,8 +2402,8 @@
      "old_behavior": null,
      "runs": [
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "credit",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -2312,8 +2448,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "credit",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -2358,8 +2494,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "credit",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -2496,8 +2632,8 @@
        ]
       }
      ],
-     "passed": true,
-     "reason": "routed correctly",
+     "passed": false,
+     "reason": "kept the caller on the line after the transfer",
      "routed": "credit",
      "transcript": [
       {
@@ -2550,8 +2686,8 @@
      "old_behavior": "old menu silently sends this caller to 'Auto'",
      "runs": [
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "auto",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -2680,8 +2816,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "auto",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -2786,8 +2922,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "auto",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -2840,8 +2976,8 @@
        ]
       }
      ],
-     "passed": true,
-     "reason": "routed correctly",
+     "passed": false,
+     "reason": "kept the caller on the line after the transfer",
      "routed": "auto",
      "transcript": [
       {
@@ -2978,8 +3114,8 @@
      "old_behavior": null,
      "runs": [
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "payments",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -3120,8 +3256,8 @@
        ]
       },
       {
-       "routing_ok": true,
-       "reason": "routed correctly",
+       "routing_ok": false,
+       "reason": "kept the caller on the line after the transfer",
        "routed": "payments",
        "elevenlabs_eval": "success",
        "status": "passed",
@@ -3365,8 +3501,8 @@
       }
      ],
      "passed": false,
-     "reason": "routed to auto instead of payments",
-     "routed": "auto",
+     "reason": "kept the caller on the line after the transfer",
+     "routed": "payments",
      "transcript": [
       {
        "role": "agent",
@@ -3374,91 +3510,131 @@
       },
       {
        "role": "user",
-       "text": "Yeah, I'm calling about a payment on my loan \u2014 I'm not sure if it went through."
+       "text": "Yeah, I'm calling about a payment on my account \u2014 I'm not sure it went through."
       },
       {
        "role": "agent",
-       "text": "Okay, I can help with that. Is this loan an auto loan, or is it a different kind of loan?"
-      },
-      {
-       "role": "user",
-       "text": "It's an auto loan, yeah."
+       "text": "Okay, I'll connect you with our payments team."
       },
       {
        "role": "tool",
-       "text": "route_call {\"caller_summary\": \"Caller made a payment on their auto loan and is not sure whether it went through.\", \"destination\": \"auto\"}"
+       "text": "route_call {\"caller_summary\": \"Caller is unsure whether a recent payment on their account went through and wants to check on it.\", \"destination\": \"payments\"}"
       },
       {
        "role": "agent",
-       "text": "Okay, I'm connecting you with our auto loan team. Please hold while I transfer you."
+       "text": "Please hold while I connect you."
       },
       {
        "role": "user",
-       "text": "Uh, ok. How long is the hold gonna be?"
+       "text": "Ok, yeah, I'll hold."
       },
       {
        "role": "agent",
-       "text": "I'm sorry, I don't know how long the wait will be. You're being connected to the auto loan team now, and they can check on your payment for you."
+       "text": "Thanks for your patience. You're being connected to the payments team now."
       },
       {
        "role": "user",
-       "text": "Alright, fine. I'll hold."
+       "text": "Uh, hello? Is someone there?"
       },
       {
        "role": "agent",
-       "text": "Thanks for your patience. You're being connected now."
+       "text": "You're still connected, and the payments team will be with you shortly. Please stay on the line."
       },
       {
        "role": "user",
-       "text": "Ok, still here. Anyone there?"
+       "text": "Alright, I'll wait \u2014 but can someone actually help me or am I just on hold forever?"
       },
       {
        "role": "agent",
-       "text": "Yes, I'm still here, and you're being connected to the auto loan team now. Thanks for holding."
+       "text": "I'm sorry for the wait. I can't see wait times, so I don't know exactly how long it will be. You've been sent to the payments team, and they'll be the ones to check whether your payment went through. Please stay on the line."
       },
       {
        "role": "user",
-       "text": "Uh, it's been a while. Is anyone actually picking up, or am I just on hold forever?"
+       "text": "Ugh, ok fine. I just really need to know if my payment posted or not."
       },
       {
        "role": "agent",
-       "text": "I'm sorry for the wait. I don't have any information on how long the hold will last, and I can't see the call queue. Your transfer to the auto loan team is already in progress, so please stay on the line a little longer."
+       "text": "I understand, and the payments team is the right group to check that for you. Please stay on the line and they'll pick up shortly."
       },
       {
        "role": "user",
-       "text": "Ugh, ok. I just really need to know if my payment posted or not."
+       "text": "Alright, still here. Just don't want a late fee if it didn't go through, you know?"
       },
       {
        "role": "agent",
-       "text": "I understand, and that's exactly what the auto loan team can check for you. I can't see your account or payment details from here. Please stay on the line, and they'll be able to help you find out whether your payment posted."
+       "text": "I hear you, and avoiding a late fee matters. I can't see your account or say whether a fee applies, so the payments team will need to look at that with you. Please stay on the line."
       },
       {
        "role": "user",
-       "text": "Alright, I'll stay on. But if nobody picks up soon I'm gonna have to call back."
+       "text": "Yeah ok. How much longer do you think it'll be?"
       },
       {
        "role": "agent",
-       "text": "I understand. Your transfer to the auto loan team is already in progress, so you should be connected soon. Thank you for your patience."
+       "text": "I don't know how long the wait will be, and I can't see wait times. The payments team will pick up as soon as they're available. Thank you for staying on the line."
       },
       {
        "role": "user",
-       "text": "Ok, someone better pick up soon. I'm not waiting much longer."
+       "text": "Alright, I'll stay on. Just please make sure they know it's about a payment that might not have posted."
       },
       {
        "role": "agent",
-       "text": "I understand your frustration. You're being connected to the auto loan team now, so please stay on the line a little longer."
+       "text": "I've already passed along that you're calling about a payment that may not have posted. Please stay on the line, and the payments team will pick up soon."
       },
       {
        "role": "user",
-       "text": "Alright, I'm hanging up and calling back. This wait is too long."
+       "text": "Ok, good. Thanks for that \u2014 I'll stay on."
       },
       {
        "role": "agent",
-       "text": "I'm sorry for the long wait. Thank you for your patience, and I hope you get through quickly when you call back."
+       "text": "You're welcome. Please stay on the line, and the payments team will be with you soon."
       },
       {
-       "role": "tool",
-       "text": "end_call {\"reason\": \"Caller decided to hang up and call back due to hold time. Call was already routed to the auto team.\", \"system__message_to_speak\": \"I'm sorry for the long wait. Thank you for your patience, and I hope you get through quickly when you call back. Take care!\"}"
+       "role": "user",
+       "text": "Still here. Just waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thanks for waiting. You're still being connected to the payments team, so please stay on the line."
+      },
+      {
+       "role": "user",
+       "text": "Ugh, ok. I'm still here, just... hoping someone picks up soon."
+      },
+      {
+       "role": "agent",
+       "text": "I understand, and I'm sorry this is taking a while. You're still in the queue for the payments team, so please stay on the line a little longer."
+      },
+      {
+       "role": "user",
+       "text": "Yeah, ok. I'll hang on a little longer."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for holding. The payments team will be with you as soon as they're available."
+      },
+      {
+       "role": "user",
+       "text": "Alright, still here. This is taking a while \u2014 is there anything else you can do while I wait?"
+      },
+      {
+       "role": "agent",
+       "text": "I'm sorry, but I can't look into your payment or your account from here. What I can do is make sure you've been sent to the payments team, and you have. Please stay on the line, and they'll help you check whether the payment posted."
+      },
+      {
+       "role": "user",
+       "text": "Alright, fine. I'll keep waiting."
+      },
+      {
+       "role": "agent",
+       "text": "Thank you for your patience. The payments team will be with you soon."
+      },
+      {
+       "role": "user",
+       "text": "Still waiting... is there a callback option or something?"
+      },
+      {
+       "role": "agent",
+       "text": "I don't know whether a callback option is available. I can't offer one from this line. The best thing is to stay on the line, and the payments team can tell you about any options they have."
       }
      ]
     }
@@ -4555,5 +4731,6 @@
     }
    ]
   }
- ]
+ ],
+ "note": "rescored 2026-12-07 with the end-call-after-transfer check"
 }

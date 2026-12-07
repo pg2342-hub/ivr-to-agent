@@ -6,6 +6,8 @@ import json
 def routes_in(responses):
     calls = []
     for m in responses or []:
+        if m.get("role") == "user" and m.get("message"):
+            calls.append({"tool": "user_turn", "params": {}})
         for tc in m.get("tool_calls") or []:
             try:
                 params = json.loads(tc.get("params_as_json") or "{}")
@@ -45,6 +47,11 @@ def check(expect, calls):
         return False, "right line, but no reference value passed", last.get("destination")
     if len(routes) > 1:
         return False, "routed more than once" + reason_extra, last.get("destination")
+    # route_call is the transfer: the agent's part of the call must end right after it
+    seq = [c["tool"] for c in calls]
+    after = seq[seq.index("route_call") + 1:]
+    if "end_call" not in after or "user_turn" in after[:after.index("end_call")]:
+        return False, "kept the caller on the line after the transfer", last.get("destination")
     return True, "routed correctly", last.get("destination")
 
 

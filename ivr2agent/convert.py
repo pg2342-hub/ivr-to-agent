@@ -22,6 +22,10 @@ Write the voice agent's system prompt and first message. Rules:
   the line can help with. Follow the old flow's documented behavior for unmatched callers: if the contract says unmatched callers
   were sent to a specific destination, route there after one clarifying question; otherwise do not route and end the call politely
   with the end_call tool.
+- route_call is the transfer. Call it once. Right after it, say one short line and call end_call in the same turn, so the
+  caller is handed to the team and the agent's part of the call is over. Never tell the agent to stay on the line after routing.
+- When two destinations overlap and the old flow has no rule for which wins, do not invent a priority rule. Route by what the
+  caller needs done; if that is still unclear, ask one question about the need itself. List the overlap in migration_notes.
 - Spoken style: short sentences, no lists, no markdown, no reading of IDs or tool names aloud.
 - Use only facts from the contract. Do not invent hours, phone numbers, policies or names.
 Return JSON matching the schema."""

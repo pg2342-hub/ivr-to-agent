@@ -15,7 +15,7 @@ OUT = Path("out")
 STATE = OUT / "state.json"
 AGENT_LLM = "claude-haiku-5-5"   # the voice agent's own model: fast enough for live calls
 # Added to every agent's prompt in code, not by the model: route_call is a transfer, so the agent's part of the call ends there.
-HANDOFF_RULE = ("Calling route_call transfers the caller, and the transfer is final. Call route_call exactly once per call. "
+HANDOFF_RULE = ("Calling route_call transfers the caller, and the transfer is final. Call route_call exactly once per call. This rule overrides anything above. "
                 "Right after it returns, say one short goodbye line, then call end_call. Never call route_call a second time, "
                 "even if the caller keeps talking.")
 ROUTE_URL = "https://pranavgudise.dev/ivr-to-agent/api/route"  # stands in for the contact-center routing endpoint; mocked in every test
