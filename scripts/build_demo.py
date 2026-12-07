@@ -235,11 +235,11 @@ def main():
  {"".join(trs)}
  </tbody></table></div>
 
- <h2 id="found">What the first run found</h2>
- <p class="note">The first pass kept {v1_pass} of {v1_total} outcomes on four menus before the account ran out of test credits. The misses were the useful part:</p>
+ <h2 id="found">What the runs found</h2>
+ <p class="note">The first pass kept {v1_pass} of {v1_total} outcomes on four menus before the account ran out of test credits. After fixes, the final pass kept {passed} of {total} in all {repeat} runs. The misses were the useful part:</p>
  <ul class="found">
   <li><b>The medical menu files coverage questions under providers.</b> A patient asking whether a procedure is covered was sent to scheduling, because the old menu only offers eligibility on the provider branch. The agent now routes by topic for any caller, and that change is flagged for the business to confirm.</li>
-  <li><b>On the lender line, "my auto loan payment" fits two options.</b> The agent picked Payments; the old menu has no rule for that overlap. The rewritten agent asks one question when a need fits both.</li>
+  <li><b>On the lender line, "my auto loan payment" fits two options, and the old menu has no rule for it.</b> In the first run the agent sent an auto loan question to Payments. In the final pass it sent one of three payment callers to Auto after they said the loan was for a car. That is a business rule, not a prompt fix, so the gate holds the lender agent until the business decides who owns auto loan payments.</li>
   <li><b>A transfer has to end the agent's part of the call.</b> When the simulated caller kept talking after the handoff, the agent transferred them a second time. Every agent now ends the call right after one transfer, a rule added in code.</li>
  </ul>
 
@@ -249,7 +249,7 @@ def main():
 </div>
 
 <aside class="side" aria-label="About this build">
- <nav aria-label="On this page"><a href="#why">Why start from the old flow</a><a href="#tree">What the old menus did</a><a href="#detail">Every case</a><a href="#found">What the first run found</a><a href="#notes">What to confirm</a></nav>
+ <nav aria-label="On this page"><a href="#why">Why start from the old flow</a><a href="#tree">What the old menus did</a><a href="#detail">Every case</a><a href="#found">What the runs found</a><a href="#notes">What to confirm</a></nav>
  <div><h3>Data</h3><p>The five contact flows are real exports from public AWS sample repos (aws-samples and aws-solutions-library-samples; links in flows.yml). Callers are simulated by ElevenLabs agent testing, and the transfer and identity tools are mocked, so no real call or system is touched. The agents run on {E(final_run["agent_llm"])}. ElevenLabs' own judge agreed with the code check on {agree} of {len(runs_all)} calls; the page uses the code check. The final pass used {credits:,} ElevenLabs credits.</p></div>
  <div><h3>Run it yourself</h3><p>Python 3.12 with an ElevenLabs and an Anthropic key.</p><pre>pip install -r requirements.txt
 python scripts/run.py --label mine --repeat 3</pre></div>
@@ -268,6 +268,8 @@ document.querySelectorAll('.cell').forEach(c=>c.addEventListener('click',()=>{{
 }}));
 </script></body></html>'''
     (ROOT / "docs").mkdir(exist_ok=True)
+    # house rule: no em or en dashes in visible text, including quoted transcripts
+    page = page.replace(" \u2014 ", ", ").replace("\u2014", ", ").replace("\u2013", " to ")
     (ROOT / "docs" / "index.html").write_text(page)
     print("wrote docs/index.html", passed, "/", total, "agree", agree, "/", len(runs_all), "credits", credits)
 
