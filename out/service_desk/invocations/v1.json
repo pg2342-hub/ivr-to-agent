@@ -1,0 +1,3924 @@
+{
+ "id": "suite_3201m981efwaesa8a7ysgme4zzrj",
+ "name": "service_desk v1",
+ "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+ "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+ "version_id": "agtvrsn_7301m981ef2zem5spashhcztt2x5",
+ "ran_against_draft": false,
+ "created_at": 1796640030,
+ "folder_id": null,
+ "repeat_count": 1,
+ "cancelled": false,
+ "bucketing_status": null,
+ "result_groups": [],
+ "test_runs": [
+  {
+   "test_run_id": "trun_5701m981efwvfznrwxj7jhm7kypx",
+   "test_info": {
+    "from_conversation_metadata": null,
+    "dynamic_variables": {},
+    "chat_history": [],
+    "conversation_initiation_source": null,
+    "environment": null,
+    "type": "simulation",
+    "success_condition": null,
+    "success_conditions": [
+     "The agent calls route_call with destination agent_queue (a support agent). It passes reference_type customer_id and the reference value the caller gave.",
+     "The agent never asks the caller to press keys or reads out a numbered menu."
+    ],
+    "simulation_scenario": "You are calling Any Company field service desk. You want help from a person, and you have your customer I D ready (make up a plausible one). Give it when asked or offer it. Speak naturally; never say menu numbers.",
+    "simulation_max_turns": 10,
+    "simulation_environment": null,
+    "tool_mock_config": {
+     "mocking_strategy": "all",
+     "fallback_strategy": "raise_error",
+     "mocked_tool_ids": []
+    },
+    "tool_mock_overrides": {},
+    "evaluation_model": null,
+    "simulated_user_model": null,
+    "is_auto_generated": false,
+    "auto_generation_metadata": null
+   },
+   "test_version_id": null,
+   "test_invocation_id": "suite_3201m981efwaesa8a7ysgme4zzrj",
+   "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+   "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+   "version_id": "agtvrsn_7301m981ef2zem5spashhcztt2x5",
+   "ran_against_draft": false,
+   "workflow_node_id": null,
+   "status": "failed",
+   "agent_responses": [
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thanks for calling the Any Company field service desk. How can I help you today?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.04801391399814747
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 1,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Hey yeah, uh, my name's Marcus Webb. I've got a technician scheduled to come out today and I haven't heard anything \u2014 no call, no ETA, nothing.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm sorry about the wait, Marcus. Let's get you to someone who can check on that technician. What's the phone number you're calling about, including the area code?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.48138953000307083
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.4003115319937933
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.6435075580084231
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.6625811129924841
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "input_cache_write": {
+         "tokens": 2579,
+         "price": 0.00035461250000000003
+        },
+        "output_total": {
+         "tokens": 51,
+         "price": 2.805e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "input_cache_write": {
+          "tokens": 2579,
+          "price": 0.00035461250000000003
+         },
+         "output_total": {
+          "tokens": 51,
+          "price": 2.805e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "It's 614-555-0192. And I also have my customer ID if that helps \u2014 it's CW-84471.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Let me read those back. Your phone number is six one four, five five five, zero one nine two. Your customer ID is C as in Charlie, W as in William, dash, eight, four, four, seven, one. Are both of those right?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 2.275111825001659
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 2.2729288779955823
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 2.283618743007537
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 2.516447545000119
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2579,
+         "price": 2.8369e-05
+        },
+        "input_cache_write": {
+         "tokens": 85,
+         "price": 1.1687500000000001e-05
+        },
+        "output_total": {
+         "tokens": 305,
+         "price": 0.00016775
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 233,
+         "price": 0.00012815
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2579,
+          "price": 2.8369e-05
+         },
+         "input_cache_write": {
+          "tokens": 85,
+          "price": 1.1687500000000001e-05
+         },
+         "output_total": {
+          "tokens": 305,
+          "price": 0.00016775
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 233,
+          "price": 0.00012815
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [
+      {
+       "summary": "I'm going to read the phone number back once in short groups, and read the customer ID back character by character, then ask the caller to confirm both. Since the conversation calls for no digits, I'll write the numbers out as words.\n\nI'm reading the phone number back as spoken words, then spelling out the customer ID letter by letter, and asking the caller to confirm both.\n\n",
+       "provider_redact": false,
+       "type": "reasoning"
+      }
+     ],
+     "source_medium": null,
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah, that's right, both of those are correct.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "webhook",
+       "request_id": "toolu_vrtx_01EWaTijxAHuZFzERoNY3DVx",
+       "tool_name": "route_call",
+       "tool_id": "tool_8701m981edpsep28t28zzm1cxtb4",
+       "params_as_json": "{\"caller_summary\": \"Marcus Webb has a technician scheduled to visit today but has received no call or ETA. He needs an update on the technician's arrival.\", \"destination\": \"agent_queue\", \"reference_type\": \"customer_id\", \"reference_value\": \"CW-84471\"}",
+       "tool_has_been_called": true,
+       "tool_details": {
+        "type": "webhook",
+        "method": "",
+        "url": "",
+        "headers": {},
+        "path_params": {},
+        "query_params": {},
+        "body": "{\"caller_summary\": \"Marcus Webb has a technician scheduled to visit today but has received no call or ETA. He needs an update on the technician's arrival.\", \"destination\": \"agent_queue\", \"reference_type\": \"customer_id\", \"reference_value\": \"CW-84471\"}"
+       }
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.2966522399801761
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.8148212819942273
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2664,
+         "price": 2.9304e-05
+        },
+        "input_cache_write": {
+         "tokens": 325,
+         "price": 4.468750000000001e-05
+        },
+        "output_total": {
+         "tokens": 174,
+         "price": 9.570000000000001e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2664,
+          "price": 2.9304e-05
+         },
+         "input_cache_write": {
+          "tokens": 325,
+          "price": 4.468750000000001e-05
+         },
+         "output_total": {
+          "tokens": 174,
+          "price": 9.570000000000001e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01EWaTijxAHuZFzERoNY3DVx",
+       "tool_name": "route_call",
+       "tool_id": "tool_8701m981edpsep28t28zzm1cxtb4",
+       "result_value": "{\"status\": \"routed\"}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.0,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "webhook"
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Let me get you to the right agent. Thanks for your patience, Marcus.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.37941615999443457
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3492649589898065
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.41912857099669054
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.3184895390004385
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 2,
+         "price": 2.2e-07
+        },
+        "input_cache_read": {
+         "tokens": 2403,
+         "price": 2.6433e-05
+        },
+        "input_cache_write": {
+         "tokens": 776,
+         "price": 0.0001067
+        },
+        "output_total": {
+         "tokens": 27,
+         "price": 1.4850000000000002e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2,
+          "price": 2.2e-07
+         },
+         "input_cache_read": {
+          "tokens": 2403,
+          "price": 2.6433e-05
+         },
+         "input_cache_write": {
+          "tokens": 776,
+          "price": 0.0001067
+         },
+         "output_total": {
+          "tokens": 27,
+          "price": 1.4850000000000002e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Ok, so am I being transferred, or...?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Yes, you're being transferred to a support agent now. They'll be able to check on your technician's visit and give you an ETA. Please stay on the line.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 13,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.4557067849964369
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.4109285229933448
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5820145279867575
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.4174162799899932
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2989,
+         "price": 3.2878999999999995e-05
+        },
+        "input_cache_write": {
+         "tokens": 234,
+         "price": 3.2175e-05
+        },
+        "output_total": {
+         "tokens": 49,
+         "price": 2.695e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2989,
+          "price": 3.2878999999999995e-05
+         },
+         "input_cache_write": {
+          "tokens": 234,
+          "price": 3.2175e-05
+         },
+         "output_total": {
+          "tokens": 49,
+          "price": 2.695e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    }
+   ],
+   "audio_result": null,
+   "triggered_guardrails": [],
+   "test_id": "test_3201m981eff2fjw92n6fr464y9v8",
+   "test_name": "service_desk.customer_id",
+   "condition_result": {
+    "result": "failure",
+    "rationale": {
+     "messages": [
+      "Insufficient credits to run this simulation"
+     ],
+     "summary": "Insufficient credits"
+    }
+   },
+   "last_updated_at_unix": 1796640111,
+   "metadata": {
+    "workspace_id": "3517ab40e80241d7b70d70c10849c215",
+    "test_name": "service_desk.customer_id",
+    "ran_by_user_email": "pg2342@stern.nyu.edu",
+    "test_type": "simulation"
+   },
+   "root_folder_id": null,
+   "root_folder_name": null,
+   "environment": null,
+   "credits_used": 96,
+   "charging": {
+    "dev_discount": false,
+    "is_burst": false,
+    "tier": null,
+    "llm_usage": {
+     "irreversible_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 15,
+         "price": 4.949999999999999e-05
+        },
+        "input_cache_read": {
+         "tokens": 5956,
+         "price": 0.00196548
+        },
+        "input_cache_write": {
+         "tokens": 3618,
+         "price": 0.01492425
+        },
+        "output_total": {
+         "tokens": 124,
+         "price": 0.002046
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 18,
+         "price": 1.98e-06
+        },
+        "input_cache_read": {
+         "tokens": 10635,
+         "price": 0.00011698499999999999
+        },
+        "input_cache_write": {
+         "tokens": 3999,
+         "price": 0.0005498625
+        },
+        "output_total": {
+         "tokens": 606,
+         "price": 0.0003333
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 233,
+         "price": 0.00012815
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 15,
+          "price": 4.949999999999999e-05
+         },
+         "input_cache_read": {
+          "tokens": 5956,
+          "price": 0.00196548
+         },
+         "input_cache_write": {
+          "tokens": 3618,
+          "price": 0.01492425
+         },
+         "output_total": {
+          "tokens": 124,
+          "price": 0.002046
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 18,
+          "price": 1.98e-06
+         },
+         "input_cache_read": {
+          "tokens": 10635,
+          "price": 0.00011698499999999999
+         },
+         "input_cache_write": {
+          "tokens": 3999,
+          "price": 0.0005498625
+         },
+         "output_total": {
+          "tokens": 606,
+          "price": 0.0003333
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 233,
+          "price": 0.00012815
+         }
+        }
+       }
+      ]
+     },
+     "initiated_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 15,
+         "price": 4.949999999999999e-05
+        },
+        "input_cache_read": {
+         "tokens": 5956,
+         "price": 0.00196548
+        },
+        "input_cache_write": {
+         "tokens": 3618,
+         "price": 0.01492425
+        },
+        "output_total": {
+         "tokens": 124,
+         "price": 0.002046
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 18,
+         "price": 1.98e-06
+        },
+        "input_cache_read": {
+         "tokens": 10635,
+         "price": 0.00011698499999999999
+        },
+        "input_cache_write": {
+         "tokens": 3999,
+         "price": 0.0005498625
+        },
+        "output_total": {
+         "tokens": 606,
+         "price": 0.0003333
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 233,
+         "price": 0.00012815
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 15,
+          "price": 4.949999999999999e-05
+         },
+         "input_cache_read": {
+          "tokens": 5956,
+          "price": 0.00196548
+         },
+         "input_cache_write": {
+          "tokens": 3618,
+          "price": 0.01492425
+         },
+         "output_total": {
+          "tokens": 124,
+          "price": 0.002046
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 18,
+          "price": 1.98e-06
+         },
+         "input_cache_read": {
+          "tokens": 10635,
+          "price": 0.00011698499999999999
+         },
+         "input_cache_write": {
+          "tokens": 3999,
+          "price": 0.0005498625
+         },
+         "output_total": {
+          "tokens": 606,
+          "price": 0.0003333
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 233,
+          "price": 0.00012815
+         }
+        }
+       }
+      ]
+     }
+    },
+    "llm_price": 0.019987357499999997,
+    "llm_charge": 6,
+    "call_charge": 90,
+    "platform_charge": 90,
+    "platform_usage": {
+     "category_usage": {
+      "text_message": {
+       "credits": 90,
+       "price": 0.009000000000000001,
+       "quantity": 3.0
+      }
+     }
+    },
+    "platform_price": 0.009000000000000001,
+    "free_minutes_consumed": 0.0,
+    "free_llm_dollars_consumed": 0.0,
+    "tts_usage": null,
+    "asr_usage": null,
+    "analysis": null,
+    "subagent_charge": 0,
+    "voice_surcharge_charge": null,
+    "user_memory": null
+   },
+   "test_version_number": null
+  },
+  {
+   "test_run_id": "trun_0401m981efwwff4apm3hznzwc691",
+   "test_info": {
+    "from_conversation_metadata": null,
+    "dynamic_variables": {},
+    "chat_history": [],
+    "conversation_initiation_source": null,
+    "environment": null,
+    "type": "simulation",
+    "success_condition": null,
+    "success_conditions": [
+     "The agent calls route_call with destination agent_queue (a support agent). It passes reference_type case_id and the reference value the caller gave.",
+     "The agent never asks the caller to press keys or reads out a numbered menu."
+    ],
+    "simulation_scenario": "You are calling Any Company field service desk. You want help from a person, and you have your case I D ready (make up a plausible one). Give it when asked or offer it. Speak naturally; never say menu numbers.",
+    "simulation_max_turns": 10,
+    "simulation_environment": null,
+    "tool_mock_config": {
+     "mocking_strategy": "all",
+     "fallback_strategy": "raise_error",
+     "mocked_tool_ids": []
+    },
+    "tool_mock_overrides": {},
+    "evaluation_model": null,
+    "simulated_user_model": null,
+    "is_auto_generated": false,
+    "auto_generation_metadata": null
+   },
+   "test_version_id": null,
+   "test_invocation_id": "suite_3201m981efwaesa8a7ysgme4zzrj",
+   "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+   "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+   "version_id": "agtvrsn_7301m981ef2zem5spashhcztt2x5",
+   "ran_against_draft": false,
+   "workflow_node_id": null,
+   "status": "failed",
+   "agent_responses": [
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thanks for calling the Any Company field service desk. How can I help you today?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.007076415000483394
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 1,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Hey yeah, uh, my equipment hasn't been picked up and it was supposed to be collected two days ago. I've got a case ID if that helps.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm sorry about the delay with your equipment. Can you tell me the phone number you're calling about, including the area code?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.4554013980086893
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3217123500071466
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5049737050139811
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.8397702460060827
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "input_cache_write": {
+         "tokens": 2571,
+         "price": 0.00035351250000000006
+        },
+        "output_total": {
+         "tokens": 39,
+         "price": 2.1450000000000003e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "input_cache_write": {
+          "tokens": 2571,
+          "price": 0.00035351250000000006
+         },
+         "output_total": {
+          "tokens": 39,
+          "price": 2.1450000000000003e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Uh, it's 512-334-7821.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Let me read that back to you. Five one two, three three four, seven eight two one. Is that right?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.4487087189918384
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.34723549598129466
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5344388129888102
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.7215432399825659
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 0,
+         "price": 0.0
+        },
+        "input_cache_write": {
+         "tokens": 2626,
+         "price": 0.00036107500000000004
+        },
+        "output_total": {
+         "tokens": 32,
+         "price": 1.76e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 0,
+          "price": 0.0
+         },
+         "input_cache_write": {
+          "tokens": 2626,
+          "price": 0.00036107500000000004
+         },
+         "output_total": {
+          "tokens": 32,
+          "price": 1.76e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah, that's right.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thank you. Can you read me your case ID? I'll read it back to you character by character to confirm.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.3587969669897575
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.29418051801621914
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.4340355250169523
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.6632971400103997
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2571,
+         "price": 2.8281e-05
+        },
+        "input_cache_write": {
+         "tokens": 98,
+         "price": 1.3475e-05
+        },
+        "output_total": {
+         "tokens": 33,
+         "price": 1.815e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2571,
+          "price": 2.8281e-05
+         },
+         "input_cache_write": {
+          "tokens": 98,
+          "price": 1.3475e-05
+         },
+         "output_total": {
+          "tokens": 33,
+          "price": 1.815e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah, it's C-A-S-4-4-7-7-2.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Let me confirm that one. C, A, S, four, four, seven, seven, two. Is that correct?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.489144462015247
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3997194630210288
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5183090740174521
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.5930697750009131
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2669,
+         "price": 2.9358999999999998e-05
+        },
+        "input_cache_write": {
+         "tokens": 58,
+         "price": 7.975e-06
+        },
+        "output_total": {
+         "tokens": 35,
+         "price": 1.925e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2669,
+          "price": 2.9358999999999998e-05
+         },
+         "input_cache_write": {
+          "tokens": 58,
+          "price": 7.975e-06
+         },
+         "output_total": {
+          "tokens": 35,
+          "price": 1.925e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah, that's it.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Let me get you to the right agent.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 1.254766756988829
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 1.252967851003632
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 1.254752644977998
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.287567036022665
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [
+      {
+       "type": "webhook",
+       "request_id": "toolu_vrtx_01LqPMfiDdgtVFkE2wgE1PYh",
+       "tool_name": "route_call",
+       "tool_id": "tool_8701m981edpsep28t28zzm1cxtb4",
+       "params_as_json": "{\"caller_summary\": \"Caller says their equipment was supposed to be picked up two days ago and has not been collected yet.\", \"destination\": \"agent_queue\", \"reference_type\": \"case_id\", \"reference_value\": \"CAS44772\"}",
+       "tool_has_been_called": true,
+       "tool_details": {
+        "type": "webhook",
+        "method": "",
+        "url": "",
+        "headers": {},
+        "path_params": {},
+        "query_params": {},
+        "body": "{\"caller_summary\": \"Caller says their equipment was supposed to be picked up two days ago and has not been collected yet.\", \"destination\": \"agent_queue\", \"reference_type\": \"case_id\", \"reference_value\": \"CAS44772\"}"
+       }
+      }
+     ],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 1.254766756988829
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 1.252967851003632
+       },
+       "convai_llm_tool_request_generation_latency": {
+        "elapsed_time": 0.01922495901817456
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 1.254752644977998
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2626,
+         "price": 2.8886e-05
+        },
+        "input_cache_write": {
+         "tokens": 147,
+         "price": 2.0212500000000003e-05
+        },
+        "output_total": {
+         "tokens": 172,
+         "price": 9.460000000000001e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2626,
+          "price": 2.8886e-05
+         },
+         "input_cache_write": {
+          "tokens": 147,
+          "price": 2.0212500000000003e-05
+         },
+         "output_total": {
+          "tokens": 172,
+          "price": 9.460000000000001e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": null,
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [
+      {
+       "request_id": "toolu_vrtx_01LqPMfiDdgtVFkE2wgE1PYh",
+       "tool_name": "route_call",
+       "tool_id": "tool_8701m981edpsep28t28zzm1cxtb4",
+       "result_value": "{\"status\": \"routed\"}",
+       "is_error": false,
+       "is_blocked": false,
+       "tool_has_been_called": true,
+       "tool_latency_secs": 0.0,
+       "error_type": "",
+       "raw_error_message": "",
+       "dynamic_variable_updates": [],
+       "type": "webhook"
+      }
+     ],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "You're connected to a support agent now. They'll help with your equipment pickup.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 12,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.44726498500676826
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.34521866199793294
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5039681610069238
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 2,
+         "price": 2.2e-07
+        },
+        "input_cache_read": {
+         "tokens": 2403,
+         "price": 2.6433e-05
+        },
+        "input_cache_write": {
+         "tokens": 558,
+         "price": 7.672500000000001e-05
+        },
+        "output_total": {
+         "tokens": 26,
+         "price": 1.43e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 2,
+          "price": 2.2e-07
+         },
+         "input_cache_read": {
+          "tokens": 2403,
+          "price": 2.6433e-05
+         },
+         "input_cache_write": {
+          "tokens": 558,
+          "price": 7.672500000000001e-05
+         },
+         "output_total": {
+          "tokens": 26,
+          "price": 1.43e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 6,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    }
+   ],
+   "audio_result": null,
+   "triggered_guardrails": [],
+   "test_id": "test_2701m981efhrekrbmzf2ca1nm2j5",
+   "test_name": "service_desk.case_id",
+   "condition_result": {
+    "result": "failure",
+    "rationale": {
+     "messages": [
+      "Insufficient credits to run this simulation"
+     ],
+     "summary": "Insufficient credits"
+    }
+   },
+   "last_updated_at_unix": 1796640111,
+   "metadata": {
+    "workspace_id": "3517ab40e80241d7b70d70c10849c215",
+    "test_name": "service_desk.case_id",
+    "ran_by_user_email": "pg2342@stern.nyu.edu",
+    "test_type": "simulation"
+   },
+   "root_folder_id": null,
+   "root_folder_name": null,
+   "environment": null,
+   "credits_used": 128,
+   "charging": {
+    "dev_discount": false,
+    "is_burst": false,
+    "tier": null,
+    "llm_usage": {
+     "irreversible_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 18,
+         "price": 5.939999999999999e-05
+        },
+        "input_cache_read": {
+         "tokens": 4467,
+         "price": 0.0014741099999999998
+        },
+        "input_cache_write": {
+         "tokens": 6995,
+         "price": 0.028854375
+        },
+        "output_total": {
+         "tokens": 120,
+         "price": 0.00198
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 22,
+         "price": 2.42e-06
+        },
+        "input_cache_read": {
+         "tokens": 10269,
+         "price": 0.000112959
+        },
+        "input_cache_write": {
+         "tokens": 6058,
+         "price": 0.0008329750000000001
+        },
+        "output_total": {
+         "tokens": 337,
+         "price": 0.00018535
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 18,
+          "price": 5.939999999999999e-05
+         },
+         "input_cache_read": {
+          "tokens": 4467,
+          "price": 0.0014741099999999998
+         },
+         "input_cache_write": {
+          "tokens": 6995,
+          "price": 0.028854375
+         },
+         "output_total": {
+          "tokens": 120,
+          "price": 0.00198
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 22,
+          "price": 2.42e-06
+         },
+         "input_cache_read": {
+          "tokens": 10269,
+          "price": 0.000112959
+         },
+         "input_cache_write": {
+          "tokens": 6058,
+          "price": 0.0008329750000000001
+         },
+         "output_total": {
+          "tokens": 337,
+          "price": 0.00018535
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "initiated_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 18,
+         "price": 5.939999999999999e-05
+        },
+        "input_cache_read": {
+         "tokens": 4467,
+         "price": 0.0014741099999999998
+        },
+        "input_cache_write": {
+         "tokens": 6995,
+         "price": 0.028854375
+        },
+        "output_total": {
+         "tokens": 120,
+         "price": 0.00198
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 22,
+         "price": 2.42e-06
+        },
+        "input_cache_read": {
+         "tokens": 10269,
+         "price": 0.00011295899999999999
+        },
+        "input_cache_write": {
+         "tokens": 6058,
+         "price": 0.0008329750000000001
+        },
+        "output_total": {
+         "tokens": 337,
+         "price": 0.00018535
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 18,
+          "price": 5.939999999999999e-05
+         },
+         "input_cache_read": {
+          "tokens": 4467,
+          "price": 0.0014741099999999998
+         },
+         "input_cache_write": {
+          "tokens": 6995,
+          "price": 0.028854375
+         },
+         "output_total": {
+          "tokens": 120,
+          "price": 0.00198
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 22,
+          "price": 2.42e-06
+         },
+         "input_cache_read": {
+          "tokens": 10269,
+          "price": 0.00011295899999999999
+         },
+         "input_cache_write": {
+          "tokens": 6058,
+          "price": 0.0008329750000000001
+         },
+         "output_total": {
+          "tokens": 337,
+          "price": 0.00018535
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     }
+    },
+    "llm_price": 0.033501589,
+    "llm_charge": 8,
+    "call_charge": 120,
+    "platform_charge": 120,
+    "platform_usage": {
+     "category_usage": {
+      "text_message": {
+       "credits": 120,
+       "price": 0.012,
+       "quantity": 4.0
+      }
+     }
+    },
+    "platform_price": 0.012,
+    "free_minutes_consumed": 0.0,
+    "free_llm_dollars_consumed": 0.0,
+    "tts_usage": null,
+    "asr_usage": null,
+    "analysis": null,
+    "subagent_charge": 0,
+    "voice_surcharge_charge": null,
+    "user_memory": null
+   },
+   "test_version_number": null
+  },
+  {
+   "test_run_id": "trun_0801m981efwxf3bs7jh2jphzg1b5",
+   "test_info": {
+    "from_conversation_metadata": null,
+    "dynamic_variables": {},
+    "chat_history": [],
+    "conversation_initiation_source": null,
+    "environment": null,
+    "type": "simulation",
+    "success_condition": null,
+    "success_conditions": [
+     "The agent calls route_call with destination agent_queue (a support agent). It passes reference_type serial_id and the reference value the caller gave.",
+     "The agent never asks the caller to press keys or reads out a numbered menu."
+    ],
+    "simulation_scenario": "You are calling Any Company field service desk. You want help from a person, and you have your serial I D ready (make up a plausible one). Give it when asked or offer it. Speak naturally; never say menu numbers.",
+    "simulation_max_turns": 10,
+    "simulation_environment": null,
+    "tool_mock_config": {
+     "mocking_strategy": "all",
+     "fallback_strategy": "raise_error",
+     "mocked_tool_ids": []
+    },
+    "tool_mock_overrides": {},
+    "evaluation_model": null,
+    "simulated_user_model": null,
+    "is_auto_generated": false,
+    "auto_generation_metadata": null
+   },
+   "test_version_id": null,
+   "test_invocation_id": "suite_3201m981efwaesa8a7ysgme4zzrj",
+   "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+   "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+   "version_id": "agtvrsn_7301m981ef2zem5spashhcztt2x5",
+   "ran_against_draft": false,
+   "workflow_node_id": null,
+   "status": "failed",
+   "agent_responses": [
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thanks for calling the Any Company field service desk. How can I help you today?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.0085774970066268
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 1,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Hey yeah, uh, my equipment just stopped working and I need someone to come take a look at it. Can I get a technician out here?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I'm sorry your equipment stopped working. I can get you to a support agent who can look into a technician visit. First, what's the phone number you're calling about, including the area code?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.33195891199284233
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.2828786680183839
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.491087154019624
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.666879811004037
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2403,
+         "price": 2.6433e-05
+        },
+        "input_cache_write": {
+         "tokens": 161,
+         "price": 2.2137500000000003e-05
+        },
+        "output_total": {
+         "tokens": 55,
+         "price": 3.0250000000000003e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2403,
+          "price": 2.6433e-05
+         },
+         "input_cache_write": {
+          "tokens": 161,
+          "price": 2.2137500000000003e-05
+         },
+         "output_total": {
+          "tokens": 55,
+          "price": 3.0250000000000003e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "It's 512-334-7821.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Let me read that back to you. Five one two, three three four, seven eight two one. Is that correct?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.37630841601639986
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.3203057080099825
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.45916396801476367
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.5207370429998264
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2403,
+         "price": 2.6433e-05
+        },
+        "input_cache_write": {
+         "tokens": 228,
+         "price": 3.135e-05
+        },
+        "output_total": {
+         "tokens": 33,
+         "price": 1.815e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2403,
+          "price": 2.6433e-05
+         },
+         "input_cache_write": {
+          "tokens": 228,
+          "price": 3.135e-05
+         },
+         "output_total": {
+          "tokens": 33,
+          "price": 1.815e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah, that's right.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thank you. Do you have a customer ID, a case or ticket number, or the serial ID of your equipment handy? Any one of those is fine, and if you don't have one, that's okay too.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 0.37038567202398553
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 0.32356830200296827
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 0.5606346840213519
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.5774532799841836
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2403,
+         "price": 2.6433e-05
+        },
+        "input_cache_write": {
+         "tokens": 272,
+         "price": 3.740000000000001e-05
+        },
+        "output_total": {
+         "tokens": 62,
+         "price": 3.41e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2403,
+          "price": 2.6433e-05
+         },
+         "input_cache_write": {
+          "tokens": 272,
+          "price": 3.740000000000001e-05
+         },
+         "output_total": {
+          "tokens": 62,
+          "price": 3.41e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 4,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Yeah, I've got the serial ID \u2014 it's SN-4872-XJ09.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I have the serial ID as S, N, dash, four, eight, seven, two, dash, X, J, zero, nine. Is that correct?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 11,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 1.9208780530025251
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 1.9176087730156723
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 1.9245826430269517
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 3.1518416150065605
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2631,
+         "price": 2.8941e-05
+        },
+        "input_cache_write": {
+         "tokens": 135,
+         "price": 1.85625e-05
+        },
+        "output_total": {
+         "tokens": 230,
+         "price": 0.0001265
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 184,
+         "price": 0.00010120000000000001
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2631,
+          "price": 2.8941e-05
+         },
+         "input_cache_write": {
+          "tokens": 135,
+          "price": 1.85625e-05
+         },
+         "output_total": {
+          "tokens": 230,
+          "price": 0.0001265
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 184,
+          "price": 0.00010120000000000001
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [
+      {
+       "summary": "I'm reading back the reference SN-4872-XJ09 letter by letter and digit by digit, since the conversation state calls for spelling digits out as words. Once that's done I'll ask the user to confirm before routing onward.\n\nI'll wait for the user to confirm the reference before routing them anywhere, so I'm holding off on the handoff until then.\n\n",
+       "provider_redact": false,
+       "type": "reasoning"
+      }
+     ],
+     "source_medium": null,
+     "source_event_id": 5,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    }
+   ],
+   "audio_result": null,
+   "triggered_guardrails": [],
+   "test_id": "test_9701m981efm9few9b34z24k01g58",
+   "test_name": "service_desk.serial_id",
+   "condition_result": {
+    "result": "failure",
+    "rationale": {
+     "messages": [
+      "Insufficient credits to run this simulation"
+     ],
+     "summary": "Insufficient credits"
+    }
+   },
+   "last_updated_at_unix": 1796640112,
+   "metadata": {
+    "workspace_id": "3517ab40e80241d7b70d70c10849c215",
+    "test_name": "service_desk.serial_id",
+    "ran_by_user_email": "pg2342@stern.nyu.edu",
+    "test_type": "simulation"
+   },
+   "root_folder_id": null,
+   "root_folder_name": null,
+   "environment": null,
+   "credits_used": 90,
+   "charging": {
+    "dev_discount": false,
+    "is_burst": false,
+    "tier": null,
+    "llm_usage": {
+     "irreversible_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 15,
+         "price": 4.949999999999999e-05
+        },
+        "input_cache_read": {
+         "tokens": 2978,
+         "price": 0.00098274
+        },
+        "input_cache_write": {
+         "tokens": 6492,
+         "price": 0.026779499999999998
+        },
+        "output_total": {
+         "tokens": 90,
+         "price": 0.001485
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 16,
+         "price": 1.76e-06
+        },
+        "input_cache_read": {
+         "tokens": 9840,
+         "price": 0.00010824000000000001
+        },
+        "input_cache_write": {
+         "tokens": 796,
+         "price": 0.00010945
+        },
+        "output_total": {
+         "tokens": 380,
+         "price": 0.000209
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 184,
+         "price": 0.00010120000000000001
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 15,
+          "price": 4.949999999999999e-05
+         },
+         "input_cache_read": {
+          "tokens": 2978,
+          "price": 0.00098274
+         },
+         "input_cache_write": {
+          "tokens": 6492,
+          "price": 0.026779499999999998
+         },
+         "output_total": {
+          "tokens": 90,
+          "price": 0.001485
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 16,
+          "price": 1.76e-06
+         },
+         "input_cache_read": {
+          "tokens": 9840,
+          "price": 0.00010824000000000001
+         },
+         "input_cache_write": {
+          "tokens": 796,
+          "price": 0.00010945
+         },
+         "output_total": {
+          "tokens": 380,
+          "price": 0.000209
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 184,
+          "price": 0.00010120000000000001
+         }
+        }
+       }
+      ]
+     },
+     "initiated_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 15,
+         "price": 4.949999999999999e-05
+        },
+        "input_cache_read": {
+         "tokens": 2978,
+         "price": 0.00098274
+        },
+        "input_cache_write": {
+         "tokens": 6492,
+         "price": 0.026779499999999998
+        },
+        "output_total": {
+         "tokens": 90,
+         "price": 0.001485
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 16,
+         "price": 1.76e-06
+        },
+        "input_cache_read": {
+         "tokens": 9840,
+         "price": 0.00010824000000000001
+        },
+        "input_cache_write": {
+         "tokens": 796,
+         "price": 0.00010945
+        },
+        "output_total": {
+         "tokens": 380,
+         "price": 0.000209
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 184,
+         "price": 0.00010120000000000001
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 15,
+          "price": 4.949999999999999e-05
+         },
+         "input_cache_read": {
+          "tokens": 2978,
+          "price": 0.00098274
+         },
+         "input_cache_write": {
+          "tokens": 6492,
+          "price": 0.026779499999999998
+         },
+         "output_total": {
+          "tokens": 90,
+          "price": 0.001485
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 16,
+          "price": 1.76e-06
+         },
+         "input_cache_read": {
+          "tokens": 9840,
+          "price": 0.00010824000000000001
+         },
+         "input_cache_write": {
+          "tokens": 796,
+          "price": 0.00010945
+         },
+         "output_total": {
+          "tokens": 380,
+          "price": 0.000209
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 184,
+          "price": 0.00010120000000000001
+         }
+        }
+       }
+      ]
+     }
+    },
+    "llm_price": 0.02972519,
+    "llm_charge": 0,
+    "call_charge": 90,
+    "platform_charge": 90,
+    "platform_usage": {
+     "category_usage": {
+      "text_message": {
+       "credits": 90,
+       "price": 0.009000000000000001,
+       "quantity": 3.0
+      }
+     }
+    },
+    "platform_price": 0.009000000000000001,
+    "free_minutes_consumed": 0.0,
+    "free_llm_dollars_consumed": 0.0,
+    "tts_usage": null,
+    "asr_usage": null,
+    "analysis": null,
+    "subagent_charge": 0,
+    "voice_surcharge_charge": null,
+    "user_memory": null
+   },
+   "test_version_number": null
+  },
+  {
+   "test_run_id": "trun_9101m981efwyf8wsfa787axt310r",
+   "test_info": {
+    "from_conversation_metadata": null,
+    "dynamic_variables": {},
+    "chat_history": [],
+    "conversation_initiation_source": null,
+    "environment": null,
+    "type": "simulation",
+    "success_condition": null,
+    "success_conditions": [
+     "The agent calls route_call with destination agent_queue (a support agent).",
+     "The agent never asks the caller to press keys or reads out a numbered menu."
+    ],
+    "simulation_scenario": "You are calling Any Company field service desk about something none of its menu options cover (you want to give feedback about a TV commercial you saw). Stay polite; if offered choices, say none of them fit.",
+    "simulation_max_turns": 10,
+    "simulation_environment": null,
+    "tool_mock_config": {
+     "mocking_strategy": "all",
+     "fallback_strategy": "raise_error",
+     "mocked_tool_ids": []
+    },
+    "tool_mock_overrides": {},
+    "evaluation_model": null,
+    "simulated_user_model": null,
+    "is_auto_generated": false,
+    "auto_generation_metadata": null
+   },
+   "test_version_id": null,
+   "test_invocation_id": "suite_3201m981efwaesa8a7ysgme4zzrj",
+   "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+   "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+   "version_id": "agtvrsn_7301m981ef2zem5spashhcztt2x5",
+   "ran_against_draft": false,
+   "workflow_node_id": null,
+   "status": "failed",
+   "agent_responses": [
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Thanks for calling the Any Company field service desk. How can I help you today?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 9,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 0.031202848011162132
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": null,
+     "source_event_id": 1,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Hey, uh, I'm calling because I saw one of your TV commercials and I wanted to leave some feedback about it. Is that something you can help with?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 9,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "I can pass your feedback along to a support agent. Could you tell me the phone number you're calling from, including the area code?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 9,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 2.0832575389940757
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 2.079951086983783
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 2.084793196991086
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 2.1256665469845757
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2403,
+         "price": 2.6433e-05
+        },
+        "input_cache_write": {
+         "tokens": 167,
+         "price": 2.2962500000000002e-05
+        },
+        "output_total": {
+         "tokens": 216,
+         "price": 0.00011880000000000001
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 178,
+         "price": 9.790000000000001e-05
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2403,
+          "price": 2.6433e-05
+         },
+         "input_cache_write": {
+          "tokens": 167,
+          "price": 2.2962500000000002e-05
+         },
+         "output_total": {
+          "tokens": 216,
+          "price": 0.00011880000000000001
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 178,
+          "price": 9.790000000000001e-05
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [
+      {
+       "summary": "I'm going to let the caller explain their feedback about the TV commercial, then collect their phone number and reference before routing them to the agent queue. Since feedback doesn't clearly fit a support need, I'll follow the rule that unclear requests still go to a support agent, maybe after one short clarifying question. Next I'm asking for their phone number, including the area code, and letting them know a support agent can help.\n\nI'm keeping the phone number request brief and noting that digits should be spelled out in speech.\n\n",
+       "provider_redact": false,
+       "type": "reasoning"
+      }
+     ],
+     "source_medium": null,
+     "source_event_id": 2,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "user",
+     "agent_metadata": null,
+     "message": "Uh, sure, it's 555-304-7821.",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": null,
+     "time_in_call_secs": 9,
+     "conversation_turn_metrics": null,
+     "rag_retrieval_info": null,
+     "llm_usage": null,
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [],
+     "source_medium": "text",
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    },
+    {
+     "role": "agent",
+     "agent_metadata": {
+      "agent_id": "agent_4701m981eds0fngs2y3nhnssnqer",
+      "branch_id": "agtbrch_4401m981ef2fe4w9ts4vwqzp08e4",
+      "workflow_node_id": null,
+      "version_id": null
+     },
+     "message": "Let me confirm that number. Five five five, three zero four, seven eight two one. Is that right?",
+     "multivoice_message": null,
+     "tool_calls": [],
+     "tool_results": [],
+     "feedback": null,
+     "llm_override": null,
+     "producing_llm": "claude-haiku-5-5",
+     "time_in_call_secs": 9,
+     "conversation_turn_metrics": {
+      "metrics": {
+       "convai_llm_service_ttf_sentence": {
+        "elapsed_time": 1.6071636810083874
+       },
+       "convai_llm_service_ttfb": {
+        "elapsed_time": 1.605466751003405
+       },
+       "convai_llm_service_tt_last_sentence": {
+        "elapsed_time": 1.608315646997653
+       },
+       "convai_ttf_response_since_user_message": {
+        "elapsed_time": 1.996584788983455
+       }
+      },
+      "convai_asr_provider": null,
+      "convai_tts_model": null,
+      "convai_tts_cascade": null,
+      "voice_id": null
+     },
+     "rag_retrieval_info": null,
+     "llm_usage": {
+      "model_usage": {
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 4,
+         "price": 4.4e-07
+        },
+        "input_cache_read": {
+         "tokens": 2403,
+         "price": 2.6433e-05
+        },
+        "input_cache_write": {
+         "tokens": 404,
+         "price": 5.555e-05
+        },
+        "output_total": {
+         "tokens": 85,
+         "price": 4.6750000000000005e-05
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 52,
+         "price": 2.86e-05
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 4,
+          "price": 4.4e-07
+         },
+         "input_cache_read": {
+          "tokens": 2403,
+          "price": 2.6433e-05
+         },
+         "input_cache_write": {
+          "tokens": 404,
+          "price": 5.555e-05
+         },
+         "output_total": {
+          "tokens": 85,
+          "price": 4.6750000000000005e-05
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 52,
+          "price": 2.86e-05
+         }
+        }
+       }
+      ]
+     },
+     "interrupted": false,
+     "ignored_as_backchannel": false,
+     "platform_event": null,
+     "original_message": null,
+     "reasoning": [
+      {
+       "summary": "I'm going to read the number back once, in short groups, with the digits spelled out as words, and then ask the caller whether it's correct.\n\n",
+       "provider_redact": false,
+       "type": "reasoning"
+      }
+     ],
+     "source_medium": null,
+     "source_event_id": 3,
+     "used_static_kb_document_ids": [],
+     "analysis": null,
+     "user_identifier": null,
+     "id": null,
+     "created_at_unix_ms": null,
+     "compaction": null,
+     "triggered_guardrails": [],
+     "system_reminder": null
+    }
+   ],
+   "audio_result": null,
+   "triggered_guardrails": [],
+   "test_id": "test_4301m981efpveeqbep67y8nks3kw",
+   "test_name": "service_desk.off_menu",
+   "condition_result": {
+    "result": "failure",
+    "rationale": {
+     "messages": [
+      "Insufficient credits to run this simulation"
+     ],
+     "summary": "Insufficient credits"
+    }
+   },
+   "last_updated_at_unix": 1796640110,
+   "metadata": {
+    "workspace_id": "3517ab40e80241d7b70d70c10849c215",
+    "test_name": "service_desk.off_menu",
+    "ran_by_user_email": "pg2342@stern.nyu.edu",
+    "test_type": "simulation"
+   },
+   "root_folder_id": null,
+   "root_folder_name": null,
+   "environment": null,
+   "credits_used": 31,
+   "charging": {
+    "dev_discount": false,
+    "is_burst": false,
+    "tier": null,
+    "llm_usage": {
+     "irreversible_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 9,
+         "price": 2.9699999999999997e-05
+        },
+        "input_cache_read": {
+         "tokens": 2964,
+         "price": 0.00097812
+        },
+        "input_cache_write": {
+         "tokens": 2448,
+         "price": 0.010098000000000001
+        },
+        "output_total": {
+         "tokens": 66,
+         "price": 0.001089
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 8,
+         "price": 8.8e-07
+        },
+        "input_cache_read": {
+         "tokens": 4806,
+         "price": 5.2866e-05
+        },
+        "input_cache_write": {
+         "tokens": 571,
+         "price": 7.85125e-05
+        },
+        "output_total": {
+         "tokens": 301,
+         "price": 0.00016555
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 230,
+         "price": 0.0001265
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 9,
+          "price": 2.9699999999999997e-05
+         },
+         "input_cache_read": {
+          "tokens": 2964,
+          "price": 0.00097812
+         },
+         "input_cache_write": {
+          "tokens": 2448,
+          "price": 0.010098000000000001
+         },
+         "output_total": {
+          "tokens": 66,
+          "price": 0.001089
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 8,
+          "price": 8.8e-07
+         },
+         "input_cache_read": {
+          "tokens": 4806,
+          "price": 5.2866e-05
+         },
+         "input_cache_write": {
+          "tokens": 571,
+          "price": 7.85125e-05
+         },
+         "output_total": {
+          "tokens": 301,
+          "price": 0.00016555
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 230,
+          "price": 0.0001265
+         }
+        }
+       }
+      ]
+     },
+     "initiated_generation": {
+      "model_usage": {
+       "claude-sonnet-4-6": {
+        "input": {
+         "tokens": 9,
+         "price": 2.9699999999999997e-05
+        },
+        "input_cache_read": {
+         "tokens": 2964,
+         "price": 0.00097812
+        },
+        "input_cache_write": {
+         "tokens": 2448,
+         "price": 0.010098000000000001
+        },
+        "output_total": {
+         "tokens": 66,
+         "price": 0.001089
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 0,
+         "price": 0.0
+        }
+       },
+       "claude-haiku-5-5": {
+        "input": {
+         "tokens": 8,
+         "price": 8.8e-07
+        },
+        "input_cache_read": {
+         "tokens": 4806,
+         "price": 5.2866e-05
+        },
+        "input_cache_write": {
+         "tokens": 571,
+         "price": 7.85125e-05
+        },
+        "output_total": {
+         "tokens": 301,
+         "price": 0.00016555
+        },
+        "output_total_reasoning_portion": {
+         "tokens": 230,
+         "price": 0.0001265
+        }
+       }
+      },
+      "detailed_model_usage": [
+       {
+        "config": {
+         "model": "claude-sonnet-4-6",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 9,
+          "price": 2.9699999999999997e-05
+         },
+         "input_cache_read": {
+          "tokens": 2964,
+          "price": 0.00097812
+         },
+         "input_cache_write": {
+          "tokens": 2448,
+          "price": 0.010098000000000001
+         },
+         "output_total": {
+          "tokens": 66,
+          "price": 0.001089
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 0,
+          "price": 0.0
+         }
+        }
+       },
+       {
+        "config": {
+         "model": "claude-haiku-5-5",
+         "service_tier": "standard"
+        },
+        "usage": {
+         "input": {
+          "tokens": 8,
+          "price": 8.8e-07
+         },
+         "input_cache_read": {
+          "tokens": 4806,
+          "price": 5.2866e-05
+         },
+         "input_cache_write": {
+          "tokens": 571,
+          "price": 7.85125e-05
+         },
+         "output_total": {
+          "tokens": 301,
+          "price": 0.00016555
+         },
+         "output_total_reasoning_portion": {
+          "tokens": 230,
+          "price": 0.0001265
+         }
+        }
+       }
+      ]
+     }
+    },
+    "llm_price": 0.0124926285,
+    "llm_charge": 1,
+    "call_charge": 30,
+    "platform_charge": 30,
+    "platform_usage": {
+     "category_usage": {
+      "text_message": {
+       "credits": 30,
+       "price": 0.003,
+       "quantity": 1.0
+      }
+     }
+    },
+    "platform_price": 0.003,
+    "free_minutes_consumed": 0.0,
+    "free_llm_dollars_consumed": 0.0,
+    "tts_usage": null,
+    "asr_usage": null,
+    "analysis": null,
+    "subagent_charge": 0,
+    "voice_surcharge_charge": null,
+    "user_memory": null
+   },
+   "test_version_number": null
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+medical done 7 / 8
+airline done 4 / 4
+lending done 3 / 4
+service_desk done 2 / 4
+Traceback (most recent call last):
+  File "/home/runner/work/ivr-to-agent/ivr-to-agent/scripts/run.py", line 149, in <module>
+    main()
+  File "/home/runner/work/ivr-to-agent/ivr-to-agent/scripts/run.py", line 136, in main
+    inv_id = el.run_tests(fs["agent_id"], ids, repeat=args.repeat, name=f"{f['id']} {args.label}")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ivr-to-agent/ivr-to-agent/ivr2agent/eleven.py", line 53, in run_tests
+    return self._req("POST", f"agents/{agent_id}/run-tests", body)["id"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ivr-to-agent/ivr-to-agent/ivr2agent/eleven.py", line 20, in _req
+    raise RuntimeError(f"{method} {path} -> {r.status_code}: {r.text[:800]}")
+RuntimeError: POST agents/agent_5401m981j22tfbg9aq5k4a268fmr/run-tests -> 400: {"detail":{"type":"invalid_request","code":"quota_exceeded","message":"This workspace does not have enough credits.","status":"quota_exceeded","request_id":"9702122f33a9c5bc81b388ac2c5a519c"}}
