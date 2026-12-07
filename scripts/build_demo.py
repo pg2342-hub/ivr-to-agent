@@ -98,6 +98,7 @@ def tree_svg(f, final):
             for dd in list(stack):
                 if dd > d:
                     del stack[dd]
+        label = label.replace("I D", "ID")
         lab = label if kind != "menu" or len(label) < 40 else label[:38].rstrip(" ,") + "..."
         cls = "node fb" if fallback else ("node menu" if kind == "menu" else "node")
         tw = min(len(lab) * 7.2 + (34 if k else 16), 330)
@@ -116,7 +117,7 @@ def tree_svg(f, final):
         if case is not None:
             ok = case["passed"]
             out.append(f'<rect class="sq {"pass" if ok else "fail"}" x="{w - 22}" y="{y + 7}" width="16" height="16" rx="4">'
-                       f'<title>{"Agent passed" if ok else "Agent failed"} this branch in every run</title></rect>')
+                       f'<title>{"Agent kept this branch in every run" if ok else "Agent missed this branch in at least one run"}</title></rect>')
     out.append("</svg>")
     return "".join(out)
 
